@@ -2,8 +2,13 @@
 <html lang="en">
     <head>
         <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+        <meta name="theme-color" content="#1c1410">
+        <meta name="mobile-web-app-capable" content="yes">
         <title>Interactive Library</title>
+        <link rel="manifest" href="./manifest.webmanifest">
+        <link rel="icon" type="image/svg+xml" href="./icon.svg">
+        <link rel="apple-touch-icon" href="./icons/icon-192.png">
         <link rel="stylesheet" href="interactive_library.css">
     </head>
     <body>
@@ -32,5 +37,10 @@
             <div id="empty" class="hidden">Nothing here.</div>
         </main>
         <script src="interactive_library.js"></script>
+        <script>
+            if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === '127.0.0.1' || location.hostname === 'localhost')) {
+                window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
+            }
+        </script>
     </body>
 </html>
