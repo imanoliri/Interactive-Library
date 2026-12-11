@@ -1,0 +1,17 @@
+{
+    "title": "Montreia Chronicles",
+    "author": "Interactive Library Studio",
+    "tags": [
+        "fantasy",
+        "civic",
+        "maritime",
+        "trade",
+        "chronicle",
+        "montreia",
+        "stewardship"
+    ],
+    "blurb": "Grounded tales of ordinary craft, courage, and civic stewardship across the coastal realms and working burgs of Montreia.",
+    "children_order": [
+        "The_Patrician"
+    ]
+}

@@ -5,6 +5,162 @@
   "children": [
     {
       "type": "dir",
+      "name": "Archmage_Chronicles",
+      "path": "Archmage_Chronicles",
+      "cover": "cover.jpg",
+      "children": [
+        {
+          "type": "book",
+          "name": "The_Sunken_Observatory",
+          "path": "Archmage_Chronicles/The_Sunken_Observatory",
+          "cover": "cover.jpg",
+          "meta": {
+            "title": "Archmage Chronicles I: The Sunken Observatory",
+            "author": "Interactive Library Studio",
+            "tags": [
+              "fantasy",
+              "magic",
+              "astronomy",
+              "optics",
+              "tides",
+              "heliocentrism",
+              "archmage",
+              "mystery"
+            ],
+            "blurb": "When western storm-tides crest hours ahead of the Conclave's sacred almanacs, seasoned Archmage Magnus rides to a half-drowned marble observatory, grinds rock-quartz lenses beside a sharp-eyed tide-clerk, and races an approaching eclipse-driven king tide.",
+            "children_order": []
+          }
+        }
+      ]
+    },
+    {
+      "type": "dir",
+      "name": "Horizon_Frontier",
+      "path": "Horizon_Frontier",
+      "cover": "cover.jpg",
+      "children": [
+        {
+          "type": "book",
+          "name": "Ark",
+          "path": "Horizon_Frontier/Ark",
+          "cover": null,
+          "meta": {
+            "title": "Horizon Frontier I: Ark",
+            "author": "Interactive Library Studio",
+            "tags": [
+              "sci-fi",
+              "frontier",
+              "starship",
+              "engineering",
+              "ecology",
+              "stewardship",
+              "survival",
+              "sacrifice"
+            ],
+            "blurb": "With Earth given forty months before collapse, Chief Flight Architect Henrik Dalgaard and Biosphere Director Naomi Sato must build and fly an orbital ark across forty years of dark without trading conscience for survival.",
+            "children_order": []
+          }
+        },
+        {
+          "type": "book",
+          "name": "Settlers_of_Vespera",
+          "path": "Horizon_Frontier/Settlers_of_Vespera",
+          "cover": "cover.jpg",
+          "meta": {
+            "title": "Horizon Frontier II: Settlers of Vespera",
+            "author": "Interactive Library Studio",
+            "tags": [
+              "sci-fi",
+              "frontier",
+              "colony",
+              "geology",
+              "engineering",
+              "stewardship",
+              "survival",
+              "teamwork"
+            ],
+            "blurb": "When an unmapped deep-fault threatens Vespera's closed-loop domes and reactor, second-generation geologist Cadox and his fellow settlers must unite field science, workshop craft, and civic courage to save their home.",
+            "children_order": []
+          }
+        },
+        {
+          "type": "book",
+          "name": "Open_Space",
+          "path": "Horizon_Frontier/Open_Space",
+          "cover": null,
+          "meta": {
+            "title": "Horizon Frontier III: Open Space",
+            "author": "Interactive Library Studio",
+            "tags": [
+              "sci-fi",
+              "frontier",
+              "spaceship",
+              "salvage",
+              "conspiracy",
+              "boarding",
+              "stewardship",
+              "teamwork"
+            ],
+            "blurb": "Strapped with dock debt and a failing thruster liner, Captain Bramwell Holt and the crew of utility corvette Cormorant follow a routine miner rescue into a syndicate weapons ring backed by a rogue Federation warship.",
+            "children_order": []
+          }
+        },
+        {
+          "type": "book",
+          "name": "Contact",
+          "path": "Horizon_Frontier/Contact",
+          "cover": null,
+          "meta": {
+            "title": "Horizon Frontier IV: Contact",
+            "author": "Interactive Library Studio",
+            "tags": [
+              "sci-fi",
+              "mystery",
+              "first-contact",
+              "frontier",
+              "exolinguistics",
+              "orbital-mechanics",
+              "restraint",
+              "diplomacy"
+            ],
+            "blurb": "When a silent obsidian vessel brakes past the outer ice belt broadcasting prime-numbered ripples, Signal Analyst Dr. Iris Lin must decode a grammar of physics and risk an unshielded flight across eleven minutes of light-lag before Fleet missiles turn first contact into war.",
+            "children_order": []
+          }
+        }
+      ]
+    },
+    {
+      "type": "dir",
+      "name": "Montreia_Chronicles",
+      "path": "Montreia_Chronicles",
+      "cover": "cover.jpg",
+      "children": [
+        {
+          "type": "book",
+          "name": "The_Patrician",
+          "path": "Montreia_Chronicles/The_Patrician",
+          "cover": "cover.jpg",
+          "meta": {
+            "title": "Montreia Chronicles: The Patrician",
+            "author": "Interactive Library Studio",
+            "tags": [
+              "fantasy",
+              "maritime",
+              "trade",
+              "civic",
+              "montreia",
+              "sasburgia",
+              "stewardship",
+              "coming-of-age"
+            ],
+            "blurb": "Sheltered behind the limestone walls of Opel, young heir Georg Stromberg steps onto frostbitten river quays and open storm-swept seas to learn that true authority is earned through honest work, sharp trade judgment, and fair stewardship.",
+            "children_order": []
+          }
+        }
+      ]
+    },
+    {
+      "type": "dir",
       "name": "Valley_of_Dragons",
       "path": "Valley_of_Dragons",
       "cover": "cover.jpg",
@@ -80,8 +236,149 @@
             "blurb": "The Dwarven Kingdom of Khazad-Throm is under siege by hordes of Goblins and Trolls. The Dragon Rider Knights answer the call for help, forging an unbreakable alliance to defeat the menace.",
             "children_order": []
           }
+        },
+        {
+          "type": "book",
+          "name": "Land_of_Chivalry",
+          "path": "Valley_of_Dragons/Land_of_Chivalry",
+          "cover": "cover.jpg",
+          "meta": {
+            "title": "Valley of Dragons IV: Land of Chivalry",
+            "author": "Imanol Irizar",
+            "tags": [
+              "fantasy",
+              "dragons",
+              "knights",
+              "chivalry",
+              "tournament",
+              "heraldry",
+              "church",
+              "siege",
+              "medieval"
+            ],
+            "blurb": "Alaric and the Dragon Rider Order travel to the Bretonnian Lands for a grand tourney and are drawn into a struggle of chivalry, faith, conspiracy and war that will decide whether dragons are feared or welcomed in Bellacourt.",
+            "children_order": []
+          }
+        },
+        {
+          "type": "book",
+          "name": "Sons_of_the_Fjords",
+          "path": "Valley_of_Dragons/Sons_of_the_Fjords",
+          "cover": "cover.jpg",
+          "meta": {
+            "title": "Valley of Dragons V: Sons of the Fjords",
+            "author": "Interactive Library Studio",
+            "tags": [
+              "fantasy",
+              "dragons",
+              "knights",
+              "fjords",
+              "viking",
+              "maritime",
+              "sea-serpent",
+              "norse",
+              "alliance",
+              "heroic"
+            ],
+            "blurb": "When a northern warlord raids coastal creeks for three ancient sea-shrine relics, Alaric, Caradoc, and Vaelor sail into the mist-bound Fjordlands aboard a chartered drakkar. Tested by scarcity, barrow-draugr, drowned dwarven mines, and an awakened Fjord Sea-Serpent, the Dragon Riders must keep faith on every shore to earn passage across open oceans.",
+            "children_order": []
+          }
+        },
+        {
+          "type": "book",
+          "name": "Island_of_Pirates",
+          "path": "Valley_of_Dragons/Island_of_Pirates",
+          "cover": null,
+          "meta": {
+            "title": "Valley of Dragons VI: Island of Pirates",
+            "author": "Interactive Library Studio",
+            "tags": [
+              "fantasy",
+              "dragons",
+              "knights",
+              "pirates",
+              "privateers",
+              "archipelago",
+              "maritime",
+              "charter",
+              "alliance",
+              "heroic"
+            ],
+            "blurb": "Sailing south into the emerald Shattered Isles aboard the Gjallarhorn-prowed drakkar Sea-Wolf, Alaric, Caradoc, and Vaelor accept a gilded warrant from Port Aurelia's governor to rescue his daughter from the outlaw Red Kestrel. Caught between ruthless marauders and a smooth-tongued viceroy hiding a dark smuggling ledger, the Dragon Riders must forge an honorable Privateer Code to set the Free Coast free.",
+            "children_order": []
+          }
+        },
+        {
+          "type": "book",
+          "name": "Steppes_of_the_Khan",
+          "path": "Valley_of_Dragons/Steppes_of_the_Khan",
+          "cover": null,
+          "meta": {
+            "title": "Valley of Dragons VII: Steppes of the Khan",
+            "author": "Interactive Library Studio",
+            "tags": [
+              "fantasy",
+              "dragons",
+              "knights",
+              "steppe",
+              "cavalry",
+              "falconry",
+              "kurultai",
+              "logistics",
+              "alliance",
+              "heroic"
+            ],
+            "blurb": "Bearing the late Great Khan's iron paiza east beyond Khazad-Throm, Alaric, Caradoc, Rowan, and solo dragon Vaelor ride onto an unroofed sea of grass where water is scarce and guest-right is sacred. When an oath-breaking warlord shatters the truce of bread and salt, the Riders must master falconry stealth, shared endurance, and a chained wagon-ring fortress to defend the rightful heir.",
+            "children_order": []
+          }
+        },
+        {
+          "type": "book",
+          "name": "Beyond_the_Western_Sea",
+          "path": "Valley_of_Dragons/Beyond_the_Western_Sea",
+          "cover": null,
+          "meta": {
+            "title": "Valley of Dragons VIII: Beyond the Western Sea",
+            "author": "Interactive Library Studio",
+            "tags": [
+              "fantasy",
+              "dragons",
+              "knights",
+              "maritime",
+              "diplomacy",
+              "forest",
+              "treaty",
+              "tactical",
+              "alliance",
+              "heroic"
+            ],
+            "blurb": "Summoned across the western sea by a trading factor's urgent plea to burn woodland towns, Alaric, Vaelor, and elven plantsmith Lirien insist on hearing both sides before drawing steel. Uncovering forged raid ledgers, they join Captain Halstead and the Whispering Pines Confederacy to halt an ironclad river assault and weave a treaty of equal peace.",
+            "children_order": []
+          }
         }
       ]
+    },
+    {
+      "type": "book",
+      "name": "Dead_City",
+      "path": "Dead_City",
+      "cover": null,
+      "meta": {
+        "title": "Dead City",
+        "author": "Interactive Library Studio",
+        "tags": [
+          "sci-fi",
+          "mystery",
+          "forensic",
+          "stewardship",
+          "dome-city",
+          "ai-allies",
+          "containment",
+          "suspense"
+        ],
+        "blurb": "Entering the silent geodesic dome of Aurelia three centuries after its distress beacon fell dark, salvage engineer Corin Mercer and archivist Selene Mensah find spotless streets, upright coffee cups, and active machine guardians. When ruthless foreman Darius Falk moves to tear out the central fusion core for scrap, they must uncover why the city sealed itself away before greed destroys twelve thousand sleeping lives.",
+        "children_order": []
+      }
     },
     {
       "type": "book",
@@ -107,6 +404,93 @@
           "tower"
         ],
         "blurb": "The journey of young Magnus to learn all paths of magic and become the greatest wizard of all time. From the coastal Land of Water to the mysterious Mage Tower, Magnus must master the essence of the elements to face the threats of Elysia and beyond.",
+        "children_order": []
+      }
+    },
+    {
+      "type": "book",
+      "name": "Ragnar_the_Viking",
+      "path": "Ragnar_the_Viking",
+      "cover": null,
+      "meta": {
+        "title": "Ragnar the Viking",
+        "author": "Interactive Library Studio",
+        "tags": [
+          "fantasy",
+          "vikings",
+          "norse",
+          "seafaring",
+          "coming-of-age",
+          "craft",
+          "honor",
+          "heroic"
+        ],
+        "blurb": "In the frost-rimmed fjord village of Skaldvik, sixteen-year-old Ragnar must prove himself across three unforgiving spring trials of shipwright craft, storm survival, and blind fog wayfinding before an outlaw raid puts his whole harbor on the line.",
+        "children_order": []
+      }
+    },
+    {
+      "type": "book",
+      "name": "The_Crusade",
+      "path": "The_Crusade",
+      "cover": null,
+      "meta": {
+        "title": "The Crusade",
+        "author": "Interactive Library Studio",
+        "tags": [
+          "historical-fantasy",
+          "crusade",
+          "knights",
+          "conscience",
+          "tactical",
+          "rearguard",
+          "standalone"
+        ],
+        "blurb": "Taking the cross in sincere devotion, landless knight Sir Marek watches a grand crusade rot beneath noble vanity and harbor greed\u2014until he must draw steel against his own commander to bring thirty wounded neighbors home alive.",
+        "children_order": []
+      }
+    },
+    {
+      "type": "book",
+      "name": "The_Druid_Forest",
+      "path": "The_Druid_Forest",
+      "cover": null,
+      "meta": {
+        "title": "The Druid Forest",
+        "author": "Interactive Library Studio",
+        "tags": [
+          "fantasy",
+          "druid",
+          "forest",
+          "nature",
+          "ecology",
+          "stewardship",
+          "wildfire",
+          "compounding"
+        ],
+        "blurb": "Sent to the eroded clay gullies of Greyhollow Ridge above three struggling villages, young druid Rowan inherits only three ancient Mother Oaks, silt-choked stone cisterns, and a leather pouch of seeds. Across fifteen patient winters of check-dams, disciplined thinning, and village partnership, he builds a living woodland strong enough to defeat quick-coin greed and stop raging summer wildfire.",
+        "children_order": []
+      }
+    },
+    {
+      "type": "book",
+      "name": "The_Trials_of_Hadon",
+      "path": "The_Trials_of_Hadon",
+      "cover": null,
+      "meta": {
+        "title": "The Trials of Hadon",
+        "author": "Interactive Library Studio",
+        "tags": [
+          "fantasy",
+          "classical",
+          "seafaring",
+          "mythic-trials",
+          "maritime",
+          "civic-honor",
+          "heroic",
+          "standalone"
+        ],
+        "blurb": "When pirate Warlord Drakon chokes the grain straits and leaves Kyrenos forty days from famine, young helmsman Hadon sails the swift twenty-oared eikosoros Albatross across perilous sea-trials and rival city-states to renew the Bronze Charter of Free Harbors. Guided by clear reason, sacred xenia, and steady oars, he must outwit mythic waters and break an iron blockade at midnight to bring home the dawn convoy.",
         "children_order": []
       }
     }
