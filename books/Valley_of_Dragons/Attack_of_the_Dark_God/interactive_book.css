@@ -655,6 +655,67 @@ body::-webkit-scrollbar-thumb {
     border-top: 2px solid #d1d8e0;
 }
 
+/* Graceful WIP scene placeholder when illustration asset is not yet generated */
+.wip-scene-card {
+    margin: 22px auto;
+    max-width: 90%;
+    padding: 16px 20px;
+    border: 2px dashed #8fa3c7;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #eef2f8, #f8fafd);
+    color: #2a3f55;
+    box-shadow: 0 2px 8px rgba(42, 63, 85, 0.08);
+    text-align: left;
+}
+
+.wip-scene-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.wip-scene-badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: #dbe6f5;
+    color: #243b55;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+}
+
+.wip-scene-file {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 13px;
+    color: #4b617d;
+    background: rgba(106, 137, 204, 0.12);
+    padding: 2px 8px;
+    border-radius: 6px;
+}
+
+.wip-scene-alt {
+    margin: 0;
+    font-size: 17px;
+    line-height: 1.5;
+    color: #36495e;
+    font-style: italic;
+}
+
+@media (orientation: portrait) {
+    .wip-scene-card {
+        max-width: 100%;
+        padding: 18px;
+    }
+    .wip-scene-alt {
+        font-size: 20px;
+    }
+}
+
 /* Landscape on phones (small height) */
 @media (max-height: 500px) and (orientation: landscape) {
     #modalClose {
