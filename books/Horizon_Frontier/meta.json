@@ -1,0 +1,19 @@
+{
+    "title": "Horizon Frontier",
+    "author": "Interactive Library Studio",
+    "tags": [
+        "sci-fi",
+        "frontier",
+        "colony",
+        "engineering",
+        "stewardship",
+        "survival"
+    ],
+    "blurb": "A grounded frontier sci-fi saga tracing humanity's journey aboard the Ark and the settlers who learn to mend, steward, and call distant worlds home.",
+    "children_order": [
+        "Ark",
+        "Settlers_of_Vespera",
+        "Open_Space",
+        "Contact"
+    ]
+}
