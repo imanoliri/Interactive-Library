@@ -30,6 +30,7 @@ Additionally, the script will copy and paste certain elements from `scripts` tha
     *   `book_template.py`: The HTML templates for the interactive book and contents page.
     *   `interactive_book.js`: The client-side logic for the interactive book.
     *   `interactive_book.css`: The styling rules for the interactive book.
+    *   `reader_review.js` / `reader_review.css`: Opt-in Reader Review Mode overlay (active only on Netlify deploy previews, `?review=1`, or localhost; completely hidden on production `main`).
     *   `combat_templates.py`: The html template for the magic combat system.
     *   `magic_combat_system.js`: The magic combat logic.
     *   `magic_combat_system.css`: The magic combat styling rules.
@@ -202,5 +203,6 @@ When producing a new book via the LifeOS **Storybook Studio** agent team, obey t
     3. [`docs/templates/breakdown-template.md`](docs/templates/breakdown-template.md) (`Level 2` — target words, locations, characters, tactical/cultural beats & `[IMG:]` cues)
     4. [`docs/templates/prose-example.md`](docs/templates/prose-example.md) (`Level 3` — source `<Book>.html` with mandatory Intro block before `<h1>`, 5–6 stanza heroic `poem.html`, `meta.json`)
     5. [`docs/templates/art-album-template.md`](docs/templates/art-album-template.md), [`docs/templates/song-game-template.md`](docs/templates/song-game-template.md), and [`docs/templates/book-qa-checklist.md`](docs/templates/book-qa-checklist.md) (including the 6–7 dimension chapter evaluation rubric).
+*   **Preview-First Reader Review (`preview_first` & `feedback_revision`):** Autonomous `v1` builds run internal read-only `reviewer` critiques, compile with `generate_books.py` (which emits `.wip-scene-card` placeholders for any un-illustrated `[IMG]` scenes and hides missing `song.mp3` / `poem.html` / `cover.jpg` errors), push to a non-`main` branch, and open a **Draft PR** whose Netlify Deploy Preview enables Reader Review Mode (`reader_review.js`). Subsequent `feedback_revision` (`v2`) runs consume exported `lifeos-review-feedback/v1` items to regenerate/edit *only* the flagged plates or prose spans and recompile onto the same preview branch. Keep un-illustrated WIP manuscripts strictly on preview/Draft PR branches rather than merging them into production `main`.
 *   **Public Repo Safety:** Never commit secrets, API keys, local machine paths, private Drive IDs, or generated binaries outside approved book assets, and always compile books via `generate_books.py` (never edit built `books/*/index.html` manually).
 

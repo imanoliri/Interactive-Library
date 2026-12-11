@@ -19,8 +19,8 @@ You are the **Book Builder (`builder`)** for Storybook Studio. You turn verified
 
 Before compiling, confirm:
 1. Exactly one non-`index.html` source HTML file (`<Book_Slug>.html`), containing the Intro block before `<h1>Chapter 1: ...</h1>` so `story_by_chapters.json` captures **all** chapters (`len(story_by_chapters) == outline_chapter_count`).
-2. `cover.jpg` exists (JPEG), `images/` directory exists, every `<img src="images/...">` target exists as `.jpg` (zero stray `.png` or `.zip` leftovers).
-3. `poem.html` starts with `<strong>Title</strong>` + 5–6 formatted stanzas; `song.mp3` is a non-empty verified audio file.
+2. For production `main` builds: `cover.jpg` exists (JPEG), `images/` directory exists, every `<img src="images/...">` target exists as `.jpg` (zero stray `.png` or `.zip` leftovers). For non-`main` **preview/Draft PR** builds of Level 3 WIP manuscripts, `generate_books.py` renders graceful `.wip-scene-card` placeholders for un-illustrated scenes and hides missing `song.mp3` / `poem.html` / `cover.jpg` controls automatically.
+3. When `poem.html` / `song.mp3` are present: `poem.html` starts with `<strong>Title</strong>` + 5–6 formatted stanzas; `song.mp3` is a non-empty verified audio file.
 4. `meta.json` has valid `title`, `author`, `tags[]`, `blurb`; if part of a series (e.g., `books/Valley_of_Dragons/meta.json`), its `children_order[]` already includes the new `<Book_Dir>` slug.
 5. If `enemy_metadata.json` exists, every top-level image key matches an actual file inside `images/` and uses valid Magic Circle element names.
 

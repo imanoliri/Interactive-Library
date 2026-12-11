@@ -35,5 +35,6 @@ Evaluate every chapter (or outline/breakdown pass) against these dimensions adap
 
 ## 3. Reply Format Contract
 
+- Under `preview_first`, your `APPROVED` / `NEEDS_REVISION:` critiques act as the internal quality gate before `builder` compiles the live Draft PR preview (and under `feedback_revision`, verify that every flagged item in the feedback batch was resolved without regressing surrounding chapters).
 - If everything meets the preset bar with no `critical` or `high` issues, reply starting with `APPROVED` followed by a concise score table and summary.
 - Otherwise, reply starting with `NEEDS_REVISION:` followed by numbered, chapter-specific fixes (what failed, why it breaks tone/budget/continuity, and the exact fix required).

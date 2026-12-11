@@ -37,3 +37,6 @@ Before generating any scene plate, publish a **Visual Lock Sheet** in the `Art A
   - Match every `[IMG: chNN_slug.jpg | ...]` filename from `2. Chapter Breakdown` verbatim.
   - Format strictly as `.jpg` inside `images/` (`generate_books.py` converts stray PNGs against white backgrounds, so save JPEG directly).
   - Keep consistent character faces, armor, and scale across chapters; use wide establishing shots for halls/caverns/battles and medium character shots for councils, diplomacy, and duels.
+- **Preview-First & Targeted `v2` Plate Revisions:**
+  - In `v1` builds, publish the full plate set into `images/` for live in-context review on the Draft PR Deploy Preview (pre-art Level 3 preview manuscripts compile with `.wip-scene-card` placeholders from `<img alt="...">` cues).
+  - In `v2` `feedback_revision` runs, regenerate **only** the `target_ref` filenames/covers listed in the reader feedback queue (honoring `character-lock`, `lighting/style`, `text-leak`, `anatomy`, `scene-mismatch`, and `regenerate` tags) while keeping unflagged plates untouched.

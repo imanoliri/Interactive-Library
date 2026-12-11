@@ -15,18 +15,25 @@ INTERACTIVE_BOOK_TEMPLATE = """
     <title>{{ title }}</title>
     <link rel="stylesheet" href="interactive_book.css">
     <link rel="stylesheet" href="magic_combat_system.css">
+    <link rel="stylesheet" href="reader_review.css">
 </head>
-<body>
+<body data-book-slug="{{ book_slug }}" data-has-cover="{{ '1' if has_cover else '0' }}" data-has-song="{{ '1' if has_song else '0' }}" data-has-poem="{{ '1' if has_poem else '0' }}">
     <div id="readingProgressBar"></div>
     <h1>{{ title }}</h1>
     <div class="song-banner">
         <button id="mainSlideshowBtn" aria-label="Start Slideshow" onclick="startMainSlideshow()" title="Start Slideshow (S)">📽️ Slideshow</button>
+        {% if has_song %}
         <button id="songPlayPause" aria-label="Play/Pause" onclick="playSong()" data-song="song.mp3" title="Play/Pause Music (P)">▶️ Play</button>
+        {% endif %}
+        {% if has_poem %}
         <button class="poem-btn" data-poem="poem.html" title="Read the Poem (O)">📜 Read the Poem</button>
+        {% endif %}
+        {% if has_song %}
         <label class="vol">
         <span>Volume</span>
         <input id="songVolume" type="range" min="0" max="1" step="0.01" value="0.8" oninput="adjustVolume()"/>
         </label>
+        {% endif %}
     </div>
     <dialog id="poemDialog">
         <button class="poem-close" aria-label="Close">&times;</button>
@@ -38,11 +45,17 @@ INTERACTIVE_BOOK_TEMPLATE = """
         </button>
         <div id="modalInfo" class="modal-info"></div>
         <div class="modal-song-banner">
+            {% if has_song %}
             <button id="modalSongPlayPause" class="modal-audio-btn round-btn" aria-label="Play/Pause" onclick="playSong()" title="Play/Pause Music (P)">▶️</button>
+            {% endif %}
+            {% if has_poem %}
             <button class="poem-btn modal-audio-btn round-btn" data-poem="poem.html" aria-label="Poem" title="Read the Poem (O)">📜</button>
+            {% endif %}
+            {% if has_song %}
             <div class="modal-vol">
                 <input id="modalSongVolume" type="range" class="vertical-slider" min="0" max="1" step="0.01" value="0.8" oninput="adjustVolume(this.value)"/>
             </div>
+            {% endif %}
         </div>
         <button id="modalPrev" class="modal-nav-btn" aria-label="Previous image" title="Previous Image (Left Arrow)">&#10094;</button>
         <img id="modalImg" style="max-width:90%; max-height:90%;">
@@ -82,6 +95,7 @@ INTERACTIVE_BOOK_TEMPLATE = """
     </div>
     <script src="interactive_book.js"></script>
     <script src="magic_combat_system.js"></script>
+    <script src="reader_review.js" defer></script>
 </body>
 </html>
 """

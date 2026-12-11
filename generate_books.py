@@ -59,6 +59,8 @@ def generate_all_books_from_html(booksdir: str = "books"):
         shutil.copy("scripts/interactive_book.js", bookdir)
         shutil.copy("scripts/magic_combat_system.css", bookdir)
         shutil.copy("scripts/magic_combat_system.js", bookdir)
+        shutil.copy("scripts/reader_review.css", bookdir)
+        shutil.copy("scripts/reader_review.js", bookdir)
         dirs[:] = []
 
 
