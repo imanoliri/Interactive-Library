@@ -147,14 +147,19 @@ document.addEventListener('click', e => {
 })
 
 
-document.querySelector('.poem-close').addEventListener('click', () => {
-    document.getElementById('poemDialog').close()
-})
+const poemCloseBtn = document.querySelector('.poem-close');
+if (poemCloseBtn) {
+    poemCloseBtn.addEventListener('click', () => {
+        const dlg = document.getElementById('poemDialog');
+        if (dlg) dlg.close();
+    });
+}
 
 // Play/Pause toggle
 const playBtn = document.getElementById('songPlayPause')
 const modalPlayBtn = document.getElementById('modalSongPlayPause')
-const songAudio = new Audio(playBtn.getAttribute('data-song'))
+const songSrc = playBtn ? playBtn.getAttribute('data-song') : ''
+const songAudio = songSrc ? new Audio(songSrc) : null
 
 function updatePlayPauseBtns(isPlaying) {
     const textMain = isPlaying ? '⏸️ Pause' : '▶️ Play'
@@ -171,6 +176,7 @@ function updatePlayPauseBtns(isPlaying) {
 }
 
 function playSong() {
+    if (!songAudio) return
     if (songAudio.paused) {
         try {
             songAudio.play()
@@ -186,15 +192,18 @@ function playSong() {
     }
 }
 
-songAudio.addEventListener('ended', () => {
-    updatePlayPauseBtns(false)
-})
+if (songAudio) {
+    songAudio.addEventListener('ended', () => {
+        updatePlayPauseBtns(false)
+    })
+}
 
 // Volume
 const volSlider = document.getElementById('songVolume')
 const modalVolSlider = document.getElementById('modalSongVolume')
 
 function adjustVolume(volValue) {
+    if (!songAudio) return
     const value = typeof volValue !== 'undefined' ? volValue : (volSlider ? volSlider.value : 0.8)
     songAudio.volume = value
     localStorage.setItem('songVol', value)
@@ -204,12 +213,16 @@ function adjustVolume(volValue) {
 }
 
 // Spacebar toggles play/pause while modal open
-document.getElementById('poemDialog').addEventListener('keydown', e => {
-    if (e.code === 'Space') {
-        e.preventDefault()
-        playBtn.click()
-    }
-})
+const poemDialogEl = document.getElementById('poemDialog');
+if (poemDialogEl) {
+    poemDialogEl.addEventListener('keydown', e => {
+        if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA' || e.target.tagName === 'SELECT')) return;
+        if (e.code === 'Space' && playBtn) {
+            e.preventDefault()
+            playBtn.click()
+        }
+    })
+}
 
 
 // Click on images to show them full screen
@@ -219,6 +232,7 @@ const modalImg = document.getElementById("modalImg");
 let modalUiTimeout = null;
 let lastAwakenTime = 0;
 let isHoveringUi = false;
+let isReviewUiPinned = false;
 
 function resetModalHideTimeout() {
     if (modal.classList.contains('hide-ui')) {
@@ -230,10 +244,10 @@ function resetModalHideTimeout() {
         clearTimeout(modalUiTimeout);
     }
 
-    if (isHoveringUi) return;
+    if (isHoveringUi || isReviewUiPinned) return;
 
     modalUiTimeout = setTimeout(() => {
-        if (!isHoveringUi) {
+        if (!isHoveringUi && !isReviewUiPinned) {
             modal.classList.add('hide-ui');
         }
     }, 2800);
@@ -393,7 +407,55 @@ function updateModalImage(index) {
     }
 
     if (typeof resetSlideshowTimer === 'function') resetSlideshowTimer();
+    document.dispatchEvent(new CustomEvent('interactivebook:modalchange', {
+        detail: getCurrentImageMeta()
+    }));
 }
+
+function getCurrentChapterMeta() {
+    const select = document.getElementById('tab-select');
+    const idx = select ? parseInt(select.value, 10) : 0;
+    const chapterIndex = Number.isNaN(idx) ? 0 : idx;
+    const chapterTitle = (select && select.options && select.options[chapterIndex])
+        ? select.options[chapterIndex].text
+        : `Chapter ${chapterIndex + 1}`;
+    return { chapterIndex, chapterTitle };
+}
+
+function getCurrentImageMeta() {
+    const img = images[currentImgIndex] || null;
+    if (!img) return null;
+    const tabIdx = getChapterIndexForImage(currentImgIndex);
+    const select = document.getElementById('tab-select');
+    const chapterTitle = (tabIdx !== -1 && select && select.options && select.options[tabIdx])
+        ? select.options[tabIdx].text
+        : getCurrentChapterMeta().chapterTitle;
+    const assetSrc = img.getAttribute('data-asset-src') || img.getAttribute('src') || '';
+    return {
+        index: currentImgIndex,
+        total: images.length,
+        assetSrc,
+        alt: img.getAttribute('alt') || '',
+        chapterIndex: tabIdx !== -1 ? tabIdx : getCurrentChapterMeta().chapterIndex,
+        chapterTitle,
+    };
+}
+
+function getBookSlug() {
+    const attr = document.body ? (document.body.getAttribute('data-book-slug') || '') : '';
+    if (attr) return attr;
+    return window.location.pathname.replace(/^\/books\//, '').replace(/\/index\.html$/, '').replace(/\/$/, '');
+}
+
+window.InteractiveBookReader = {
+    getCurrentImageMeta,
+    getCurrentChapterMeta,
+    getBookSlug,
+    pauseModalAutoHide(pinned) {
+        isReviewUiPinned = Boolean(pinned);
+        resetModalHideTimeout();
+    },
+};
 
 function startMainSlideshow() {
     // 1. Kick off music if it isn't playing
@@ -476,8 +538,47 @@ function syncAndCloseModal() {
     if (typeof hideGameUI === 'function') hideGameUI();
 }
 
+function _replaceMissingImgWithCard(img) {
+    if (!img || !img.parentNode || img.dataset.wipFallbackApplied === '1') return;
+    img.dataset.wipFallbackApplied = '1';
+    const src = img.getAttribute('data-asset-src') || img.getAttribute('src') || '';
+    const alt = img.getAttribute('alt') || 'Scene illustration not generated yet.';
+    const fig = document.createElement('figure');
+    fig.className = 'wip-scene-card';
+    fig.setAttribute('data-asset-src', src);
+    fig.setAttribute('data-asset-status', 'pending');
+    fig.setAttribute('data-scene-alt', alt);
+
+    const head = document.createElement('div');
+    head.className = 'wip-scene-head';
+    const badge = document.createElement('span');
+    badge.className = 'wip-scene-badge';
+    badge.textContent = 'Illustration pending';
+    const code = document.createElement('code');
+    code.className = 'wip-scene-file';
+    code.textContent = src;
+    head.appendChild(badge);
+    head.appendChild(code);
+
+    const cap = document.createElement('figcaption');
+    cap.className = 'wip-scene-alt';
+    cap.textContent = alt;
+
+    fig.appendChild(head);
+    fig.appendChild(cap);
+    img.parentNode.replaceChild(fig, img);
+    document.dispatchEvent(new CustomEvent('interactivebook:wipcard', { detail: { element: fig, assetSrc: src, alt } }));
+}
+
 images.forEach((img, index) => {
+    img.addEventListener('error', () => {
+        _replaceMissingImgWithCard(img);
+    });
+    if (img.complete && img.naturalWidth === 0 && img.getAttribute('src')) {
+        _replaceMissingImgWithCard(img);
+    }
     img.addEventListener("click", () => {
+        if (img.dataset.wipFallbackApplied === '1') return;
         currentImgIndex = index;
         lastAwakenTime = Date.now();
         modal.style.display = "flex";
@@ -560,15 +661,26 @@ modal.addEventListener("click", (e) => {
         e.target !== document.getElementById('fightEnemyBtn') &&
         !e.target.closest('.modal-song-banner') &&
         !e.target.closest('.slideshow-controls') &&
-        !e.target.closest('#gameUIContainer')) {
+        !e.target.closest('#gameUIContainer') &&
+        !e.target.closest('#rrModalBar') &&
+        !e.target.closest('.rr-panel') &&
+        !e.target.closest('.rr-modal-btn') &&
+        !e.target.closest('.rr-drawer') &&
+        !e.target.closest('.rr-fab')) {
         syncAndCloseModal();
     }
 });
 
 // Keyboard navigation
 document.addEventListener("keydown", (e) => {
-    // Ignore key commands if user is interacting with an input
-    if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+    // Ignore key commands if user is interacting with an input or review panel
+    if (
+        e.target.tagName === 'INPUT' ||
+        e.target.tagName === 'TEXTAREA' ||
+        e.target.tagName === 'SELECT' ||
+        e.target.isContentEditable ||
+        (e.target.closest && e.target.closest('.rr-panel, .rr-drawer'))
+    ) return;
 
     const isSlideshowOpen = modal.style.display === "flex";
     const poemDialog = document.getElementById('poemDialog');

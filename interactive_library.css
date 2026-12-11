@@ -111,6 +111,39 @@ a.book::before {
     background: linear-gradient(135deg, #1b2450, #0f1a3a)
 }
 
+.book-cover-placeholder {
+    width: 100%;
+    aspect-ratio: 3/4;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 18px;
+    text-align: center;
+    border-bottom: 1px solid #21315c;
+    background: radial-gradient(circle at top, #1f2d5e, #0e1735);
+}
+
+.wip-cover-badge {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    padding: 4px 9px;
+    border-radius: 999px;
+    background: rgba(245, 158, 11, 0.18);
+    border: 1px solid rgba(245, 158, 11, 0.45);
+    color: #fcd34d;
+}
+
+.wip-cover-title {
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.35;
+    color: #dbeafe;
+}
+
 /* Text */
 .folder-name, .book-title {
     display: block;

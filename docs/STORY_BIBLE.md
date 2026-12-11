@@ -72,4 +72,12 @@ When launching a new series or tone (e.g., maritime/pirate swashbuckling, Nordic
 | **Reviewer** | `reviewer` | **Read-Only** | `.agents/skills/story-chapter-critique/SKILL.md`, `curator/SKILL.md` | Scores Outline, Breakdown, and Prose on the 6–7 dimension rubric (1–10), audits `knowledge/` continuity, and catches rushed pacing without editing files. |
 | **Illustrator** | `illustrator` | Read/Write (`books`) | `.agents/skills/fantasy-art-direction/SKILL.md` | Locks character/faction/world visuals, creates 2–3 cover candidates (`cover.jpg`), and renders cohesive painterly RPG scene plates (`images/*.jpg`). |
 | **Music & Games** | `music-games` | Read/Write (`books`) | `.agents/skills/ballad-music-combat/SKILL.md` | Outputs structured `Style:` + verbatim `poem.html` lyrics for Suno / Lyria (`song.mp3`) and optional `enemy_metadata.json` encounters. |
-| **Book Builder** | `builder` | Read/Write (`books`, `scripts`) | `.agents/skills/interactive-book-build/SKILL.md` | Runs `generate_books.py`, `scripts/generate_manifest.py`, and `scripts/validate_knowledge.py`; verifies mobile UX, assets, and PR build; never edits `books/*/index.html`. |
+| **Book Builder** | `builder` | Read/Write (`books`, `scripts`) | `.agents/skills/interactive-book-build/SKILL.md` | Runs `generate_books.py`, `scripts/generate_manifest.py`, and `scripts/validate_knowledge.py`; verifies mobile UX, assets, and Draft PR preview build; never edits `books/*/index.html`. |
+
+---
+
+## 6. Preview-First Loop & Targeted Revisions (`v1` → `v2`)
+
+1. **`v1` Preview Build (`preview_first`):** `editor`, `writer`, `reviewer`, `illustrator`, `music-games`, and `builder` complete prose, internal read-only critique, illustrations (or styled `.wip-scene-card` placeholders for pre-art Level 3 previews), and `generate_books.py` compilation autonomously without intermediate blocking mockup gates, then push a non-`main` branch and open a **Draft PR** for live Netlify Deploy Preview inspection.
+2. **In-Context Reader Review (`reader_review.js`):** On Netlify deploy previews / `?review=1` / localhost (inert on production `main`), the reader leaves inline image, WIP scene, paragraph, poem, or cover notes (`lifeos-review-feedback/v1`) and submits them via clipboard JSON or PR comment sync into LifeOS.
+3. **`v2` Targeted Revision (`feedback_revision`):** When LifeOS launches a revision run against the preview branch, specialists edit or regenerate **only** the flagged `target_ref` assets/paragraphs (leaving untouched chapters and plates intact), re-run `generate_books.py`, and update the same Draft PR. Keep un-illustrated WIP manuscripts strictly on preview branches until ready to merge to `main`.

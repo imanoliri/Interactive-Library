@@ -102,8 +102,18 @@ function render() {
         const basePath = node.path ? `/books/${node.path}` : '/books';
         img.src = `${basePath}/${node.cover}`;
         img.alt = node.name;
-      } else {
-        img.alt = 'Cover';
+      } else if (img) {
+        const placeholder = document.createElement('div');
+        placeholder.className = 'book-cover-placeholder';
+        const badge = document.createElement('span');
+        badge.className = 'wip-cover-badge';
+        badge.textContent = 'WIP · Text Ready';
+        const titleEl = document.createElement('span');
+        titleEl.className = 'wip-cover-title';
+        titleEl.textContent = node.meta.title || prettyName(node.name);
+        placeholder.appendChild(badge);
+        placeholder.appendChild(titleEl);
+        img.replaceWith(placeholder);
       }
     }
     els.grid.appendChild(clone);

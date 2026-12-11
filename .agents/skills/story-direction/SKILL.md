@@ -30,9 +30,11 @@ Fill `docs/templates/ideas-brief-template.md` with concrete, non-generic anchors
 - **Optional Variants Matrix:** When a story can go multiple moral or perspective directions (e.g., testing who is right or whose POV carries the conflict), compare 2–3 brief variants in a table and lock the chosen direction cleanly before Outline starts.
 - **Word & Chapter Budget:** State total target words and chapter count (e.g., `10 chapters · 850 words/ch + 1,000 climax battle words = ~9,500 words`).
 
-## 3. Gate Management & Batching
+## 3. Preview-First Flow & Batching
 
-- **Lead-only operator questions:** Non-lead roles report gaps to you or the run journal; batch open continuity/creative questions cleanly at your checkpoints rather than pinging the operator piecemeal.
+- **Preview-first `v1` builds:** Under `preview_first` cadence, do not block the pipeline on intermediate outline/breakdown/art-album approval gates. Instead, drive internal `reviewer` critiques to `APPROVED`, compile the preview build via `builder` (`generate_books.py`), and publish a non-`main` **Draft PR** so the operator reads the live Netlify Deploy Preview directly.
+- **Targeted `v2` revisions (`feedback_revision`):** When invoked with structured Reader Feedback items (`lifeos-review-feedback/v1`) on an existing preview branch, scope specialist edits strictly to the flagged images, covers, poems, or paragraphs without rewriting untouched chapters.
+- **Lead-only operator questions:** Non-lead roles report gaps to you or the run journal; batch open continuity/creative questions cleanly rather than pinging the operator piecemeal.
 - **No silent shortcuts:** Do not skip `Outline` or `Breakdown`, and do not downgrade a `heroic-saga` or `elemental-wonder` pitch into a tiny bedtime story unless the brief explicitly picks `shorter-kids-tale`.
 
 ## 4. High-Level Gate G6 Sign-Off

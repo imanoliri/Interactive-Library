@@ -1,3 +1,4 @@
+import html
 import json
 import os
 import re
@@ -50,6 +51,8 @@ def extract_images(html_content):
 
 
 def images_png_to_jpg(directory):
+    if not os.path.isdir(directory):
+        return
 
     for filename in os.listdir(directory):
         if filename.lower().endswith(".png"):
@@ -125,7 +128,7 @@ def extract_paragraph_texts(html_content):
 
 
 # Parse the HTML into tabs
-def parse_html_book(html_content):
+def parse_html_book(html_content, bookdir: str = ""):
 
     soup = BeautifulSoup(html_content, "html.parser")
 
@@ -153,17 +156,39 @@ def parse_html_book(html_content):
 
         elif element.name == "img":
             element.attrs.pop("style", None)  # Remove the style from any images
-            img_src = element.get("src")
-            if img_src != last_image:  # Check for image duplication
+            img_src = str(element.get("src") or "").strip()
+            if not img_src:
+                continue
+            png_suffix = ".png"
+            norm_src = f"{img_src[:-len(png_suffix)]}.jpg" if img_src.endswith(png_suffix) else img_src
+            if norm_src != last_image:  # Check for image duplication
                 if last_name != "img":
                     current_chapter.append("<br>")
-                png_suffix = ".png"
-                str_element = str(element)
-                if img_src.endswith(png_suffix):
-                    str_element = str_element.replace(png_suffix, ".jpg")
-                current_chapter.append(str_element)
+                asset_missing = bool(
+                    bookdir
+                    and not norm_src.startswith(("http://", "https://", "data:"))
+                    and not os.path.isfile(os.path.join(bookdir, norm_src))
+                )
+                if asset_missing:
+                    alt_text = str(element.get("alt") or "").strip()
+                    esc_src = html.escape(norm_src, quote=True)
+                    esc_alt = html.escape(alt_text or "Scene illustration not generated yet.", quote=True)
+                    current_chapter.append(
+                        f'<figure class="wip-scene-card" data-asset-src="{esc_src}" '
+                        f'data-asset-status="pending" data-scene-alt="{esc_alt}">'
+                        f'<div class="wip-scene-head">'
+                        f'<span class="wip-scene-badge">Illustration pending</span>'
+                        f'<code class="wip-scene-file">{esc_src}</code>'
+                        f'</div>'
+                        f'<figcaption class="wip-scene-alt">{esc_alt}</figcaption>'
+                        f'</figure>'
+                    )
+                else:
+                    element["src"] = norm_src
+                    element["data-asset-src"] = norm_src
+                    current_chapter.append(str(element))
                 last_name = element.name
-                last_image = img_src
+                last_image = norm_src
         else:
             text_content = element.get_text(strip=True)
             if text_content and text_content != last_text:  # Check for text duplication
@@ -216,11 +241,26 @@ def generate_contents_page(content_links):
     return CONTENTS_PAGE_TEMPLATE.replace("{buttons}", button_html)
 
 
-def generate_static_html(chapters, tab_names, title):
+def generate_static_html(
+    chapters,
+    tab_names,
+    title,
+    *,
+    book_slug: str = "",
+    has_song: bool = True,
+    has_poem: bool = True,
+    has_cover: bool = True,
+):
     template = Template(INTERACTIVE_BOOK_TEMPLATE)
     return template.render(
-        chapters=chapters, tab_names=tab_names, title=title.replace("_", " "),
-        combat_templates=COMBAT_TEMPLATES
+        chapters=chapters,
+        tab_names=tab_names,
+        title=title.replace("_", " "),
+        combat_templates=COMBAT_TEMPLATES,
+        book_slug=book_slug,
+        has_song=has_song,
+        has_poem=has_poem,
+        has_cover=has_cover,
     )
 
 
@@ -245,6 +285,15 @@ def save_html_to_content(data, contents_dir, name):
     save_html(data, filepath)
 
 
+def _derive_book_slug(bookdir: str) -> str:
+    norm = str(bookdir or "").replace("\\", "/").strip("/")
+    if norm.startswith("books/"):
+        return norm[len("books/"):]
+    if "/books/" in norm:
+        return norm.split("/books/", 1)[1]
+    return Path(norm).name
+
+
 def generate_interactive_book_from_html(bookdir: str, html_file_path: str):
 
     contents_dir = f"{bookdir}/contents"
@@ -266,12 +315,20 @@ def generate_interactive_book_from_html(bookdir: str, html_file_path: str):
     )
 
     # Generate html interactive book
-    chapters, tab_names = parse_html_book(html_book)
+    chapters, tab_names = parse_html_book(html_book, bookdir=bookdir)
     save_to_json(
         get_chapters_to_json(chapters, tab_names), f"{bookdir}/story_by_chapters.json"
     )
     chapters, tab_names = add_content_tab(chapters, tab_names, contents_dir)
-    interactive_book = generate_static_html(chapters, tab_names, title)
+    interactive_book = generate_static_html(
+        chapters,
+        tab_names,
+        title,
+        book_slug=_derive_book_slug(bookdir),
+        has_song=os.path.isfile(f"{bookdir}/song.mp3"),
+        has_poem=os.path.isfile(f"{bookdir}/poem.html"),
+        has_cover=os.path.isfile(f"{bookdir}/cover.jpg"),
+    )
 
     # Save book locally
     save_html(interactive_book, output_file_path)
