@@ -3,10 +3,10 @@
 > **Owner:** `builder` (compilation & automated checks) + `reviewer` (read-only rubric audit) + `editor` (Gate G6 sign-off vs. original `Ideas & Concept Brief`)
 
 ## 1. Required Baseline Files (`books/<Book_Dir>/`)
-- [ ] Single source HTML `<Book_Slug>.html` (not `index.html`) containing the **Intro block before `<h1>Chapter 1: ...</h1>`** plus `<h1>` chapters, `<p>`, and `<img src="images/...">`
+- [ ] Single Passage-First Markdown source `<Book_Slug>.md` passing `python3 scripts/passage_markdown.py --check <Book_Slug>.md` (or legacy `<Book_Slug>.html` with Intro block before `<h1>Chapter 1: ...</h1>`)
 - [ ] `cover.jpg` (verified JPEG, zero embedded text/watermarks)
-- [ ] `images/` directory with all scene `.jpg` assets referenced by HTML (zero `.png` or `.zip` leftovers; `4–6` plates per standard chapter with Child-Safe Heroic Adventure framing and zero blood/horror)
-- [ ] `story_beats.json` (`schema: "interactive-library-story-beats/v1"`) matching `interactive_book_images.json` 1:1 in order with `title`, `location`, `characters[]`, `summary`, and `beats[]` for Fullscreen `ⓘ Story Info` and `🖼️ Picture Mode`
+- [ ] `images/` directory with all scene `.jpg` assets matching `## Passage: <slug>` (zero `.png` or `.zip` leftovers; `4–6` plates per standard chapter with Child-Safe Heroic Adventure framing and zero blood/horror)
+- [ ] `story_beats.json` (`schema: "interactive-library-story-beats/v1"`, auto-generated from `<Book_Slug>.md` by `generate_books.py`) matching `interactive_book_images.json` 1:1 in order with `title`, `location`, `characters[]`, `summary`, and `beats[]` for the fullscreen `Summary | Beats | Passage` selector
 - [ ] `poem.html` (`<strong>` title + 5–6 rhyming 4-line stanzas)
 - [ ] `song.mp3` (verified playable audio track from Suno upload or Lyria)
 - [ ] `meta.json` (`title`, `author`, `tags[]`, `blurb`, `children_order[]`) and updated series `meta.json` `children_order` if inside a series

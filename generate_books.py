@@ -1,7 +1,27 @@
 import os
+import re
 import shutil
-from scripts.interactive_book_from_html import generate_interactive_book_from_html
+from scripts.interactive_book_from_html import (
+    generate_interactive_book_from_html,
+    generate_interactive_book_from_markdown,
+)
 from scripts.generate_manifest import generate as generate_manifest
+
+
+PASSAGE_MARKER_RE = re.compile(r"^##\s+Passage:\s*", re.IGNORECASE | re.MULTILINE)
+IGNORED_MD_NAMES = {"readme.md", "contents_reference.md"}
+
+
+def is_passage_markdown(filepath: str) -> bool:
+    name = os.path.basename(filepath).lower()
+    if name in IGNORED_MD_NAMES:
+        return False
+    try:
+        with open(filepath, "r", encoding="utf-8") as f:
+            head = f.read(65536)
+    except OSError:
+        return False
+    return bool(PASSAGE_MARKER_RE.search(head))
 
 
 def first_non_index_html(p):
@@ -15,20 +35,30 @@ def first_non_index_html(p):
     return None
 
 
+def find_book_source(bookdir: str):
+    for f in sorted(os.listdir(bookdir)):
+        full = os.path.join(bookdir, f)
+        if f.lower().endswith(".md") and os.path.isfile(full) and is_passage_markdown(full):
+            return ("markdown", f)
+    html = first_non_index_html(bookdir)
+    if html:
+        return ("html", html)
+    return None
+
+
 TEMPLATE_CONTENTS = "scripts/contents"
 
 
 def generate_all_books_from_html(booksdir: str = "books"):
-    
-    generate_manifest()
 
     for bookdir, dirs, files in os.walk(booksdir):
         bookdir = bookdir.replace("\\", "/")
-        html = first_non_index_html(bookdir)
-        if not html:
+        source = find_book_source(bookdir)
+        if not source:
             print(f"skip: {bookdir} -> no book found")
             continue
-        print(f"build: {bookdir} -> {html}")
+        source_kind, source_name = source
+        print(f"build ({source_kind}): {bookdir} -> {source_name}")
 
         # Check for zip files
         for f in files:
@@ -54,7 +84,10 @@ def generate_all_books_from_html(booksdir: str = "books"):
         else:
             print(f"WARNING: No {TEMPLATE_CONTENTS} directory found. Standalone mini-games will be missing.")
 
-        generate_interactive_book_from_html(bookdir, f"{bookdir}/{html}")
+        if source_kind == "markdown":
+            generate_interactive_book_from_markdown(bookdir, f"{bookdir}/{source_name}")
+        else:
+            generate_interactive_book_from_html(bookdir, f"{bookdir}/{source_name}")
         shutil.copy("scripts/interactive_book.css", bookdir)
         shutil.copy("scripts/interactive_book.js", bookdir)
         shutil.copy("scripts/magic_combat_system.css", bookdir)
@@ -63,5 +96,8 @@ def generate_all_books_from_html(booksdir: str = "books"):
         shutil.copy("scripts/reader_review.js", bookdir)
         dirs[:] = []
 
+    generate_manifest()
 
-generate_all_books_from_html()
+
+if __name__ == "__main__":
+    generate_all_books_from_html()
