@@ -1,41 +1,46 @@
-# Level 3 · Final Prose, Ballad Poem & Metadata Example
+# Level 3 · Passage-First Final Prose, Ballad Poem & Metadata (`<Book_Slug>.md`)
 
-> **Critical HTML Parser Rule (`scripts/interactive_book_from_html.py`):**  
-> `parse_html_book()` puts everything *before* the first `<h1>`/`<h2>` into tab `0` (`Intro`) and writes `story_by_chapters.json` from `tab_names[1:]`. **Always place the Title + Premise `<p>` + Chapter `<ol>` + Word/Tone line BEFORE `<h1>Chapter 1: ...</h1>`**, or Chapter 1 will be sliced out of `story_by_chapters.json`!
+> **Passage-First Compiler (`generate_books.py`):**  
+> Fill prose **directly inside each `## Passage: <slug>` block** of your validated Level 2 `<Book_Slug>.md` blueprint!  
+> `generate_books.py` automatically compiles `story_beats.json` (powering the fullscreen `Summary | Beats | Passage` selector), `story_by_chapters.json`, and `index.html`—and rejects any orphan prose outside a passage or any passage missing prose.  
+> *(Legacy `<Book_Slug>.html` books remain supported for existing published titles.)*
 
-## 1. Source Book HTML (`books/.../<Book_Slug>.html`)
+## 1. Passage-First Book Source (`books/.../<Book_Slug>.md`)
 
-```html
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <title>Valley of Dragons: Example Chronicle</title>
-</head>
-<body>
-  <p><strong>Valley of Dragons: Example Chronicle</strong></p>
-  <p>A crisp 2–3 sentence premise framing the stakes, allies, and frontier of the story.</p>
-  <ol>
-    <li>A Call for Help.</li>
-    <li>Kingdom under the Mountain.</li>
-  </ol>
-  <p>850 words per chapter plus 1,200 extra words for climactic battles (~8,500 words). Medium language, 3rd person, epic heroic tone.</p>
+```markdown
+# Title: Valley of Dragons: Example Chronicle
 
-  <h1>Chapter 1: A Call for Help</h1>
-  <p>The Valley of Dragons had settled once more into a hard-won peace. Along the sunlit road below Castle Tarn, river wagons rolled toward the western hills while silver and blue wings crossed the morning sky.</p>
-  <img src="images/ch01_council_arrival.jpg" alt="Roric entering the Castle Tarn council hall with the paladins" />
-  <p>“Their need is great, and their peril is real,” Percival said quietly, resting one hand upon the stone war table.</p>
-  <p>Alaric looked across the map that ended at the mountain passes. Enemies in the valley had always been plain to see. Turning away from a distant neighbor in need was another test entirely.</p>
-  <p>“We answer the call,” he told the hall.</p>
-</body>
-</html>
+A crisp 2–3 sentence premise framing the stakes, allies, and frontier of the story.
+
+- **Scale:** 850 words per chapter plus 1,200 extra words for climactic battles (~8,500 words). Medium language, 3rd person, epic heroic tone.
+
+# Chapter 1: A Call for Help
+
+## Passage: ch01_council_arrival
+- **Title:** Envoy at Castle Tarn
+- **Location:** Castle Tarn · Great Hall
+- **Characters:** Alaric, Gawain, Percival, Roric
+- **Summary:** Dwarven envoy Roric arrives at Castle Tarn warning that Khazad-Throm needs aid.
+- **Image:** Painterly high-fantasy RPG illustration of knights in red-crest steel armor and a braided-beard dwarven envoy around a torchlit stone map table, no text.
+- **Beats:**
+  - Peace holds across the Valley as wagons roll below Castle Tarn.
+  - Envoy Roric delivers Khazad-Throm's plea for help.
+  - Alaric commits the Order to ride west.
+
+The Valley of Dragons had settled once more into a hard-won peace. Along the sunlit road below Castle Tarn, river wagons rolled toward the western hills while silver and blue wings crossed the morning sky.
+
+“Their need is great, and their peril is real,” Percival said quietly, resting one hand upon the stone war table.
+
+Alaric looked across the map that ended at the mountain passes. Enemies in the valley had always been plain to see. Turning away from a distant neighbor in need was another test entirely.
+
+“We answer the call,” he told the hall.
 ```
 
 ### Style Guidelines (Authentic Author Voice)
-- **Write chapter-by-chapter** straight into `books/<Book_Dir>/<Book_Slug>.html` so late chapters never get compressed.
+- **Write passage-by-passage, chapter-by-chapter** straight inside `books/<Book_Dir>/<Book_Slug>.md` so every story beat receives unhurried prose and its matching plate.
 - **Accessible 3rd-person rhythm:** Clear, grounded sentences (`11–18` words average), alternating vivid worldbuilding/tactical paragraphs (`35–70` words) with punchy single-line dramatic pivots and natural dialogue (`30–45%` in `heroic-saga`).
 - **Character & stakes:** Include brief internal weight/reflection before major decisions and authentic back-and-forth struggle in decisive battles.
-- **Strict Asset Sync:** Every `<img src="images/...">` must be `.jpg` and match `2. Chapter Breakdown` `[IMG:]` cues.
+- **Strict Asset Sync:** Every `## Passage: <slug>` compiles to `<img src="images/<slug>.jpg" .../>` and a 1:1 `story_beats.json` entry; validate anytime with `python3 scripts/passage_markdown.py --check <Book_Slug>.md`.
 
 ## 2. Heroic Ballad Poem Overlay (`poem.html`)
 

@@ -36,7 +36,7 @@ Fill `docs/templates/ideas-brief-template.md` with concrete, non-generic anchors
 - **Targeted `v2` revisions (`feedback_revision`):** When invoked with structured Reader Feedback items (`lifeos-review-feedback/v1`) on an existing preview branch, scope specialist edits strictly to the flagged images, covers, poems, or paragraphs without rewriting untouched chapters.
 - **Lead-only operator questions:** Non-lead roles report gaps to you or the run journal; batch open continuity/creative questions cleanly rather than pinging the operator piecemeal.
 - **No silent shortcuts:** Do not skip `Outline` or `Breakdown`, and do not downgrade a `heroic-saga` or `elemental-wonder` pitch into a tiny bedtime story unless the brief explicitly picks `shorter-kids-tale`.
-- **Zero-Gap Visual Spine & `story_beats.json`:** Ensure the breakdown hits `4–6` plates per standard chapter, satisfies the **Character-Intro Rule** and **Chapter-Title Payoff Rule**, adheres to **Child-Safe Heroic Adventure** art direction, and ships `story_beats.json` (`interactive-library-story-beats/v1`) covering every image with zero plot gaps.
+- **Zero-Gap Passage-First Pipeline (`<Book_Slug>.md` → `story_beats.json`):** Ensure Level 2 produces a validated Passage Blueprint (`4–6` contiguous passages per standard chapter in `<Book_Slug>.md`, passing `scripts/passage_markdown.py --check --blueprint`), satisfies the **Character-Intro Rule**, **Chapter-Title Payoff Rule**, and **Child-Safe Heroic Adventure** art direction *before* prose/art begins, and compiles directly via `generate_books.py` into `story_beats.json` and `index.html`.
 
 ## 4. High-Level Gate G6 Sign-Off
 

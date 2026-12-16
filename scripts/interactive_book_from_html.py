@@ -14,6 +14,11 @@ from PIL import Image
 from scripts.interactive_book_words_to_ignore import function_words, particles_to_ignore
 from scripts.combat_templates import COMBAT_TEMPLATES
 from scripts.book_template import INTERACTIVE_BOOK_TEMPLATE, CONTENTS_PAGE_TEMPLATE
+from scripts.passage_markdown import (
+    build_story_beats,
+    parse_passage_markdown,
+    render_passage_book_html,
+)
 
 
 # Read the HTML content
@@ -313,15 +318,12 @@ def _derive_book_slug(bookdir: str) -> str:
     return Path(norm).name
 
 
-def generate_interactive_book_from_html(bookdir: str, html_file_path: str):
+def _compile_html_content(bookdir: str, title: str, html_book: str):
 
     contents_dir = f"{bookdir}/contents"
     images_dir = f"{bookdir}/images"
-    title = html_file_path.split("/")[-1].split(".")[0]
     output_file_path = f"{bookdir}/index.html"
 
-    # Read html
-    html_book = read_html_book(html_file_path)
     save_to_json(extract_media(html_book), f"{bookdir}/interactive_book_media.json")
     save_to_json(extract_images(html_book), f"{bookdir}/interactive_book_images.json")
     images_png_to_jpg(images_dir)
@@ -359,3 +361,20 @@ def generate_interactive_book_from_html(bookdir: str, html_file_path: str):
 
     # Save book locally
     save_html(interactive_book, output_file_path)
+
+
+def generate_interactive_book_from_html(bookdir: str, html_file_path: str):
+    title = html_file_path.split("/")[-1].split(".")[0]
+    html_book = read_html_book(html_file_path)
+    _compile_html_content(bookdir, title, html_book)
+
+
+def generate_interactive_book_from_markdown(bookdir: str, md_file_path: str):
+    md_text = read_html_book(md_file_path)
+    book = parse_passage_markdown(md_text, allow_empty_prose=False)
+    book_slug = _derive_book_slug(bookdir)
+    story_beats = build_story_beats(book, book_slug)
+    save_to_json(story_beats, f"{bookdir}/story_beats.json")
+    html_book = render_passage_book_html(book)
+    title = book.title or Path(md_file_path).stem
+    _compile_html_content(bookdir, title, html_book)

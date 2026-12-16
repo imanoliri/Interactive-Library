@@ -37,7 +37,7 @@ Before generating any scene plate, publish a **Visual Lock Sheet** in the `Art A
     - *Option C:* Symbolic focal artifact / arcane tome or relic in dramatic lighting (matching *Paths of Magic* style).
   - Keep the top `20–25%` clean enough for library card framing, with **zero embedded text**.
 - **Interior Scene Plates (`books/<Book_Dir>/images/<slug>.jpg`):**
-  - Match every `[IMG: chNN_slug.jpg | ...]` filename from `2. Chapter Breakdown` verbatim (`4–6` plates per standard chapter, enforcing the **Character-Intro Rule** and **Chapter-Title Payoff Rule**).
+  - Export the shot list directly from the validated Level 2 Passage Blueprint (`python3 scripts/passage_markdown.py --shot-list books/<Book_Dir>/<Book_Slug>.md`) and match every `images/<slug>.jpg` filename verbatim (`4–6` plates per standard chapter, enforcing the **Character-Intro Rule** and **Chapter-Title Payoff Rule**).
   - Format strictly as `.jpg` inside `images/` (`generate_books.py` converts stray PNGs against white backgrounds, so save JPEG directly).
   - Keep consistent character faces, armor, and scale across chapters; use wide establishing shots for halls/caverns/battles and medium character shots for councils, diplomacy, and duels.
   - Visually inspect generated plates for text leaks, anatomy defects, and **Child-Safe Heroic Adventure** tone before committing; regenerate any horror/blood plate immediately.

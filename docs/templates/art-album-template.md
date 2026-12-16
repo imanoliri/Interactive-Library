@@ -14,6 +14,9 @@ Lock every recurring hero, companion, antagonist, faction crest, and setting pal
 
 ## 2. Chapter Scene Shot List (`4–6` plates/ch for zero-gap coverage; `4–8` for `elemental-wonder`)
 
+> Generate the shot-list skeleton directly from the Level 2 Passage Blueprint via:
+> `python3 scripts/passage_markdown.py --shot-list books/<Book_Dir>/<Book_Slug>.md`
+
 | Filename | Chapter | Action & Composition | Continuity Lock |
 |---|---|---|---|
 | `cover.jpg` | Cover | Iconic dramatic cover composition (2–3 candidate options at Gate) | Zero text/watermarks; top margin clean |

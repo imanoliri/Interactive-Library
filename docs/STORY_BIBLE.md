@@ -62,12 +62,14 @@ When launching a new series or tone (e.g., maritime/pirate swashbuckling, Nordic
    - `song.mp3` adapts `poem.html` verbatim into Suno / Lyria lyrics so reader music and poem match seamlessly.
 6. **Heroic Storybook Safety (All Presets):**
    - Tension and peril must read as **classic heroic adventure**, never horror or gore. Even in `heroic-saga` battles or conspiracies, keep faces resolute rather than snarling/terrified close-ups, avoid wet dark dungeon terror, keep spiders/monsters at wide architectural distance behind hero shields, and show **zero blood or gore** on weapons, armor, or clothing.
-7. **Zero-Gap Visual Spine & `story_beats.json` (`interactive-library-story-beats/v1`):**
-   - A reader flipping purely through the book's images (`🖼️ Picture Mode` or Fullscreen `ⓘ Story Info`) must be able to follow the complete plot with zero missing turning points or nameless strangers:
-     - **Target density:** `4–6` plates per standard chapter (`3–5` for short opening/epilogue chapters).
-     - **Character-Intro Rule:** Every major named actor (monarch, ally, mentor, key antagonist) must appear in an illustration within `1` scene of their prose introduction.
-     - **Chapter-Title Payoff Rule:** Every named chapter milestone (e.g., a knighting, rescue, council, or reunion) must have its own dedicated plate.
-   - Ship `books/<Book_Dir>/story_beats.json` (`schema: "interactive-library-story-beats/v1"`) listing every `images/*.jpg` plate in reading order with `title`, `location`, `characters[]`, `summary`, `beats[]` (2–3 concise sentences bridging all events since the prior plate), and `paragraph_range`.
+7. **Passage-First Authoring & Zero-Gap Visual Spine (`<Book_Slug>.md` → `story_beats.json`):**
+   - Every new book is drafted **Passage-First** in `books/<Book_Dir>/<Book_Slug>.md` instead of writing flat prose and slicing passages retroactively:
+     - **Level 1 (Outline):** Chapter arcs and word budgets.
+     - **Level 2 (Passage Blueprint):** Partition every chapter upfront into **`4–6` contiguous Passages** (`3–5` for short opening/epilogue chapters), each specifying `## Passage: <slug>`, `Title`, `Location`, `Characters`, `Summary`, `Image`, and `Beats`, validated via `python3 scripts/passage_markdown.py --check <Book_Slug>.md --blueprint`.
+     - **Level 3 (Passage Prose):** Fill prose paragraphs **directly inside each `## Passage:` block** beneath its beats so prose never drifts or leaves un-illustrated stretches.
+   - **Character-Intro Rule:** Every major named actor (monarch, ally, mentor, key antagonist) must appear in a passage `Image` brief within `1` scene of their introduction.
+   - **Chapter-Title Payoff Rule:** Every named chapter milestone (e.g., a knighting, rescue, council, or reunion) must have its own dedicated passage.
+   - `generate_books.py` automatically compiles `story_beats.json` (`schema: "interactive-library-story-beats/v1"`) and `index.html` directly from `<Book_Slug>.md` with exact 1:1 passage binding for the fullscreen `Summary | Beats | Passage` selector.
 
 ---
 
@@ -76,7 +78,7 @@ When launching a new series or tone (e.g., maritime/pirate swashbuckling, Nordic
 | Role | ID | Access | Skill (`SKILL.md`) | Responsibility |
 |---|---|---|---|---|
 | **Editor (Lead)** | `editor` | Read/Write (`docs`, `books`, `knowledge`) | `.agents/skills/story-direction/SKILL.md`, `curator/SKILL.md` | Owns `Ideas & Concept Brief`, presets, moral spine, variant testing, canon/continuity checks, Lead-only operator checkpoints, and Gate G6 sign-off. |
-| **Writer** | `writer` | Read/Write (`books`) | `.agents/skills/heroic-fantasy-prose/SKILL.md` | Drafts `1. Outline` → `2. Chapter Breakdown` → `3. Final Prose` (`<Book>.html`, `poem.html`, `meta.json`) chapter-by-chapter to preset word budgets. |
+| **Writer** | `writer` | Read/Write (`books`) | `.agents/skills/heroic-fantasy-prose/SKILL.md` | Drafts `1. Outline` → `2. Passage Blueprint` (`<Book_Slug>.md`) → `3. Passage Prose` (filled inside each passage, plus `poem.html`, `meta.json`). |
 | **Reviewer** | `reviewer` | **Read-Only** | `.agents/skills/story-chapter-critique/SKILL.md`, `curator/SKILL.md` | Scores Outline, Breakdown, and Prose on the 6–7 dimension rubric (1–10), audits `knowledge/` continuity, and catches rushed pacing without editing files. |
 | **Illustrator** | `illustrator` | Read/Write (`books`) | `.agents/skills/fantasy-art-direction/SKILL.md` | Locks character/faction/world visuals, creates 2–3 cover candidates (`cover.jpg`), and renders cohesive painterly RPG scene plates (`images/*.jpg`). |
 | **Music & Games** | `music-games` | Read/Write (`books`) | `.agents/skills/ballad-music-combat/SKILL.md` | Outputs structured `Style:` + verbatim `poem.html` lyrics for Suno / Lyria (`song.mp3`) and optional `enemy_metadata.json` encounters. |

@@ -13,9 +13,8 @@ pip install -r requirements_python_local.txt
 ```
 
 ### New Book Creation
-The script walks the directory `books/` and its subdirectories for any `.html` files that are not named `index.html`. The first html not named `index.html` is considered the source text for the book and from it an interactive book will be created as `index.html` in the same directory.
-For this, `generate_books.py` will call `scripts/interactive_book_from_html.py` which explicitly expects certain core assets. If these are missing, it will throw terminal warnings. A complete book requires:
-*   The aforementioned `.html` file not called `index.html` (e.g., `Paths_of_Magic.html`) which serves as the source for the book.
+The build script `generate_books.py` walks `books/` and prefers **Passage-First Markdown (`<Book_Slug>.md` containing `## Passage:` headings)** when present, falling back to legacy non-`index.html` `.html` files for older books. From a Passage-First Markdown book, `generate_books.py` validates zero orphan prose / complete passage metadata, auto-generates `story_beats.json` (`interactive-library-story-beats/v1`), and compiles `index.html`. A complete book requires:
+*   A Passage-First `<Book_Slug>.md` (or legacy `<Book_Slug>.html`) serving as the book source.
 *   `cover.jpg` (The book cover)
 *   `poem.html` (The poem overlay text)
 *   `song.mp3` (The background music)
@@ -26,7 +25,8 @@ Additionally, the script will copy and paste certain elements from `scripts` tha
 ### Source of Truth for Interactive Features
 *   **DO NOT manually edit the `books/*/index.html` files!** These are built artifacts.
 *   **The Engine**: The core engine lives in the `scripts/` directory.
-    *   `interactive_book_from_html.py`: The _book-into-interactive-book_ parser.
+    *   `passage_markdown.py`: Parser, strict zero-gap/no-orphan validator, shot-list exporter, and `story_beats.json` compiler for `<Book_Slug>.md`.
+    *   `interactive_book_from_html.py`: The _book-into-interactive-book_ compiler (supporting both Passage-First `.md` and legacy `.html`).
     *   `book_template.py`: The HTML templates for the interactive book and contents page.
     *   `interactive_book.js`: The client-side logic for the interactive book.
     *   `interactive_book.css`: The styling rules for the interactive book.
@@ -204,8 +204,8 @@ When producing a new book via the LifeOS **Storybook Studio** agent team, obey t
 *   **3-Level Writing Templates:** Author and evaluate progressive drafts strictly against [`docs/templates/`](docs/templates/):
     1. [`docs/templates/ideas-brief-template.md`](docs/templates/ideas-brief-template.md) (Story Preset selector, Commandment / Metaphysical Rule / Message spine, optional Variants Matrix & production switches)
     2. [`docs/templates/outline-template.md`](docs/templates/outline-template.md) (`Level 1` — chapter layout & word/climax budget)
-    3. [`docs/templates/breakdown-template.md`](docs/templates/breakdown-template.md) (`Level 2` — target words, locations, characters, tactical/cultural beats & `[IMG:]` cues)
-    4. [`docs/templates/prose-example.md`](docs/templates/prose-example.md) (`Level 3` — source `<Book>.html` with mandatory Intro block before `<h1>`, 5–6 stanza heroic `poem.html`, `meta.json`)
+    3. [`docs/templates/breakdown-template.md`](docs/templates/breakdown-template.md) (`Level 2` — **Passage Blueprint** partitioning every chapter into `4–6` contiguous `## Passage: <slug>` blocks with `Title`, `Location`, `Characters`, `Summary`, `Image`, `Beats`)
+    4. [`docs/templates/prose-example.md`](docs/templates/prose-example.md) (`Level 3` — prose filled directly inside each `## Passage:` block of `<Book_Slug>.md`, plus `poem.html` & `meta.json`)
     5. [`docs/templates/art-album-template.md`](docs/templates/art-album-template.md), [`docs/templates/song-game-template.md`](docs/templates/song-game-template.md), and [`docs/templates/book-qa-checklist.md`](docs/templates/book-qa-checklist.md) (including the 6–7 dimension chapter evaluation rubric).
 *   **Preview-First Reader Review (`preview_first` & `feedback_revision`):** Autonomous `v1` builds run internal read-only `reviewer` critiques, compile with `generate_books.py` (which emits `.wip-scene-card` placeholders for any un-illustrated `[IMG]` scenes and hides missing `song.mp3` / `poem.html` / `cover.jpg` errors), push to a non-`main` branch, and open a **Draft PR** whose Netlify Deploy Preview enables Reader Review Mode (`reader_review.js`). Subsequent `feedback_revision` (`v2`) runs consume exported `lifeos-review-feedback/v1` items to regenerate/edit *only* the flagged plates or prose spans and recompile onto the same preview branch. Keep un-illustrated WIP manuscripts strictly on preview/Draft PR branches rather than merging them into production `main`.
 *   **Public Repo Safety:** Never commit secrets, API keys, local machine paths, private Drive IDs, or generated binaries outside approved book assets, and always compile books via `generate_books.py` (never edit built `books/*/index.html` manually).

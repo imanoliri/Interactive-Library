@@ -1,43 +1,46 @@
-# Level 2 · Chapter Breakdown Template
+# Level 2 · Passage Blueprint Template (`books/<Book_Dir>/<Book_Slug>.md`)
 
-> Expand every chapter from `1. Outline` with **Locations**, **Relevant Characters**, **Key Events**, **Tactical / Cultural Beats**, **Target Words**, and **`[IMG:]` Art Cues** before drafting prose.
+> Partition every chapter from `1. Outline` into **`4–6` contiguous illustrated Passages** *before* writing prose or generating images.  
+> Validate Level 2 blueprints with: `python3 scripts/passage_markdown.py --check books/<Book_Dir>/<Book_Slug>.md --blueprint`  
+> Export Illustrator's shot list with: `python3 scripts/passage_markdown.py --shot-list books/<Book_Dir>/<Book_Slug>.md`
 
-## Chapter Breakdown Example (`heroic-saga`)
+## Passage Blueprint Example (`heroic-saga`)
 
-### Chapter 4: Battle of Durin's Chasm
-- **Target Words:** `~1,150 words` (battle chapter with extra tactical budget)
-- **Locations:** Subterranean fortified ledge overlooking Durin's Chasm — cold mineral air, deep abyss, two narrow stone bridges linking the mine approaches to the capital defenses.
-- **Relevant Characters:**
-  - **Alaric & Vaelor** — Adapting aerial dragon tactics to confined cavern airspaces.
-  - **Gawain** — Senior strategist analyzing chokepoint timing.
-  - **General Bhor** — Skeptical veteran dwarven commander defending the bridgehead with shield walls.
-- **Key Events:**
-  1. War preparation and candid debate between Bhor and Alaric over whether dragons can fight underground without open skies.
-  2. Opening wave of the goblin swarm surges across the two narrow stone bridges; Vaelor and the riders dive to scatter the vanguard.
-  3. **Enemy Counter-Move:** Goblin bowmen surge behind lines and drive the dragons upward, forcing dwarven infantry to hold the chokepoint on foot.
-  4. **Tactical Pivot:** When enemy archers overcommit onto the crowded bridge to suppress dwarven battlements, Gawain spots the opening; Bhor and Alaric launch the decisive second pass.
-- **Tone & Dialogue:** Crisp military councils (`~35%` dialogue), earned mutual respect between dwarves and riders, sensory cavern acoustics.
-- **Visual Cues (`Illustrator`):**
-  - `[IMG: ch04_war_council.jpg | Painterly high-fantasy RPG illustration of knights in red-crest steel armor and a braided-beard dwarven general leaning over a stone map inside a torchlit cavern hall, dramatic warm-cool contrast, no text]`
-  - `[IMG: ch04_chasm_strike.jpg | Wide dramatic fantasy painting of a sapphire-blue dragon diving through a colossal underground chasm breathing flame onto two stone bridges defended by dwarven shield walls, no text]`
+```markdown
+# Title: Valley of Dragons: Example Chronicle
 
----
+A crisp 2–3 sentence premise framing the stakes, allies, and frontier of the story.
 
-### Chapter N: `<Title>`
-- **Target Words:** `<~800–1,400 words>`
-- **Locations:** `<Primary setting, sensory atmosphere, geography/architecture>`
-- **Relevant Characters:** `<Named canon & new roles, emotional stakes, tactical/diplomatic stances>`
-- **Key Events:**
-  1. `<Beat 1>`
-  2. `<Beat 2>`
-  3. `<Enemy counter-move or complication>`
-  4. `<Resolution or chapter turn>`
-- **Tactical / Cultural / Thematic Beats:** `<What world detail, dilemma, or reflection grounds the chapter>`
-- **Visual Cues (`Illustrator`):**
-  - `[IMG: chNN_scene_a.jpg | Painterly RPG composition locked to Visual Lock Sheet, no text]`
-  - `[IMG: chNN_scene_b.jpg | Concrete dramatic scene matching breakdown props, no text]`
+- **Scale:** 8 chapters · ~850 words/ch + 1,200 extra words for climactic battles (~8,000 words). Accessible 3rd-person English, heroic tactical tone.
+
+# Chapter 1: A Call for Help
+
+## Passage: ch01_council_arrival
+- **Title:** Envoy at Castle Tarn
+- **Location:** Castle Tarn · Great Hall
+- **Characters:** Alaric, Gawain, Percival, Roric
+- **Summary:** Dwarven envoy Roric arrives at Castle Tarn warning that goblin forces have breached the mines of Khazad-Throm.
+- **Image:** Painterly high-fantasy RPG illustration of knights in silver steel armor with a small red dragon crest gathered around a stone war table with a braided-beard dwarven envoy inside a warm torchlit hall, no text.
+- **Beats:**
+  - Peace holds across the Valley as wagons roll below Castle Tarn.
+  - Dwarven envoy Roric arrives with urgent news of an invasion beneath Khazad-Throm.
+  - Alaric and Percival resolve to ride west to answer the call.
+
+## Passage: ch01_mountain_march
+- **Title:** Taking Wing Toward the Peaks
+- **Location:** Castle Tarn · Courtyard & Western Sky
+- **Characters:** Alaric, Vaelor, Gawain, Alderyth
+- **Summary:** The Dragon Riders mount their dragons at dawn and fly toward the western mountain passes.
+- **Image:** Wide daylight painterly RPG illustration of sapphire Vaelor and silver Alderyth lifting off from a weathered mountain keep toward snow-dusted western peaks, no text.
+- **Beats:**
+  - Riders saddle up while Castle Tarn prepares a home guard.
+  - Sapphire Vaelor and the wing ascend over pine ridges toward Khazad-Throm.
+```
 
 ## Level 2 Review Checklist (`reviewer`)
-- [ ] Every chapter explicitly lists Target Words, Locations, Relevant Characters, Key Events, and Cultural/Tactical Beats
-- [ ] Every standard chapter carries `4–6` unique lowercase `chNN_slug.jpg` `[IMG:]` cues (`4–8` for `elemental-wonder`) enforcing the Character-Intro Rule, Chapter-Title Payoff Rule, and Child-Safe Heroic Adventure tone
+- [ ] Passes `python3 scripts/passage_markdown.py --check <Book_Slug>.md --blueprint` cleanly (no missing metadata, no duplicate slugs)
+- [ ] Every chapter has `4–6` contiguous passages (`3–5` for short opening/epilogue chapters) with **zero plot gaps** between passages
+- [ ] **Character-Intro Rule:** Every major named actor appears in a passage `Image` brief within `1` scene of their introduction
+- [ ] **Chapter-Title Payoff Rule:** Every chapter's title milestone has its own dedicated passage
+- [ ] **Child-Safe Heroic Adventure:** Image briefs avoid blood/gore, snarling horror close-ups, wet dungeon terror, and foreground monsters
 - [ ] Zero continuity contradictions against `knowledge/` or prior published books
