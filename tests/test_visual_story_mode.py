@@ -1,0 +1,141 @@
+import json
+from pathlib import Path
+import tempfile
+import unittest
+
+from scripts.interactive_book_from_html import (
+    generate_interactive_book_from_html,
+    load_story_beats,
+)
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+
+
+class VisualStoryModeTests(unittest.TestCase):
+    def test_build_with_story_beats_embeds_json_and_ui_controls(self) -> None:
+        html_src = """<!DOCTYPE html>
+<html><body>
+<p>Intro premise.</p>
+<h1>Chapter 1: Arrival</h1>
+<p>Gaston handed Alaric the royal letter.</p>
+<img src="images/ch01_letter.jpg" alt="Herald offering letter" />
+</body></html>"""
+        beats_payload = {
+            "schema": "interactive-library-story-beats/v1",
+            "book_slug": "Test_Book",
+            "plates": [
+                {
+                    "asset_src": "images/ch01_letter.jpg",
+                    "title": "Royal Invitation",
+                    "location": "Castle Tarn",
+                    "characters": ["Alaric", "Gaston"],
+                    "summary": "Gaston delivers the invitation.",
+                    "beats": [
+                        "Herald Gaston arrives at Castle Tarn.",
+                        "He presents King Charles's letter.",
+                    ],
+                    "paragraph_range": "p1-p1",
+                }
+            ],
+        }
+        with tempfile.TemporaryDirectory() as tmp:
+            bdir = Path(tmp) / "books" / "Test_Book"
+            (bdir / "images").mkdir(parents=True)
+            (bdir / "contents").mkdir()
+            (bdir / "images" / "ch01_letter.jpg").write_bytes(b"fakejpg")
+            (bdir / "story_beats.json").write_text(
+                json.dumps(beats_payload), encoding="utf-8"
+            )
+            src_path = bdir / "Test_Book.html"
+            src_path.write_text(html_src, encoding="utf-8")
+
+            generate_interactive_book_from_html(
+                str(bdir).replace("\\", "/"), str(src_path).replace("\\", "/")
+            )
+            built = (bdir / "index.html").read_text(encoding="utf-8")
+            self.assertIn('data-has-story-beats="1"', built)
+            self.assertIn('id="storyBeatsData"', built)
+            self.assertIn('id="modalCaptionBar"', built)
+            self.assertIn('id="modalStorySheet"', built)
+            self.assertIn('id="modalStoryInfoBtn"', built)
+            self.assertIn('id="modalCaptionPinBtn"', built)
+            self.assertIn('id="readerModeToggle"', built)
+            self.assertIn("Royal Invitation", built)
+
+    def test_build_without_story_beats_sets_flag_zero(self) -> None:
+        html_src = """<!DOCTYPE html>
+<html><body>
+<p>Intro.</p>
+<h1>Chapter 1: Gate</h1>
+<p>Prose line.</p>
+<img src="images/ch01_gate.jpg" alt="Iron gate" />
+</body></html>"""
+        with tempfile.TemporaryDirectory() as tmp:
+            bdir = Path(tmp) / "books" / "Legacy_Book"
+            (bdir / "images").mkdir(parents=True)
+            (bdir / "contents").mkdir()
+            (bdir / "images" / "ch01_gate.jpg").write_bytes(b"fakejpg")
+            src_path = bdir / "Legacy_Book.html"
+            src_path.write_text(html_src, encoding="utf-8")
+
+            generate_interactive_book_from_html(
+                str(bdir).replace("\\", "/"), str(src_path).replace("\\", "/")
+            )
+            built = (bdir / "index.html").read_text(encoding="utf-8")
+            self.assertIn('data-has-story-beats="0"', built)
+            self.assertNotIn('id="storyBeatsData"', built)
+            self.assertIn('id="readerModeToggle"', built)
+
+    def test_story_beats_escapes_closing_script_tag(self) -> None:
+        html_src = """<!DOCTYPE html>
+<html><body>
+<p>Intro.</p>
+<h1>Chapter 1: Escape</h1>
+<p>Prose.</p>
+<img src="images/ch01_a.jpg" alt="Scene" />
+</body></html>"""
+        beats_payload = {
+            "schema": "interactive-library-story-beats/v1",
+            "plates": [
+                {
+                    "asset_src": "images/ch01_a.jpg",
+                    "title": "Test </script><script>alert(1)</script>",
+                    "location": "Hall",
+                    "characters": ["Alaric"],
+                    "summary": "Safe JSON embed.",
+                    "beats": ["Beat 1."],
+                }
+            ],
+        }
+        with tempfile.TemporaryDirectory() as tmp:
+            bdir = Path(tmp) / "books" / "Escape_Book"
+            (bdir / "images").mkdir(parents=True)
+            (bdir / "contents").mkdir()
+            (bdir / "images" / "ch01_a.jpg").write_bytes(b"fakejpg")
+            (bdir / "story_beats.json").write_text(
+                json.dumps(beats_payload), encoding="utf-8"
+            )
+            src_path = bdir / "Escape_Book.html"
+            src_path.write_text(html_src, encoding="utf-8")
+
+            loaded = load_story_beats(str(bdir))
+            self.assertIsNotNone(loaded)
+            generate_interactive_book_from_html(
+                str(bdir).replace("\\", "/"), str(src_path).replace("\\", "/")
+            )
+            built = (bdir / "index.html").read_text(encoding="utf-8")
+            self.assertIn(r"<\/script>", built)
+            self.assertNotIn("</script><script>alert(1)</script>", built)
+
+    def test_interactive_book_js_preserves_combat_guard_and_api(self) -> None:
+        js = (REPO_ROOT / "scripts" / "interactive_book.js").read_text(encoding="utf-8")
+        combat_idx = js.index("if (isCombatOpen)")
+        i_key_idx = js.index('e.key.toLowerCase() === "i"')
+        self.assertLess(combat_idx, i_key_idx)
+        self.assertIn("setReaderMode,", js)
+        self.assertIn("toggleStoryInfoSheet,", js)
+        self.assertIn("pauseModalAutoHide", js)
+
+
+if __name__ == "__main__":
+    unittest.main()

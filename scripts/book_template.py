@@ -17,11 +17,15 @@ INTERACTIVE_BOOK_TEMPLATE = """
     <link rel="stylesheet" href="magic_combat_system.css">
     <link rel="stylesheet" href="reader_review.css">
 </head>
-<body data-book-slug="{{ book_slug }}" data-has-cover="{{ '1' if has_cover else '0' }}" data-has-song="{{ '1' if has_song else '0' }}" data-has-poem="{{ '1' if has_poem else '0' }}">
+<body data-book-slug="{{ book_slug }}" data-has-cover="{{ '1' if has_cover else '0' }}" data-has-song="{{ '1' if has_song else '0' }}" data-has-poem="{{ '1' if has_poem else '0' }}" data-has-story-beats="{{ '1' if has_story_beats else '0' }}">
     <div id="readingProgressBar"></div>
     <h1>{{ title }}</h1>
     <div class="song-banner">
         <button id="mainSlideshowBtn" aria-label="Start Slideshow" onclick="startMainSlideshow()" title="Start Slideshow (S)">📽️ Slideshow</button>
+        <div class="reader-mode-toggle" id="readerModeToggle" role="group" aria-label="Reading mode">
+            <button id="modeStoryBtn" class="mode-toggle-btn is-active" type="button" onclick="setReaderMode('story')" aria-pressed="true" title="Full Story View">📖 Story</button>
+            <button id="modePictureBtn" class="mode-toggle-btn" type="button" onclick="setReaderMode('picture')" aria-pressed="false" title="Illustrated Picture Mode">🖼️ Picture Mode</button>
+        </div>
         {% if has_song %}
         <button id="songPlayPause" aria-label="Play/Pause" onclick="playSong()" data-song="song.mp3" title="Play/Pause Music (P)">▶️ Play</button>
         {% endif %}
@@ -43,7 +47,11 @@ INTERACTIVE_BOOK_TEMPLATE = """
         <button id="modalClose" aria-label="Close" onclick="syncAndCloseModal()" title="Close Fullscreen (S)">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 32px; height: 32px;"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
         </button>
-        <div id="modalInfo" class="modal-info"></div>
+        <div class="modal-top-left">
+            <div id="modalInfo" class="modal-info"></div>
+            <button id="modalStoryInfoBtn" class="modal-story-btn" type="button" aria-label="Story Info" aria-expanded="false" title="Story Info (I)">ⓘ Story Info</button>
+            <button id="modalCaptionPinBtn" class="modal-story-btn" type="button" aria-label="Toggle Captions" aria-pressed="true" title="Pin/Hide Captions">📌 Captions</button>
+        </div>
         <div class="modal-song-banner">
             {% if has_song %}
             <button id="modalSongPlayPause" class="modal-audio-btn round-btn" aria-label="Play/Pause" onclick="playSong()" title="Play/Pause Music (P)">▶️</button>
@@ -70,6 +78,8 @@ INTERACTIVE_BOOK_TEMPLATE = """
                 <button class="interval-btn" onclick="changeSlideshowInterval(1.0)" aria-label="Increase time">+</button>
             </div>
         </div>
+        <div id="modalCaptionBar" class="modal-caption-bar" aria-live="polite" hidden></div>
+        <aside id="modalStorySheet" class="modal-story-sheet" aria-label="Story Info" hidden></aside>
         <div class="modal-chap-nav">
             <button id="modalPrevChap" class="modal-chap-nav-btn" aria-label="Previous Chapter" title="Previous Chapter (Shift+Tab)">« Prev Chapter</button>
             <button id="modalNextChap" class="modal-chap-nav-btn" aria-label="Next Chapter" title="Next Chapter (Tab)">Next Chapter »</button>
@@ -93,6 +103,9 @@ INTERACTIVE_BOOK_TEMPLATE = """
         <button class="chapter-nav-btn btm-nav prev-chap" onclick="navChapter(-1)" aria-label="Previous Chapter" title="Previous Chapter (Shift+Tab)">&#10094; Previous Chapter</button>
         <button class="chapter-nav-btn btm-nav next-chap" onclick="navChapter(1)" aria-label="Next Chapter" title="Next Chapter (Tab)">Next Chapter &#10095;</button>
     </div>
+    {% if story_beats_json %}
+    <script id="storyBeatsData" type="application/json">{{ story_beats_json|safe }}</script>
+    {% endif %}
     <script src="interactive_book.js"></script>
     <script src="magic_combat_system.js"></script>
     <script src="reader_review.js" defer></script>
