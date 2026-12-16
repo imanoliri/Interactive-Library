@@ -253,6 +253,8 @@ def generate_static_html(
     has_song: bool = True,
     has_poem: bool = True,
     has_cover: bool = True,
+    has_story_beats: bool = False,
+    story_beats_json: str = "",
 ):
     template = Template(INTERACTIVE_BOOK_TEMPLATE)
     return template.render(
@@ -264,6 +266,8 @@ def generate_static_html(
         has_song=has_song,
         has_poem=has_poem,
         has_cover=has_cover,
+        has_story_beats=has_story_beats,
+        story_beats_json=story_beats_json,
     )
 
 
@@ -286,6 +290,21 @@ def save_html_to_content(data, contents_dir, name):
     filepath = f"{contents_dir}/{name}/{name}.html"
     Path(filepath).parent.mkdir(parents=True, exist_ok=True)
     save_html(data, filepath)
+
+
+def load_story_beats(bookdir: str):
+    if not bookdir:
+        return None
+    beats_path = os.path.join(bookdir, "story_beats.json")
+    if not os.path.isfile(beats_path):
+        return None
+    with open(beats_path, "r", encoding="utf-8") as f:
+        data = json.load(f)
+    if not isinstance(data, dict) or not isinstance(data.get("plates"), list):
+        raise ValueError(
+            f"Invalid story_beats.json in {bookdir}: expected object with 'plates' list"
+        )
+    return data
 
 
 def _derive_book_slug(bookdir: str) -> str:
@@ -323,6 +342,12 @@ def generate_interactive_book_from_html(bookdir: str, html_file_path: str):
         get_chapters_to_json(chapters, tab_names), f"{bookdir}/story_by_chapters.json"
     )
     chapters, tab_names = add_content_tab(chapters, tab_names, contents_dir)
+    story_beats = load_story_beats(bookdir)
+    story_beats_json = (
+        json.dumps(story_beats, ensure_ascii=False).replace("</", "<\\/")
+        if story_beats is not None
+        else ""
+    )
     interactive_book = generate_static_html(
         chapters,
         tab_names,
@@ -331,6 +356,8 @@ def generate_interactive_book_from_html(bookdir: str, html_file_path: str):
         has_song=os.path.isfile(f"{bookdir}/song.mp3"),
         has_poem=os.path.isfile(f"{bookdir}/poem.html"),
         has_cover=os.path.isfile(f"{bookdir}/cover.jpg"),
+        has_story_beats=(story_beats is not None),
+        story_beats_json=story_beats_json,
     )
 
     # Save book locally

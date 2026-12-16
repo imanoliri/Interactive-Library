@@ -36,10 +36,11 @@ Fill `docs/templates/ideas-brief-template.md` with concrete, non-generic anchors
 - **Targeted `v2` revisions (`feedback_revision`):** When invoked with structured Reader Feedback items (`lifeos-review-feedback/v1`) on an existing preview branch, scope specialist edits strictly to the flagged images, covers, poems, or paragraphs without rewriting untouched chapters.
 - **Lead-only operator questions:** Non-lead roles report gaps to you or the run journal; batch open continuity/creative questions cleanly rather than pinging the operator piecemeal.
 - **No silent shortcuts:** Do not skip `Outline` or `Breakdown`, and do not downgrade a `heroic-saga` or `elemental-wonder` pitch into a tiny bedtime story unless the brief explicitly picks `shorter-kids-tale`.
+- **Zero-Gap Visual Spine & `story_beats.json`:** Ensure the breakdown hits `4–6` plates per standard chapter, satisfies the **Character-Intro Rule** and **Chapter-Title Payoff Rule**, adheres to **Child-Safe Heroic Adventure** art direction, and ships `story_beats.json` (`interactive-library-story-beats/v1`) covering every image with zero plot gaps.
 
 ## 4. High-Level Gate G6 Sign-Off
 
 Before signing off on the finished book bundle:
 1. Verify tone, word scale, moral spine, and ending match the approved `Ideas & Concept Brief`.
-2. Confirm `Reviewer`'s 6–7 dimension chapter audit passed without unresolved `critical`/`high` findings.
+2. Confirm `Reviewer`'s 6–7 dimension chapter audit passed without unresolved `critical`/`high` findings (including zero-gap visual coverage and child-safe plate tone).
 3. Ensure any newly introduced characters, locations, factions, or series installments are proposed or recorded cleanly in `knowledge/` without contradicting published books, and `scripts/validate_knowledge.py` passes.

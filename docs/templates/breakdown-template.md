@@ -39,5 +39,5 @@
 
 ## Level 2 Review Checklist (`reviewer`)
 - [ ] Every chapter explicitly lists Target Words, Locations, Relevant Characters, Key Events, and Cultural/Tactical Beats
-- [ ] Every chapter carries `2–5` unique lowercase `chNN_slug.jpg` `[IMG:]` cues (`4–8` for `elemental-wonder`)
+- [ ] Every standard chapter carries `4–6` unique lowercase `chNN_slug.jpg` `[IMG:]` cues (`4–8` for `elemental-wonder`) enforcing the Character-Intro Rule, Chapter-Title Payoff Rule, and Child-Safe Heroic Adventure tone
 - [ ] Zero continuity contradictions against `knowledge/` or prior published books
