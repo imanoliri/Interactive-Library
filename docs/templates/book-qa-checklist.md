@@ -26,7 +26,7 @@ python3 scripts/validate_knowledge.py
 ## 3. Compiled Output & Technical QA Checks (`builder`)
 - [ ] Generated outputs exist: `index.html`, `story_by_chapters.json`, `interactive_book_images.json`, `interactive_book_media.json`, `interactive_book_parapragh_texts.json`, `interactive_book_word_count.json`, `contents/`
 - [ ] **`story_by_chapters.json` contains Chapter 1 through Chapter N** (confirm Intro block prevented Chapter 1 from being sliced off!)
-- [ ] Compiled `index.html` links `#readingProgressBar`, `.song-banner`, `.poem-btn`, `#readerModeToggle` (`🖼️ Picture Mode`), `#modalStoryInfoBtn` (`ⓘ Story Info`), chapter selector, and `interactive_book.css` (`touch-action: manipulation`, portrait mobile scaling)
+- [ ] Compiled `index.html` links `#readingProgressBar`, `.song-banner`, `.poem-btn`, `#modalStoryBar`, `#modalStoryToggleBtn` (`ⓘ Info`), chapter selector, and `interactive_book.css` (`touch-action: manipulation`, portrait mobile scaling)
 - [ ] When `story_beats.json` is present, `index.html` sets `data-has-story-beats="1"` and embeds `#storyBeatsData` cleanly
 - [ ] If combat is enabled: `.magic-circle-container` remains `aspect-ratio: 1 / 1` and all `enemy_metadata.json` keys match `images/*.jpg` verbatim
 - [ ] `books/manifest.json` lists the new book in the expected series position

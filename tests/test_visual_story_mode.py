@@ -12,7 +12,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 
 
 class VisualStoryModeTests(unittest.TestCase):
-    def test_build_with_story_beats_embeds_json_and_ui_controls(self) -> None:
+    def test_build_with_story_beats_embeds_json_and_streamlined_bar(self) -> None:
         html_src = """<!DOCTYPE html>
 <html><body>
 <p>Intro premise.</p>
@@ -55,11 +55,11 @@ class VisualStoryModeTests(unittest.TestCase):
             built = (bdir / "index.html").read_text(encoding="utf-8")
             self.assertIn('data-has-story-beats="1"', built)
             self.assertIn('id="storyBeatsData"', built)
-            self.assertIn('id="modalCaptionBar"', built)
-            self.assertIn('id="modalStorySheet"', built)
-            self.assertIn('id="modalStoryInfoBtn"', built)
-            self.assertIn('id="modalCaptionPinBtn"', built)
-            self.assertIn('id="readerModeToggle"', built)
+            self.assertIn('id="modalStoryBar"', built)
+            self.assertIn('id="modalStoryToggleBtn"', built)
+            self.assertNotIn('id="readerModeToggle"', built)
+            self.assertNotIn('id="modalCaptionBar"', built)
+            self.assertNotIn('id="modalStorySheet"', built)
             self.assertIn("Royal Invitation", built)
 
     def test_build_without_story_beats_sets_flag_zero(self) -> None:
@@ -84,7 +84,8 @@ class VisualStoryModeTests(unittest.TestCase):
             built = (bdir / "index.html").read_text(encoding="utf-8")
             self.assertIn('data-has-story-beats="0"', built)
             self.assertNotIn('id="storyBeatsData"', built)
-            self.assertIn('id="readerModeToggle"', built)
+            self.assertIn('id="modalStoryBar"', built)
+            self.assertNotIn('id="readerModeToggle"', built)
 
     def test_story_beats_escapes_closing_script_tag(self) -> None:
         html_src = """<!DOCTYPE html>
@@ -127,13 +128,15 @@ class VisualStoryModeTests(unittest.TestCase):
             self.assertIn(r"<\/script>", built)
             self.assertNotIn("</script><script>alert(1)</script>", built)
 
-    def test_interactive_book_js_preserves_combat_guard_and_api(self) -> None:
+    def test_interactive_book_js_defines_three_way_selector_and_combat_guard(self) -> None:
         js = (REPO_ROOT / "scripts" / "interactive_book.js").read_text(encoding="utf-8")
         combat_idx = js.index("if (isCombatOpen)")
         i_key_idx = js.index('e.key.toLowerCase() === "i"')
         self.assertLess(combat_idx, i_key_idx)
-        self.assertIn("setReaderMode,", js)
-        self.assertIn("toggleStoryInfoSheet,", js)
+        self.assertIn("setStoryViewMode,", js)
+        self.assertIn("toggleStoryBar,", js)
+        self.assertIn("['summary', 'beats', 'passage']", js)
+        self.assertNotIn("picture-mode", js)
         self.assertIn("pauseModalAutoHide", js)
 
 
