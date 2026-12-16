@@ -79,15 +79,14 @@ Beyond standard text parsing, the engine injects rich interactivity directly int
     *   The "📽️ Slideshow" button triggers an automated cycle of all book images with a customizable time interval, accessible via the modal.
 *   **Visual Story Mode & `story_beats.json` (`#32`)**:
     *   Books may include `story_beats.json` (`schema: "interactive-library-story-beats/v1"`), embedded into `#storyBeatsData` by `generate_books.py`.
-    *   In `#fullscreenImgModal`, a docked comic caption bar + `📌 Captions` toggle and `ⓘ Story Info` sheet (`I` shortcut, auto-pausing active slideshows) surface scene titles, `Who`/`Where` chips, zero-gap story beats, and expandable exact prose (gracefully falling back to `<img alt>` on older books).
-    *   In `.song-banner`, `📖 Story | 🖼️ Picture Mode` switches chapters into a comic-strip sequence of illustrated Story Beat panels.
+    *   In `#fullscreenImgModal`, a unified bottom story bar (`#modalStoryBar`) with an `ⓘ Info` toggle (`I` shortcut), compact single-line `📍 Location · Characters` metadata, and a 3-way selector (`Summary | Beats | Passage`) surfaces zero-gap context (auto-pausing active slideshows on `Beats`/`Passage` and gracefully falling back to `<img alt>` on older books).
 *   **Keyboard Navigation**:
     *   `Tab` / `Shift + Tab`: Navigate to the Next / Previous Chapter (works consistently across Reading and Slideshow modes, and instantly wakes up hidden UI).
     *   `Left Arrow` / `Right Arrow`: Manually step backward or forward through images in the Slideshow Modal (also wakes up the UI).
     *   `Escape`: Immediately close active overlays and modals.
     *   `Spacebar`: Start/Stop the automated Slideshow animation, or toggle Play/Pause for the audio player if the Poem Modal is active.
     *   `S`: Toggle the Fullscreen Slideshow mode.
-    *   `I`: Toggle `ⓘ Story Info` sheet inside Fullscreen Slideshow mode (automatically pauses active slideshow; or Enemy Dossier during Combat).
+    *   `I`: Toggle the fullscreen story bar inside `#fullscreenImgModal` (or Enemy Dossier during Combat).
     *   `O`: Toggle the Poem Modal.
     *   `P`: Toggle the background song Play/Pause.
     *   `C`: Toggle the Chapter Selector.

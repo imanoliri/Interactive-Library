@@ -23,12 +23,6 @@ document.addEventListener('DOMContentLoaded', () => {
         showTab(lastIdx);
     }
     loadEmbeddedStoryBeats();
-    const savedMode = localStorage.getItem('reader_view_mode');
-    if (savedMode === 'picture') {
-        setReaderMode('picture');
-    } else {
-        setReaderMode('story');
-    }
     updateProgressBar();
     window.addEventListener('scroll', updateProgressBar);
 })
@@ -240,9 +234,11 @@ let modalUiTimeout = null;
 let lastAwakenTime = 0;
 let isHoveringUi = false;
 let isReviewUiPinned = false;
-let isStoryInfoOpen = false;
-let isStoryProseOpen = false;
-let isCaptionsPinned = localStorage.getItem('reader_captions_pinned') !== '0';
+const VALID_STORY_MODES = ['summary', 'beats', 'passage'];
+let isStoryBarVisible = localStorage.getItem('reader_story_bar_visible') !== '0';
+let storyViewMode = VALID_STORY_MODES.includes(localStorage.getItem('reader_story_view_mode'))
+    ? localStorage.getItem('reader_story_view_mode')
+    : 'summary';
 let storyBeatsMap = {};
 
 function _normAssetKey(src) {
@@ -276,11 +272,15 @@ function loadEmbeddedStoryBeats() {
                     if (key) storyBeatsMap[key] = plate;
                 });
                 if (modal && modal.style.display === 'flex') {
-                    renderStoryOverlay(currentImgIndex);
+                    renderStoryBar(currentImgIndex);
                 }
             })
             .catch(() => {});
     }
+}
+
+function _isStoryExpanded() {
+    return isStoryBarVisible && storyViewMode !== 'summary';
 }
 
 function resetModalHideTimeout() {
@@ -293,10 +293,10 @@ function resetModalHideTimeout() {
         clearTimeout(modalUiTimeout);
     }
 
-    if (isHoveringUi || isReviewUiPinned || isStoryInfoOpen) return;
+    if (isHoveringUi || isReviewUiPinned || _isStoryExpanded()) return;
 
     modalUiTimeout = setTimeout(() => {
-        if (!isHoveringUi && !isReviewUiPinned && !isStoryInfoOpen) {
+        if (!isHoveringUi && !isReviewUiPinned && !_isStoryExpanded()) {
             modal.classList.add('hide-ui');
         }
     }, 2800);
@@ -307,8 +307,7 @@ const uiSelectors = [
     '.slideshow-controls',
     '.modal-song-banner',
     '.modal-top-left',
-    '.modal-caption-bar',
-    '.modal-story-sheet',
+    '.modal-story-bar',
     '#modalClose',
     '.modal-chap-nav',
     '.modal-nav-btn'
@@ -336,24 +335,25 @@ modal.addEventListener('click', resetModalHideTimeout);
 modal.addEventListener('touchstart', resetModalHideTimeout, { passive: true });
 
 const modalInfo = document.getElementById("modalInfo");
-const modalStoryInfoBtn = document.getElementById("modalStoryInfoBtn");
-const modalCaptionPinBtn = document.getElementById("modalCaptionPinBtn");
-const modalCaptionBar = document.getElementById("modalCaptionBar");
-const modalStorySheet = document.getElementById("modalStorySheet");
+const modalStoryToggleBtn = document.getElementById("modalStoryToggleBtn");
+const modalStoryBar = document.getElementById("modalStoryBar");
 const prevBtn = document.getElementById("modalPrev");
 const nextBtn = document.getElementById("modalNext");
 const prevChapBtn = document.getElementById("modalPrevChap");
 const nextChapBtn = document.getElementById("modalNextChap");
 
-const images = Array.from(document.querySelectorAll("img")).filter(img => img.id !== "modalImg" && !img.hasAttribute("data-picture-panel-img"));
+const images = Array.from(document.querySelectorAll("img")).filter(img => img.id !== "modalImg");
 let currentImgIndex = 0;
 
 function resizeModalImg() {
     if (!modalImg || !modalImg.naturalWidth) return;
     const intrinsicRatio = modalImg.naturalWidth / modalImg.naturalHeight;
-    const reservedBottom = (modal && modal.classList.contains('has-pinned-caption')) ? 175 : 0;
+    let reservedBottom = 0;
+    if (modal && modal.classList.contains('has-story-bar')) {
+        reservedBottom = modal.classList.contains('is-story-expanded') ? 230 : 155;
+    }
     const maxHeightPx = reservedBottom
-        ? Math.max(200, window.innerHeight - reservedBottom)
+        ? Math.max(190, window.innerHeight - reservedBottom)
         : Math.round(window.innerHeight * 0.95);
     const maxWidthPx = Math.round(window.innerWidth * 0.95);
     const windowRatio = maxWidthPx / maxHeightPx;
@@ -470,8 +470,7 @@ function updateModalImage(index) {
     }
 
     if (typeof resetSlideshowTimer === 'function') resetSlideshowTimer();
-    isStoryProseOpen = false;
-    renderStoryOverlay(index);
+    renderStoryBar(index);
     document.dispatchEvent(new CustomEvent('interactivebook:modalchange', {
         detail: getCurrentImageMeta()
     }));
@@ -546,262 +545,116 @@ function getStoryBeatForImage(imgIndex) {
     };
 }
 
-function renderStoryOverlay(imgIndex) {
+function renderStoryBar(imgIndex) {
     if (!modal) return;
     const beat = getStoryBeatForImage(imgIndex);
+    const hasContent = Boolean(beat.title || beat.summary || beat.beats.length || beat.proseExcerpt.length);
+    const visible = isStoryBarVisible && hasContent;
+    const expanded = visible && storyViewMode !== 'summary';
 
-    modal.classList.toggle('has-pinned-caption', isCaptionsPinned && !isStoryInfoOpen);
-    modal.classList.toggle('story-sheet-open', isStoryInfoOpen);
+    modal.classList.toggle('has-story-bar', visible);
+    modal.classList.toggle('is-story-expanded', expanded);
 
-    if (modalStoryInfoBtn) {
-        modalStoryInfoBtn.setAttribute('aria-expanded', isStoryInfoOpen ? 'true' : 'false');
-        modalStoryInfoBtn.classList.toggle('is-active', isStoryInfoOpen);
+    if (modalStoryToggleBtn) {
+        modalStoryToggleBtn.setAttribute('aria-pressed', isStoryBarVisible ? 'true' : 'false');
+        modalStoryToggleBtn.classList.toggle('is-active', isStoryBarVisible);
+        modalStoryToggleBtn.textContent = isStoryBarVisible ? 'ⓘ Info: On' : 'ⓘ Info: Off';
     }
-    if (modalCaptionPinBtn) {
-        modalCaptionPinBtn.setAttribute('aria-pressed', isCaptionsPinned ? 'true' : 'false');
-        modalCaptionPinBtn.classList.toggle('is-active', isCaptionsPinned);
-        modalCaptionPinBtn.textContent = isCaptionsPinned ? '📌 Captions: On' : '📌 Captions: Off';
+
+    if (!modalStoryBar) return;
+    modalStoryBar.textContent = '';
+    if (!visible) {
+        modalStoryBar.hidden = true;
+        return;
     }
 
-    if (modalCaptionBar) {
-        modalCaptionBar.textContent = '';
-        if (!isCaptionsPinned || isStoryInfoOpen || !beat.title) {
-            modalCaptionBar.hidden = true;
-        } else {
-            modalCaptionBar.hidden = false;
-            const main = _domEl('div', 'modal-caption-main');
-            const headRow = _domEl('div', 'modal-caption-head');
-            headRow.appendChild(_domEl('strong', 'modal-caption-title', beat.title));
-            const chipsWrap = _domEl('div', 'modal-caption-chips');
-            if (beat.location) chipsWrap.appendChild(_domEl('span', 'story-chip is-place', beat.location));
-            beat.characters.slice(0, 3).forEach((name) => {
-                chipsWrap.appendChild(_domEl('span', 'story-chip', name));
-            });
-            if (chipsWrap.childNodes.length) headRow.appendChild(chipsWrap);
-            main.appendChild(headRow);
-            if (beat.summary) {
-                main.appendChild(_domEl('p', 'modal-caption-summary', beat.summary));
-            }
-            const moreBtn = _domEl('button', 'modal-caption-more-btn', 'ⓘ Full beats');
-            moreBtn.type = 'button';
-            moreBtn.addEventListener('click', (e) => {
-                e.stopPropagation();
-                toggleStoryInfoSheet(true);
-            });
-            modalCaptionBar.appendChild(main);
-            modalCaptionBar.appendChild(moreBtn);
+    modalStoryBar.hidden = false;
+    const head = _domEl('div', 'story-bar-head');
+    const titleWrap = _domEl('div', 'story-bar-title-wrap');
+    titleWrap.appendChild(_domEl('strong', 'story-bar-title', beat.title));
+
+    if (beat.location || beat.characters.length) {
+        const metaLine = _domEl('div', 'story-bar-meta-line');
+        if (beat.location) {
+            metaLine.appendChild(_domEl('span', 'story-meta-place', `📍 ${beat.location}`));
         }
-    }
-
-    if (modalStorySheet) {
-        modalStorySheet.textContent = '';
-        if (!isStoryInfoOpen) {
-            modalStorySheet.hidden = true;
-        } else {
-            modalStorySheet.hidden = false;
-            const header = _domEl('div', 'story-sheet-header');
-            const titleBlock = _domEl('div', 'story-sheet-title-block');
-            const eyebrowParts = [beat.chapterTitle, beat.location].filter(Boolean);
-            if (eyebrowParts.length) {
-                titleBlock.appendChild(_domEl('div', 'story-sheet-eyebrow', eyebrowParts.join(' · ')));
-            }
-            titleBlock.appendChild(_domEl('h3', 'story-sheet-title', beat.title));
-            const closeBtn = _domEl('button', 'story-sheet-close', '✕');
-            closeBtn.type = 'button';
-            closeBtn.setAttribute('aria-label', 'Close story info');
-            closeBtn.addEventListener('click', (e) => {
-                e.stopPropagation();
-                toggleStoryInfoSheet(false);
-            });
-            header.appendChild(titleBlock);
-            header.appendChild(closeBtn);
-            modalStorySheet.appendChild(header);
-
-            if (beat.location || beat.characters.length) {
-                const chips = _domEl('div', 'story-sheet-chips');
-                if (beat.location) chips.appendChild(_domEl('span', 'story-chip is-place', beat.location));
-                beat.characters.forEach((name) => {
-                    chips.appendChild(_domEl('span', 'story-chip', name));
-                });
-                modalStorySheet.appendChild(chips);
-            }
-
-            if (beat.beats.length) {
-                const list = _domEl('ul', 'story-sheet-beats');
-                beat.beats.forEach((b) => {
-                    list.appendChild(_domEl('li', '', b));
-                });
-                modalStorySheet.appendChild(list);
-            }
-
-            if (beat.proseExcerpt.length) {
-                const proseWrap = _domEl('div', 'story-sheet-prose-wrap');
-                const proseBtn = _domEl(
-                    'button',
-                    'story-sheet-prose-btn',
-                    isStoryProseOpen
-                        ? `▾ Hide exact passage (${beat.proseExcerpt.length} paragraphs)`
-                        : `▸ Read exact passage (${beat.proseExcerpt.length} paragraphs)`
-                );
-                proseBtn.type = 'button';
-                proseBtn.addEventListener('click', (e) => {
-                    e.stopPropagation();
-                    isStoryProseOpen = !isStoryProseOpen;
-                    renderStoryOverlay(currentImgIndex);
-                });
-                proseWrap.appendChild(proseBtn);
-                if (isStoryProseOpen) {
-                    const proseBox = _domEl('div', 'story-sheet-prose');
-                    beat.proseExcerpt.forEach((txt) => {
-                        proseBox.appendChild(_domEl('p', '', txt));
-                    });
-                    proseWrap.appendChild(proseBox);
-                }
-                modalStorySheet.appendChild(proseWrap);
-            }
+        if (beat.location && beat.characters.length) {
+            metaLine.appendChild(_domEl('span', 'story-meta-sep', '·'));
         }
+        if (beat.characters.length) {
+            metaLine.appendChild(_domEl('span', 'story-meta-chars', beat.characters.join(', ')));
+        }
+        titleWrap.appendChild(metaLine);
     }
+
+    const selector = _domEl('div', 'story-mode-selector');
+    selector.setAttribute('role', 'group');
+    selector.setAttribute('aria-label', 'Story detail level');
+    const modes = [
+        { id: 'summary', label: 'Summary', disabled: false },
+        { id: 'beats', label: 'Beats', disabled: false },
+        { id: 'passage', label: 'Passage', disabled: beat.proseExcerpt.length === 0 },
+    ];
+    modes.forEach((m) => {
+        const btn = _domEl('button', `story-mode-btn${storyViewMode === m.id ? ' is-active' : ''}`, m.label);
+        btn.type = 'button';
+        btn.setAttribute('data-story-mode', m.id);
+        btn.setAttribute('aria-pressed', storyViewMode === m.id ? 'true' : 'false');
+        if (m.disabled) btn.disabled = true;
+        btn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            setStoryViewMode(m.id);
+        });
+        selector.appendChild(btn);
+    });
+
+    head.appendChild(titleWrap);
+    head.appendChild(selector);
+    modalStoryBar.appendChild(head);
+
+    const body = _domEl('div', 'story-bar-body');
+    if (storyViewMode === 'beats' && beat.beats.length) {
+        const list = _domEl('ul', 'story-bar-beats');
+        beat.beats.forEach((b) => list.appendChild(_domEl('li', '', b)));
+        body.appendChild(list);
+    } else if (storyViewMode === 'passage' && beat.proseExcerpt.length) {
+        const passageBox = _domEl('div', 'story-bar-passage');
+        beat.proseExcerpt.forEach((txt) => passageBox.appendChild(_domEl('p', '', txt)));
+        body.appendChild(passageBox);
+    } else if (beat.summary) {
+        body.appendChild(_domEl('p', 'story-bar-summary', beat.summary));
+    }
+    modalStoryBar.appendChild(body);
 }
 
-function toggleStoryInfoSheet(forceState) {
-    const next = typeof forceState === 'boolean' ? forceState : !isStoryInfoOpen;
-    if (next && !isStoryInfoOpen && slideshowIntervalId) {
+function setStoryViewMode(mode) {
+    const normalized = VALID_STORY_MODES.includes(mode) ? mode : 'summary';
+    storyViewMode = normalized;
+    isStoryBarVisible = true;
+    localStorage.setItem('reader_story_view_mode', normalized);
+    localStorage.setItem('reader_story_bar_visible', '1');
+    if (normalized !== 'summary' && slideshowIntervalId) {
         toggleSlideshow();
     }
-    isStoryInfoOpen = next;
-    renderStoryOverlay(currentImgIndex);
+    renderStoryBar(currentImgIndex);
     resizeModalImg();
     resetModalHideTimeout();
 }
 
-function toggleCaptionsPinned() {
-    isCaptionsPinned = !isCaptionsPinned;
-    localStorage.setItem('reader_captions_pinned', isCaptionsPinned ? '1' : '0');
-    renderStoryOverlay(currentImgIndex);
+function toggleStoryBar(forceVisible) {
+    const next = typeof forceVisible === 'boolean' ? forceVisible : !isStoryBarVisible;
+    isStoryBarVisible = next;
+    localStorage.setItem('reader_story_bar_visible', next ? '1' : '0');
+    renderStoryBar(currentImgIndex);
     resizeModalImg();
     resetModalHideTimeout();
 }
 
-if (modalStoryInfoBtn) {
-    modalStoryInfoBtn.addEventListener('click', (e) => {
+if (modalStoryToggleBtn) {
+    modalStoryToggleBtn.addEventListener('click', (e) => {
         e.stopPropagation();
-        toggleStoryInfoSheet();
+        toggleStoryBar();
     });
-}
-if (modalCaptionPinBtn) {
-    modalCaptionPinBtn.addEventListener('click', (e) => {
-        e.stopPropagation();
-        toggleCaptionsPinned();
-    });
-}
-
-function buildPictureStrips() {
-    const tabs = Array.from(document.querySelectorAll('.tab'));
-    tabs.forEach((tab) => {
-        if (tab.querySelector('.picture-mode-strip')) return;
-        const tabImgs = images.filter((img) => img.closest('.tab') === tab);
-        if (!tabImgs.length) return;
-        tab.classList.add('has-picture-strip');
-
-        const strip = _domEl('section', 'picture-mode-strip');
-        const header = _domEl('div', 'picture-strip-header');
-        header.appendChild(_domEl('span', 'picture-strip-count', `${tabImgs.length} story illustration${tabImgs.length === 1 ? '' : 's'}`));
-        const playBtnLocal = _domEl('button', 'picture-strip-open-btn', '📽️ Open Fullscreen');
-        playBtnLocal.type = 'button';
-        playBtnLocal.addEventListener('click', () => {
-            const firstIdx = images.indexOf(tabImgs[0]);
-            if (firstIdx !== -1) {
-                currentImgIndex = firstIdx;
-                lastAwakenTime = Date.now();
-                modal.style.display = 'flex';
-                resetModalHideTimeout();
-                updateModalImage(currentImgIndex);
-            }
-        });
-        header.appendChild(playBtnLocal);
-        strip.appendChild(header);
-
-        const grid = _domEl('div', 'picture-strip-grid');
-        tabImgs.forEach((img, localIdx) => {
-            const globalIdx = images.indexOf(img);
-            const beat = getStoryBeatForImage(globalIdx);
-            const card = _domEl('article', 'picture-panel-card');
-
-            const thumbBtn = _domEl('button', 'picture-panel-thumb');
-            thumbBtn.type = 'button';
-            thumbBtn.setAttribute('aria-label', `Open ${beat.title} fullscreen`);
-            const cloneImg = document.createElement('img');
-            cloneImg.src = img.getAttribute('src') || '';
-            cloneImg.alt = beat.title;
-            cloneImg.setAttribute('data-picture-panel-img', '1');
-            cloneImg.loading = 'lazy';
-            thumbBtn.appendChild(cloneImg);
-            thumbBtn.addEventListener('click', () => {
-                if (globalIdx !== -1) {
-                    currentImgIndex = globalIdx;
-                    lastAwakenTime = Date.now();
-                    modal.style.display = 'flex';
-                    resetModalHideTimeout();
-                    updateModalImage(currentImgIndex);
-                }
-            });
-            card.appendChild(thumbBtn);
-
-            const body = _domEl('div', 'picture-panel-body');
-            const metaRow = _domEl('div', 'picture-panel-meta');
-            metaRow.appendChild(_domEl('span', 'picture-panel-num', `Panel ${localIdx + 1} of ${tabImgs.length}`));
-            if (beat.location) metaRow.appendChild(_domEl('span', 'story-chip is-place', beat.location));
-            body.appendChild(metaRow);
-
-            body.appendChild(_domEl('h3', 'picture-panel-title', beat.title));
-
-            if (beat.characters.length) {
-                const chips = _domEl('div', 'picture-panel-chips');
-                beat.characters.forEach((c) => chips.appendChild(_domEl('span', 'story-chip', c)));
-                body.appendChild(chips);
-            }
-
-            if (beat.beats.length) {
-                const ul = _domEl('ul', 'picture-panel-beats');
-                beat.beats.forEach((b) => ul.appendChild(_domEl('li', '', b)));
-                body.appendChild(ul);
-            }
-
-            if (beat.proseExcerpt.length) {
-                const details = _domEl('details', 'picture-panel-prose');
-                details.appendChild(_domEl('summary', '', `Read exact passage (${beat.proseExcerpt.length} paragraphs)`));
-                beat.proseExcerpt.forEach((txt) => details.appendChild(_domEl('p', '', txt)));
-                body.appendChild(details);
-            }
-
-            card.appendChild(body);
-            grid.appendChild(card);
-        });
-
-        strip.appendChild(grid);
-        tab.appendChild(strip);
-    });
-}
-
-function setReaderMode(mode) {
-    const normalized = mode === 'picture' ? 'picture' : 'story';
-    if (normalized === 'picture') {
-        buildPictureStrips();
-    }
-    if (document.body) {
-        document.body.classList.toggle('picture-mode', normalized === 'picture');
-    }
-    const storyBtn = document.getElementById('modeStoryBtn');
-    const picBtn = document.getElementById('modePictureBtn');
-    if (storyBtn) {
-        storyBtn.classList.toggle('is-active', normalized === 'story');
-        storyBtn.setAttribute('aria-pressed', normalized === 'story' ? 'true' : 'false');
-    }
-    if (picBtn) {
-        picBtn.classList.toggle('is-active', normalized === 'picture');
-        picBtn.setAttribute('aria-pressed', normalized === 'picture' ? 'true' : 'false');
-    }
-    localStorage.setItem('reader_view_mode', normalized);
 }
 
 function getCurrentChapterMeta() {
@@ -843,8 +696,8 @@ window.InteractiveBookReader = {
     getCurrentImageMeta,
     getCurrentChapterMeta,
     getBookSlug,
-    setReaderMode,
-    toggleStoryInfoSheet,
+    setStoryViewMode,
+    toggleStoryBar,
     pauseModalAutoHide(pinned) {
         isReviewUiPinned = Boolean(pinned);
         resetModalHideTimeout();
@@ -925,9 +778,6 @@ function toggleSlideshow() {
 
 function syncAndCloseModal() {
     modal.style.display = "none";
-    isStoryInfoOpen = false;
-    isStoryProseOpen = false;
-    if (modalStorySheet) modalStorySheet.hidden = true;
     if (slideshowIntervalId) {
         // Auto-kill the background process so it doesn't leak memory and jump state around
         toggleSlideshow();
@@ -1058,8 +908,7 @@ modal.addEventListener("click", (e) => {
         e.target !== document.getElementById('fightEnemyBtn') &&
         !e.target.closest('.modal-song-banner') &&
         !e.target.closest('.modal-top-left') &&
-        !e.target.closest('.modal-caption-bar') &&
-        !e.target.closest('.modal-story-sheet') &&
+        !e.target.closest('.modal-story-bar') &&
         !e.target.closest('.slideshow-controls') &&
         !e.target.closest('#gameUIContainer') &&
         !e.target.closest('#rrModalBar') &&
@@ -1172,7 +1021,7 @@ document.addEventListener("keydown", (e) => {
     if (isSlideshowOpen) {
         if (e.key.toLowerCase() === "i") {
             e.preventDefault();
-            toggleStoryInfoSheet();
+            toggleStoryBar();
         } else if (e.key === "ArrowLeft") {
             resetModalHideTimeout();
             prevBtn.click();
@@ -1180,8 +1029,8 @@ document.addEventListener("keydown", (e) => {
             resetModalHideTimeout();
             nextBtn.click();
         } else if (e.key === "Escape") {
-            if (isStoryInfoOpen) {
-                toggleStoryInfoSheet(false);
+            if (isStoryBarVisible && storyViewMode !== 'summary') {
+                setStoryViewMode('summary');
             } else {
                 syncAndCloseModal();
             }

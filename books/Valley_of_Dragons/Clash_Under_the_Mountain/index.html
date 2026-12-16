@@ -13,10 +13,6 @@
     <h1>The Valley of Dragons 3 - Clash Under the Mountain</h1>
     <div class="song-banner">
         <button id="mainSlideshowBtn" aria-label="Start Slideshow" onclick="startMainSlideshow()" title="Start Slideshow (S)">📽️ Slideshow</button>
-        <div class="reader-mode-toggle" id="readerModeToggle" role="group" aria-label="Reading mode">
-            <button id="modeStoryBtn" class="mode-toggle-btn is-active" type="button" onclick="setReaderMode('story')" aria-pressed="true" title="Full Story View">📖 Story</button>
-            <button id="modePictureBtn" class="mode-toggle-btn" type="button" onclick="setReaderMode('picture')" aria-pressed="false" title="Illustrated Picture Mode">🖼️ Picture Mode</button>
-        </div>
         
         <button id="songPlayPause" aria-label="Play/Pause" onclick="playSong()" data-song="song.mp3" title="Play/Pause Music (P)">▶️ Play</button>
         
@@ -40,8 +36,7 @@
         </button>
         <div class="modal-top-left">
             <div id="modalInfo" class="modal-info"></div>
-            <button id="modalStoryInfoBtn" class="modal-story-btn" type="button" aria-label="Story Info" aria-expanded="false" title="Story Info (I)">ⓘ Story Info</button>
-            <button id="modalCaptionPinBtn" class="modal-story-btn" type="button" aria-label="Toggle Captions" aria-pressed="true" title="Pin/Hide Captions">📌 Captions</button>
+            <button id="modalStoryToggleBtn" class="modal-story-btn" type="button" aria-label="Toggle Story Bar" aria-pressed="true" title="Toggle Story Info (I)">ⓘ Info</button>
         </div>
         <div class="modal-song-banner">
             
@@ -191,8 +186,7 @@
                 <button class="interval-btn" onclick="changeSlideshowInterval(1.0)" aria-label="Increase time">+</button>
             </div>
         </div>
-        <div id="modalCaptionBar" class="modal-caption-bar" aria-live="polite" hidden></div>
-        <aside id="modalStorySheet" class="modal-story-sheet" aria-label="Story Info" hidden></aside>
+        <section id="modalStoryBar" class="modal-story-bar" aria-live="polite" hidden></section>
         <div class="modal-chap-nav">
             <button id="modalPrevChap" class="modal-chap-nav-btn" aria-label="Previous Chapter" title="Previous Chapter (Shift+Tab)">« Prev Chapter</button>
             <button id="modalNextChap" class="modal-chap-nav-btn" aria-label="Next Chapter" title="Next Chapter (Tab)">Next Chapter »</button>
