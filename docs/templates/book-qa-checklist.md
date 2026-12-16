@@ -5,7 +5,8 @@
 ## 1. Required Baseline Files (`books/<Book_Dir>/`)
 - [ ] Single source HTML `<Book_Slug>.html` (not `index.html`) containing the **Intro block before `<h1>Chapter 1: ...</h1>`** plus `<h1>` chapters, `<p>`, and `<img src="images/...">`
 - [ ] `cover.jpg` (verified JPEG, zero embedded text/watermarks)
-- [ ] `images/` directory with all scene `.jpg` assets referenced by HTML (zero `.png` or `.zip` leftovers)
+- [ ] `images/` directory with all scene `.jpg` assets referenced by HTML (zero `.png` or `.zip` leftovers; `4–6` plates per standard chapter with Child-Safe Heroic Adventure framing and zero blood/horror)
+- [ ] `story_beats.json` (`schema: "interactive-library-story-beats/v1"`) matching `interactive_book_images.json` 1:1 in order with `title`, `location`, `characters[]`, `summary`, and `beats[]` for Fullscreen `ⓘ Story Info` and `🖼️ Picture Mode`
 - [ ] `poem.html` (`<strong>` title + 5–6 rhyming 4-line stanzas)
 - [ ] `song.mp3` (verified playable audio track from Suno upload or Lyria)
 - [ ] `meta.json` (`title`, `author`, `tags[]`, `blurb`, `children_order[]`) and updated series `meta.json` `children_order` if inside a series
@@ -25,7 +26,8 @@ python3 scripts/validate_knowledge.py
 ## 3. Compiled Output & Technical QA Checks (`builder`)
 - [ ] Generated outputs exist: `index.html`, `story_by_chapters.json`, `interactive_book_images.json`, `interactive_book_media.json`, `interactive_book_parapragh_texts.json`, `interactive_book_word_count.json`, `contents/`
 - [ ] **`story_by_chapters.json` contains Chapter 1 through Chapter N** (confirm Intro block prevented Chapter 1 from being sliced off!)
-- [ ] Compiled `index.html` links `#readingProgressBar`, `.song-banner`, `.poem-btn`, chapter selector, and `interactive_book.css` (`touch-action: manipulation`, portrait mobile scaling)
+- [ ] Compiled `index.html` links `#readingProgressBar`, `.song-banner`, `.poem-btn`, `#readerModeToggle` (`🖼️ Picture Mode`), `#modalStoryInfoBtn` (`ⓘ Story Info`), chapter selector, and `interactive_book.css` (`touch-action: manipulation`, portrait mobile scaling)
+- [ ] When `story_beats.json` is present, `index.html` sets `data-has-story-beats="1"` and embeds `#storyBeatsData` cleanly
 - [ ] If combat is enabled: `.magic-circle-container` remains `aspect-ratio: 1 / 1` and all `enemy_metadata.json` keys match `images/*.jpg` verbatim
 - [ ] `books/manifest.json` lists the new book in the expected series position
 
