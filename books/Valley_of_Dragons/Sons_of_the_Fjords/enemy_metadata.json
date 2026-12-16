@@ -1,0 +1,34 @@
+{
+  "images/ch04_draugr_ambush.jpg": {
+    "description": "A frost-rimed undead barrow captain clad in rusted mail and a horned bone helm, wielding a notched broadaxe with cold-blue light burning behind hollow eyes.",
+    "name": "Barrow-Draugr Captain",
+    "magicType": ["Undead", "Darkness"],
+    "physicality": "Medium",
+    "magicConfig": {
+      "strengthsCompound": true,
+      "weaknessesCompound": false,
+      "givesBonus": [true, true],
+      "givesWeakness": [true, true]
+    }
+  },
+  "images/ch06_tunnel_stone_troll.jpg": {
+    "description": "A craggy, moss-draped subterranean basalt giant awakened inside a flooded dwarven sea-mine, swinging boulder-thick fists through lantern-lit stone galleries.",
+    "name": "Tunnel Stone-Troll",
+    "magicType": "Earth",
+    "physicality": "Heavy"
+  },
+  "images/ch09_vaelor_vs_serpent.jpg": {
+    "description": "A colossal slate-blue abyssal titan ringed by barnacle-crusted dorsal plates, coiling through boiling brine and crackling sea-lightning across Serpent Sound.",
+    "name": "Fjord Sea-Serpent",
+    "magicType": ["Water", "Lightning"],
+    "physicality": "Heavy",
+    "lives": 2,
+    "powerBonus": 1,
+    "magicConfig": {
+      "strengthsCompound": true,
+      "weaknessesCompound": true,
+      "givesBonus": [true, true],
+      "givesWeakness": [true, true]
+    }
+  }
+}

@@ -54,6 +54,9 @@ def images_png_to_jpg(directory):
     if not os.path.isdir(directory):
         return
 
+    if not os.path.isdir(directory):
+        return
+
     for filename in os.listdir(directory):
         if filename.lower().endswith(".png"):
 
