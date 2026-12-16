@@ -23,6 +23,7 @@ Before compiling, confirm:
 3. When `poem.html` / `song.mp3` are present: `poem.html` starts with `<strong>Title</strong>` + 5–6 formatted stanzas; `song.mp3` is a non-empty verified audio file.
 4. `meta.json` has valid `title`, `author`, `tags[]`, `blurb`; if part of a series (e.g., `books/Valley_of_Dragons/meta.json`), its `children_order[]` already includes the new `<Book_Dir>` slug.
 5. If `enemy_metadata.json` exists, every top-level image key matches an actual file inside `images/` and uses valid Magic Circle element names.
+6. If `story_beats.json` exists, validate JSON schema (`plates[]`), confirm every `asset_src` matches `interactive_book_images.json` 1:1 in reading order, and verify `index.html` embeds `#storyBeatsData` (`data-has-story-beats="1"`).
 
 ## 3. Canonical Build & Validation Commands
 

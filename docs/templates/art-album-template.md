@@ -6,13 +6,13 @@
 
 Lock every recurring hero, companion, antagonist, faction crest, and setting palette before generating any plate:
 
-- **Art Style Lock (`heroic-saga` / `elemental-wonder` default):** Rich **painterly high-fantasy RPG illustration** — crisp forged armor, weathered stone and timber, distinct facial proportions, dramatic chiaroscuro lighting (warm firelight/amber torches vs. deep cobalt cavern shadows or sunlit valley greens). **Zero embedded text, zero signatures, zero watermarks, zero neon sci-fi glow.** *(Use warm storybook gouache only when preset is `shorter-kids-tale`.)*
+- **Art Style Lock (`heroic-saga` / `elemental-wonder` default):** Rich **painterly high-fantasy RPG illustration** — crisp forged armor, weathered stone and timber, distinct facial proportions, dramatic chiaroscuro lighting (warm firelight/amber torches vs. deep cobalt cavern shadows or sunlit valley greens), and **Child-Safe Heroic Adventure** framing (zero blood/gore, zero snarling horror close-ups, zero wet dungeon terror, zero foreground giant monsters). **Zero embedded text, zero signatures, zero watermarks, zero neon sci-fi glow.** *(Use warm storybook gouache only when preset is `shorter-kids-tale`.)*
 - **Hero & Companion Lock:** e.g. *Alaric — battle-worn silver steel plate with red dragon crest on chest/pauldrons, practical dark leather cloak; Vaelor — lean sapphire-blue dragon with broad leathery wings and golden-amber eyes.*
 - **Allies & Factions Lock:** e.g. *Dwarven warriors of Khazad-Throm — stout proportions, heavy iron/bronze engraved pauldrons, braided copper or white beards bound with iron rings; elven envoys — silver-filigree robes of forest blue.*
 - **Cover Framing (`cover.jpg`):** Portrait/square high-drama centerpiece (iconic villain on stone throne, dragon-knight silhouette before burning ruins, or glowing arcane tome/artifact). Leave the top `20–25%` clean of busy detail with **zero text overlays**.
 - **Format Standard:** Save directly as `.jpg` inside `books/<Book_Dir>/images/` (`generate_books.py` converts stray `.png` against white backgrounds).
 
-## 2. Chapter Scene Shot List (`2–5` plates/ch for `heroic-saga`; `4–8` for `elemental-wonder`)
+## 2. Chapter Scene Shot List (`4–6` plates/ch for zero-gap coverage; `4–8` for `elemental-wonder`)
 
 | Filename | Chapter | Action & Composition | Continuity Lock |
 |---|---|---|---|
