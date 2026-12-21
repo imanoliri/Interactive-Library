@@ -21,6 +21,9 @@ python3 generate_books.py
 
 # 2. Validate knowledge/ JSON schema & entity integrity
 python3 scripts/validate_knowledge.py
+
+# 3. Validate prose paragraph rhythm (blocks choppy 3+ single-sentence narrative runs)
+python3 scripts/validate_prose.py
 ```
 
 ## 3. Compiled Output & Technical QA Checks (`builder`)

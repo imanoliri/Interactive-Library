@@ -27,7 +27,11 @@ Never jump straight to prose. Deliver each level cleanly against its template:
 ## 2. Authentic Author Voice & Craft Rules
 
 - **Accessible Heroic Register:** Clear, vivid `"simple"` or `"medium"` 3rd-person English. Avoid purple thesaurus prose, modern slang, or condescending baby-talk.
-- **Dialogue & Rhythm (`heroic-saga`):** Aim for `30–45%` dialogue paragraphs where councils, diplomats, commanders, and companions debate choices, risk, honor, and tactics. Mix grounded narrative paragraphs (`35–70` words) with sharp single-sentence dramatic beats at turning points (e.g., *"Then, the quiet shattered."*).
+- **Dialogue & Rhythm (`heroic-saga`):** Aim for `30–45%` dialogue paragraphs where councils, diplomats, commanders, and companions debate choices, risk, honor, and tactics. Mix grounded narrative paragraphs (`35–85` words, `2–5` sentences) with rare single-sentence dramatic beats at turning points (e.g., *"Then, the quiet shattered."*).
+- **Paragraph Cohesion & Action-Beat Rule (Hard Gate):**
+  - **Never write 3 or more consecutive single-sentence narrative paragraphs.** Keep single-sentence narrative paragraphs well below `15%` of narrative paragraphs per chapter (published baseline across VoD I–IV & Paths of Magic is `3–8%`).
+  - **Keep a speaker's action beat in the same paragraph as their dialogue** (e.g., `Gaston followed his glance. "Sir Aubert. Bernier's household."` — never split a short action beat onto its own orphan line before the same character's quote).
+  - Verify every completed manuscript with `python3 scripts/validate_prose.py` (and `python3 scripts/passage_markdown.py --check <Book_Slug>.md`) before handing off to `reviewer`.
 - **Wonder & Observation (`elemental-wonder`):** Ground magical mastery in noticing how nature works (currents, refraction, air pressure, combustion, crystal essence) and creative survival against distinct creatures.
 - **Tactical & Worldbuilding Grounding:** Show terrain, chokepoints, logistics, trade, guild craft, fortifications, and why an enemy's counter-move forces adaptation (never give heroes effortless curbstomp wins).
 - **Internal Reflection & Unhurried Climaxes:** Give heroes brief moments of weight, doubt, or camaraderie with allies/companions before major confrontations, and write climactic battles/duels with genuine back-and-forth momentum.
