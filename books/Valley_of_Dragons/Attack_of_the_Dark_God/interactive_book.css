@@ -53,11 +53,15 @@ img:hover {
 /* Player row */
 .song-banner {
     display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     align-items: center;
-    width: 75ch;
-    gap: 14px;
+    width: min(75ch, 100%);
+    max-width: 100%;
+    gap: 12px 14px;
     padding: 1.25rem 1.5rem;
     margin: 0 auto;
+    box-sizing: border-box;
 }
 
 
@@ -134,7 +138,8 @@ img:hover {
 }
 
 #songVolume {
-    width: 30ch;
+    width: min(30ch, 100%);
+    max-width: 100%;
 }
 
 /* Poem */
@@ -290,6 +295,7 @@ img:hover {
 }
 
 #fullscreenImgModal.has-story-bar {
+    padding-top: 4.5rem;
     padding-bottom: 8.5rem;
     box-sizing: border-box;
 }
@@ -297,6 +303,8 @@ img:hover {
 /* Unified Slideshow Story Bar (3-way selector: Summary | Beats | Passage) */
 .modal-story-bar {
     width: min(880px, 92vw);
+    max-width: calc(100vw - 1.5rem);
+    box-sizing: border-box;
     margin-top: 0.6rem;
     padding: 0.65rem 0.9rem;
     border-radius: 12px;
@@ -900,6 +908,40 @@ body::-webkit-scrollbar-thumb {
     }
     .wip-scene-alt {
         font-size: 20px;
+    }
+
+    #fullscreenImgModal.has-story-bar {
+        padding-top: 8.5rem;
+        padding-bottom: 11rem;
+    }
+
+    .modal-info,
+    .modal-story-btn {
+        font-size: 1.5rem;
+        padding: 0.65rem 1rem;
+    }
+
+    .modal-story-bar {
+        width: min(880px, 94vw);
+        padding: 0.9rem 1.15rem;
+    }
+
+    .story-bar-title {
+        font-size: 1.6rem;
+    }
+
+    .story-bar-meta-line {
+        font-size: 1.2rem;
+    }
+
+    .story-mode-btn {
+        font-size: 1.25rem;
+        padding: 0.45rem 0.85rem;
+    }
+
+    .story-bar-body {
+        font-size: 1.35rem;
+        line-height: 1.45;
     }
 }
 
