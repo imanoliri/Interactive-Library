@@ -265,6 +265,26 @@ def parse_passage_markdown(text: str, *, allow_empty_prose: bool = False) -> Pas
     if not intro_paragraphs:
         intro_paragraphs = [title]
 
+    if not allow_empty_prose:
+        try:
+            from scripts.validate_prose import check_paragraphs
+        except ImportError:
+            from validate_prose import check_paragraphs
+        for ch in chapters:
+            for passage in ch.passages:
+                p_errs, _ = check_paragraphs(passage.paragraphs)
+                if p_errs:
+                    raise PassageFormatError(
+                        f"Line {passage.line_no}: passage '{passage.slug}' failed prose rhythm check: {p_errs[0]}"
+                    )
+            ch_paras = [p for passage in ch.passages for p in passage.paragraphs]
+            _, ch_stats = check_paragraphs(ch_paras)
+            if ch_stats["narrative"] >= 10 and ch_stats["ratio"] > 0.25:
+                raise PassageFormatError(
+                    f"Line {ch.line_no}: chapter '{ch.title}' failed prose rhythm check: "
+                    f"single-sentence narrative ratio {ch_stats['ratio']:.1%} exceeds 25%"
+                )
+
     return PassageBook(
         title=title,
         intro_paragraphs=intro_paragraphs,
