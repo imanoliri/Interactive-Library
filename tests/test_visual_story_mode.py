@@ -150,7 +150,9 @@ class VisualStoryModeTests(unittest.TestCase):
         self.assertIn("box-sizing: border-box;", banner_block)
         self.assertIn("width: min(75ch, 100%);", banner_block)
         self.assertIn("max-width: calc(100vw - 1.5rem);", css)
-        self.assertIn("padding-top: 8.5rem;", css)
+        self.assertIn("@media (max-width: 699px)", css)
+        tpl = (REPO_ROOT / "scripts" / "book_template.py").read_text(encoding="utf-8")
+        self.assertIn('name="viewport"', tpl)
 
 
 if __name__ == "__main__":

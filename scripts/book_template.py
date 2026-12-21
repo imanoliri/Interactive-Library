@@ -12,6 +12,7 @@ INTERACTIVE_BOOK_TEMPLATE = """
 <html>
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{{ title }}</title>
     <link rel="stylesheet" href="interactive_book.css">
     <link rel="stylesheet" href="magic_combat_system.css">
