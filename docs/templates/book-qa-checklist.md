@@ -30,6 +30,7 @@ python3 scripts/validate_knowledge.py
 - [ ] When `story_beats.json` is present, `index.html` sets `data-has-story-beats="1"` and embeds `#storyBeatsData` cleanly
 - [ ] If combat is enabled: `.magic-circle-container` remains `aspect-ratio: 1 / 1` and all `enemy_metadata.json` keys match `images/*.jpg` verbatim
 - [ ] `books/manifest.json` lists the new book in the expected series position
+- [ ] **Mandatory Phone / PWA UI Validation (every UI/CSS/JS change):** Validate main reading view (`.song-banner` wraps with zero horizontal overflow) and fullscreen slideshow (`Summary | Beats | Passage` bar, top/bottom controls, image sizing) on the phone twin / mobile PWA viewport in both **portrait** and **landscape** before shipping
 
 ## 4. Reviewer 6–7 Dimension Chapter Rubric (`1–10` Audit)
 Record scores and concrete notes across every chapter before passing Gate G6:

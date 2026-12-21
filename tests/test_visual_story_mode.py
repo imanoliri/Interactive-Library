@@ -138,6 +138,19 @@ class VisualStoryModeTests(unittest.TestCase):
         self.assertIn("['summary', 'beats', 'passage']", js)
         self.assertNotIn("picture-mode", js)
         self.assertIn("pauseModalAutoHide", js)
+        self.assertIn("modalStoryBar.offsetHeight", js)
+
+    def test_interactive_book_css_preserves_mobile_pwa_sizing(self) -> None:
+        css = (REPO_ROOT / "scripts" / "interactive_book.css").read_text(encoding="utf-8")
+        banner_start = css.index(".song-banner {")
+        banner_end = css.index("}", banner_start)
+        banner_block = css[banner_start:banner_end]
+        self.assertIn("flex-wrap: wrap;", banner_block)
+        self.assertIn("max-width: 100%;", banner_block)
+        self.assertIn("box-sizing: border-box;", banner_block)
+        self.assertIn("width: min(75ch, 100%);", banner_block)
+        self.assertIn("max-width: calc(100vw - 1.5rem);", css)
+        self.assertIn("padding-top: 8.5rem;", css)
 
 
 if __name__ == "__main__":

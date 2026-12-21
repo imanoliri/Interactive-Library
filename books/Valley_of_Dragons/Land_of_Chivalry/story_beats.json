@@ -7,7 +7,13 @@
       "asset_src": "images/ch01_royal_invitation.jpg",
       "title": "A Royal Messenger Arrives at Castle Tarn",
       "location": "Castle Tarn · Great Hall",
-      "characters": ["Alaric", "Gaston", "Gawain", "Caradoc", "Vaelor"],
+      "characters": [
+        "Alaric",
+        "Gaston",
+        "Gawain",
+        "Caradoc",
+        "Vaelor"
+      ],
       "summary": "Spring returns to the Valley of Dragons, and royal herald Gaston brings a blue-wax letter inviting the Order to Bretonnia.",
       "beats": [
         "After winter thaws, Alaric watches his sapphire dragon Vaelor land in Castle Tarn's courtyard.",
@@ -20,7 +26,12 @@
       "asset_src": "images/ch01_council_map.jpg",
       "title": "Council Over the Western Map",
       "location": "Castle Tarn · Council Table",
-      "characters": ["Alaric", "Gawain", "Caradoc", "Gaston"],
+      "characters": [
+        "Alaric",
+        "Gawain",
+        "Caradoc",
+        "Gaston"
+      ],
       "summary": "The Dragon Riders debate why a distant king invited them to his Grand Tourney.",
       "beats": [
         "King Charles III invites the Dragon Riders west to Bellacourt for a Grand Tourney.",
@@ -33,7 +44,10 @@
       "asset_src": "images/ch01_moonlit_tarn.jpg",
       "title": "Deciding to Ride West",
       "location": "Castle Tarn · Upper Wall",
-      "characters": ["Alaric", "Vaelor"],
+      "characters": [
+        "Alaric",
+        "Vaelor"
+      ],
       "summary": "Beneath the moonlight, Alaric resolves to lead six riders west while Percival guards the Valley.",
       "beats": [
         "Alaric looks down from the stone wall at Vaelor resting in the spring moonlight.",
@@ -46,7 +60,13 @@
       "asset_src": "images/ch02_bellacourt_arrival.jpg",
       "title": "Six Dragons Arrive Over Bellacourt",
       "location": "Bellacourt · City Walls & Royal Fields",
-      "characters": ["Alaric", "Vaelor", "Gawain", "Alderyth", "Caradoc"],
+      "characters": [
+        "Alaric",
+        "Vaelor",
+        "Gawain",
+        "Alderyth",
+        "Caradoc"
+      ],
       "summary": "After crossing a patchwork of local bridges and toll roads, six mounted dragons swoop over Bellacourt.",
       "beats": [
         "Traveling west with Gaston, Alaric sees how Bretonnia is split among dukes, abbeys, and local tolls.",
@@ -59,7 +79,13 @@
       "asset_src": "images/ch02_king_charles_audience.jpg",
       "title": "Welcome from King Charles III",
       "location": "Côte de Lys · Royal Court",
-      "characters": ["King Charles III", "Lord Raymond", "Alaric", "Gawain", "Caradoc"],
+      "characters": [
+        "King Charles III",
+        "Lord Raymond",
+        "Alaric",
+        "Gawain",
+        "Caradoc"
+      ],
       "summary": "King Charles III greets the Dragon Riders warmly and shares his hope to unite rival lords.",
       "beats": [
         "Gaston warns that ordinary people have never seen living dragons before.",
@@ -72,7 +98,12 @@
       "asset_src": "images/ch02_anselm_decree.jpg",
       "title": "Archbishop Anselm Asks the Dragons to Leave",
       "location": "Côte de Lys · Palace Gallery",
-      "characters": ["Archbishop Anselm", "King Charles III", "Alaric", "Vaelor"],
+      "characters": [
+        "Archbishop Anselm",
+        "King Charles III",
+        "Alaric",
+        "Vaelor"
+      ],
       "summary": "Archbishop Anselm warns the Church is unsure about dragons, so Charles asks them to return east.",
       "beats": [
         "Archbishop Anselm arrives respectfully, explaining the Church has no settled judgment on fire-breathing dragons.",
@@ -85,7 +116,11 @@
       "asset_src": "images/ch02_dragons_depart.jpg",
       "title": "Watching Vaelor Fly East",
       "location": "Côte de Lys · Watch Tower",
-      "characters": ["Alaric", "Vaelor", "Archbishop Anselm"],
+      "characters": [
+        "Alaric",
+        "Vaelor",
+        "Archbishop Anselm"
+      ],
       "summary": "From a stone tower, Alaric and Anselm watch Vaelor and the other dragons fly back to the Valley.",
       "beats": [
         "Alaric meets Vaelor privately outside the city to explain why the riders must stay alone.",
@@ -98,7 +133,11 @@
       "asset_src": "images/ch03_squire_work.jpg",
       "title": "A Squire's Patient Service",
       "location": "Bellacourt · Courtyard",
-      "characters": ["Alaric", "Gaston", "Bretonnian Squire"],
+      "characters": [
+        "Alaric",
+        "Gaston",
+        "Bretonnian Squire"
+      ],
       "summary": "Missing Vaelor, Alaric watches young squires earn knighthood through years of daily care.",
       "beats": [
         "Without Vaelor, mornings in Bellacourt feel quiet as knights and heralds gather for the Grand Tourney.",
@@ -111,7 +150,11 @@
       "asset_src": "images/ch03_candlelit_vigil.jpg",
       "title": "The Candlelit Vigil",
       "location": "Notre-Dame du Lys · Cathedral Sanctuary",
-      "characters": ["Knight Candidate", "Alaric", "Archbishop Anselm"],
+      "characters": [
+        "Knight Candidate",
+        "Alaric",
+        "Archbishop Anselm"
+      ],
       "summary": "Before the altar of Notre-Dame du Lys, a squire keeps a silent night of reflection before taking his oaths.",
       "beats": [
         "King Charles invites the Dragon Riders to watch a knighting vigil inside the vast cathedral.",
@@ -124,7 +167,13 @@
       "asset_src": "images/ch03_knighting_accolade.jpg",
       "title": "The Accolade and Knight's Oath",
       "location": "Notre-Dame du Lys · High Altar",
-      "characters": ["King Charles III", "Archbishop Anselm", "New Knight", "Alaric", "Bertrand"],
+      "characters": [
+        "King Charles III",
+        "Archbishop Anselm",
+        "New Knight",
+        "Alaric",
+        "Bertrand"
+      ],
       "summary": "Before the cheering congregation, the candidate vows to defend the weak and receives the accolade.",
       "beats": [
         "Alaric and Archbishop Anselm share a candid exchange, realizing both sides judged too quickly.",
@@ -137,7 +186,11 @@
       "asset_src": "images/ch03_oath_banquet.jpg",
       "title": "Celebration in the Cathedral Square",
       "location": "Bellacourt · Cathedral Square",
-      "characters": ["Alaric", "King Charles III", "New Knight"],
+      "characters": [
+        "Alaric",
+        "King Charles III",
+        "New Knight"
+      ],
       "summary": "Townsfolk cheer the new knight while Alaric reflects with King Charles on ideals and fairness.",
       "beats": [
         "Outside Notre-Dame du Lys, families and citizens cheer beneath festive banners.",
@@ -150,7 +203,10 @@
       "asset_src": "images/ch04_quintain_practice.jpg",
       "title": "Learning to Joust with Master Bertrand",
       "location": "Royal Fields · Training Lists",
-      "characters": ["Master Bertrand", "Alaric"],
+      "characters": [
+        "Master Bertrand",
+        "Alaric"
+      ],
       "summary": "Veteran knight Master Bertrand drills the Dragon Riders on riding tournament horses instead of dragons.",
       "beats": [
         "At the Royal Fields, the Dragon Riders discover they know nothing about jousting on horseback.",
@@ -163,7 +219,11 @@
       "asset_src": "images/ch04_first_pass.jpg",
       "title": "Staying in the Saddle",
       "location": "Royal Fields · Practice Tilt",
-      "characters": ["Alaric", "Bretonnian Knight", "Master Bertrand"],
+      "characters": [
+        "Alaric",
+        "Bretonnian Knight",
+        "Master Bertrand"
+      ],
       "summary": "In his first practice charge with blunt lances, Alaric holds his saddle and shatters his lance cleanly.",
       "beats": [
         "Facing an opponent for the first time, Alaric resists leaning as though banking Vaelor in flight.",
@@ -176,7 +236,11 @@
       "asset_src": "images/ch04_personal_shield.jpg",
       "title": "Alaric's Personal Shield",
       "location": "Royal Fields · Herald's Workshop",
-      "characters": ["Alaric", "Royal Herald", "Master Bertrand"],
+      "characters": [
+        "Alaric",
+        "Royal Herald",
+        "Master Bertrand"
+      ],
       "summary": "Alaric chooses a simple deep-blue shield showing one silver dragon wing above a silver wave.",
       "beats": [
         "Bretonnian heralds insist tournament shields must show each knight's identity clearly from afar.",
@@ -189,7 +253,12 @@
       "asset_src": "images/ch04_tourney_salute.jpg",
       "title": "Saluting the Royal Stand",
       "location": "Royal Fields · Grand Tourney Arena",
-      "characters": ["Alaric", "King Charles III", "Lord Raymond", "Master Bertrand"],
+      "characters": [
+        "Alaric",
+        "King Charles III",
+        "Lord Raymond",
+        "Master Bertrand"
+      ],
       "summary": "Beneath the towers of Bellacourt, Alaric salutes the royal stand as the Grand Tourney begins.",
       "beats": [
         "Watching lifelong Bretonnian champions train humbles Alaric, turning the famous warrior into a cheerful student.",
@@ -202,7 +271,10 @@
       "asset_src": "images/ch05_trade_lanes.jpg",
       "title": "Walking the Craft Lanes with Gaston",
       "location": "Bellacourt · Market & Guild Streets",
-      "characters": ["Gaston", "Alaric"],
+      "characters": [
+        "Gaston",
+        "Alaric"
+      ],
       "summary": "Between tournament rounds, Gaston shows Alaric the bustling craft guilds that keep Bellacourt alive.",
       "beats": [
         "Alaric survives his opening joust and earns a quiet nod of approval from Bertrand.",
@@ -215,7 +287,11 @@
       "asset_src": "images/ch05_hospital_cart.jpg",
       "title": "Grain Halls and Sacred Lily Relief Carts",
       "location": "Bellacourt · Covered Grain Market",
-      "characters": ["Alaric", "Gaston", "Lay Brothers"],
+      "characters": [
+        "Alaric",
+        "Gaston",
+        "Lay Brothers"
+      ],
       "summary": "Beside the huge grain warehouses, monks quietly load food for the city's hospitals and poor kitchens.",
       "beats": [
         "At midday, Alaric sees vast covered halls where clerks weigh grain for the whole capital.",
@@ -228,7 +304,11 @@
       "asset_src": "images/ch05_charles_fountain.jpg",
       "title": "King Charles at the Market Fountain",
       "location": "Bellacourt · Merchants' Square",
-      "characters": ["King Charles III", "Alaric", "Gaston"],
+      "characters": [
+        "King Charles III",
+        "Alaric",
+        "Gaston"
+      ],
       "summary": "King Charles walks with Alaric past a busy fountain, explaining that noble privilege requires real duty.",
       "beats": [
         "Alaric meets King Charles inspecting feast preparations with only a small escort.",
@@ -241,7 +321,12 @@
       "asset_src": "images/ch05_western_messenger.jpg",
       "title": "Urgent News from the Western Parishes",
       "location": "Bellacourt · Cathedral Steps",
-      "characters": ["King Charles III", "Gaston", "Alaric", "Royal Messenger"],
+      "characters": [
+        "King Charles III",
+        "Gaston",
+        "Alaric",
+        "Royal Messenger"
+      ],
       "summary": "A muddy rider arrives with alarming news of illness spreading across the western villages.",
       "beats": [
         "Cathedral bells draw everyone's eyes toward Notre-Dame du Lys.",
@@ -254,7 +339,11 @@
       "asset_src": "images/ch06_anselm_briefing.jpg",
       "title": "Anselm's Map and the Sacred Lily Badge",
       "location": "Notre-Dame du Lys · Relief Hall",
-      "characters": ["Archbishop Anselm", "Alaric", "King Charles III"],
+      "characters": [
+        "Archbishop Anselm",
+        "Alaric",
+        "King Charles III"
+      ],
       "summary": "Anselm reveals poisoned wells in twelve villages and sends Alaric to recover the silver Chalice of Saint Armand.",
       "beats": [
         "Twelve western villages have fallen ill after drinking from troubled communal wells.",
@@ -267,7 +356,11 @@
       "asset_src": "images/ch06_sacred_lily_crossing.jpg",
       "title": "Opening the Bridge for Villagers",
       "location": "Western Borderlands · Limestone Bridge",
-      "characters": ["Alaric", "Bridge Captain", "Western Villagers"],
+      "characters": [
+        "Alaric",
+        "Bridge Captain",
+        "Western Villagers"
+      ],
       "summary": "Alaric persuades strict bridge guards to let villagers with empty water barrels cross toward clean springs.",
       "beats": [
         "For two days the knights ride alongside Church carts chalking relief marks at roadside chapels.",
@@ -280,7 +373,11 @@
       "asset_src": "images/ch06_spider_cloister.jpg",
       "title": "Through the Broken Abbey Cloister",
       "location": "Ruined Abbey of Saint Armand · Cloister",
-      "characters": ["Alaric", "Caradoc", "Gawain"],
+      "characters": [
+        "Alaric",
+        "Caradoc",
+        "Gawain"
+      ],
       "summary": "Leaving horses outside, the riders advance steadily with shields and lantern light through the mossy ruined abbey.",
       "beats": [
         "The knights reach the landslide-broken abbey above the western woods and continue on foot.",
@@ -293,7 +390,12 @@
       "asset_src": "images/ch06_stone_guardian.jpg",
       "title": "Restoring the Spring Channel",
       "location": "Ruined Abbey · Sanctuary Basin",
-      "characters": ["Alaric", "Caradoc", "Gawain", "Stone Guardians"],
+      "characters": [
+        "Alaric",
+        "Caradoc",
+        "Gawain",
+        "Stone Guardians"
+      ],
       "summary": "Reading Saint Armand's pilgrim carvings, Alaric clears a blocked spring so clear water restores peace.",
       "beats": [
         "Following worn pilgrim footsteps across carved flagstones, the riders enter the lower chamber.",
@@ -306,7 +408,12 @@
       "asset_src": "images/ch06_cistern_rite.jpg",
       "title": "Cleansing the Village Cisterns",
       "location": "Western Villages · Communal Cistern",
-      "characters": ["Archbishop Anselm", "Alaric", "Priests", "Villagers"],
+      "characters": [
+        "Archbishop Anselm",
+        "Alaric",
+        "Priests",
+        "Villagers"
+      ],
       "summary": "Anselm and the clergy pour clean water from the silver Chalice into the cisterns, healing the villages.",
       "beats": [
         "Alaric carries the silver Chalice—carved with tiny lilies and a knight helping travelers—back to the western relief camps.",
@@ -319,7 +426,12 @@
       "asset_src": "images/ch07_feast_royal_table.jpg",
       "title": "The Celebration Feast at Côte de Lys",
       "location": "Côte de Lys · Great Hall",
-      "characters": ["King Charles III", "Lord Raymond", "Alaric", "Archbishop Anselm"],
+      "characters": [
+        "King Charles III",
+        "Lord Raymond",
+        "Alaric",
+        "Archbishop Anselm"
+      ],
       "summary": "Three nights after the wells recover, Bellacourt celebrates with a grand royal banquet.",
       "beats": [
         "Warning bells stop, markets bustle again, and the Chalice returns safely to Notre-Dame du Lys.",
@@ -332,7 +444,12 @@
       "asset_src": "images/ch07_feast_of_cote_de_lys.jpg",
       "title": "Count Bernier Slips Away Early",
       "location": "Côte de Lys · Banquet Gallery",
-      "characters": ["Count Bernier", "Alaric", "Sir Aubert", "Gaston"],
+      "characters": [
+        "Count Bernier",
+        "Alaric",
+        "Sir Aubert",
+        "Gaston"
+      ],
       "summary": "Alaric notices smooth-spoken Count Bernier and two accomplices quietly slip out before the king's toast.",
       "beats": [
         "In the gallery, Count Bernier greets Raymond and Alaric with chilly politeness before drifting away.",
@@ -345,7 +462,11 @@
       "asset_src": "images/ch07_service_passage.jpg",
       "title": "Intercepting Sir Aubert in the Gallery",
       "location": "Côte de Lys · Service Gallery",
-      "characters": ["Alaric", "Sir Aubert", "Count Bernier"],
+      "characters": [
+        "Alaric",
+        "Sir Aubert",
+        "Count Bernier"
+      ],
       "summary": "Overhearing a plot naming Raymond and 'Lothar', Alaric halts Sir Aubert in the torchlit stone corridor.",
       "beats": [
         "Above the kitchens, Alaric overhears conspirators plotting to seize Lord Raymond before dawn when someone named 'Lothar' moves.",
@@ -358,7 +479,11 @@
       "asset_src": "images/ch07_forged_note.jpg",
       "title": "Sounding the Alarm to King Charles",
       "location": "Côte de Lys · Royal Study",
-      "characters": ["Alaric", "King Charles III", "Gaston"],
+      "characters": [
+        "Alaric",
+        "King Charles III",
+        "Gaston"
+      ],
       "summary": "Alaric alerts King Charles III to Bernier's betrayal and the unknown threat named Lothar.",
       "beats": [
         "Horses pound through the lower gate before Alaric can catch Bernier, though Bernier himself stays hidden inside the city.",
@@ -371,7 +496,11 @@
       "asset_src": "images/ch07_raymond_lured.jpg",
       "title": "The False Messenger Lures Raymond Away",
       "location": "Bellacourt · Eastern Gatehouse Courtyard",
-      "characters": ["Lord Raymond", "Alaric", "Fake Messenger"],
+      "characters": [
+        "Lord Raymond",
+        "Alaric",
+        "Fake Messenger"
+      ],
       "summary": "Despite Alaric's warning, a false messenger tricks Lord Raymond into rushing toward an ambush.",
       "beats": [
         "Alaric begs Raymond to stay inside the citadel, but Raymond refuses to hide like an ornament.",
@@ -384,7 +513,13 @@
       "asset_src": "images/ch08_stable_clue.jpg",
       "title": "Clues in the Dawn Stable Yard",
       "location": "Bellacourt · Stable Yard",
-      "characters": ["Alaric", "Gaston", "King Charles III", "Gawain", "Caradoc"],
+      "characters": [
+        "Alaric",
+        "Gaston",
+        "King Charles III",
+        "Gawain",
+        "Caradoc"
+      ],
       "summary": "Finding Raymond's dropped sword in the straw, Alaric and the riders mount fast horses to follow the tracks east.",
       "beats": [
         "At dawn, King Charles and Alaric find Raymond's unharmed sword lying in the wet stable straw.",
@@ -397,7 +532,11 @@
       "asset_src": "images/ch08_split_tracks.jpg",
       "title": "Reading the Decoy Trail",
       "location": "Eastern Woodlands · Muddy Fork",
-      "characters": ["Alaric", "Gaston", "Dragon Riders"],
+      "characters": [
+        "Alaric",
+        "Gaston",
+        "Dragon Riders"
+      ],
       "summary": "Where the kidnappers split their horses at a forest fork, Alaric spots which trail carries Raymond.",
       "beats": [
         "Without dragons, every stream and muddy bridge slows the riders' pursuit across the countryside.",
@@ -410,7 +549,11 @@
       "asset_src": "images/ch08_watch_fort.jpg",
       "title": "Approaching the Old Watch Fort",
       "location": "Wooded Hills · Abandoned Toll Fort",
-      "characters": ["Alaric", "Dragon Riders", "Lord Raymond"],
+      "characters": [
+        "Alaric",
+        "Dragon Riders",
+        "Lord Raymond"
+      ],
       "summary": "Hearing Raymond shout from the stone tower, Alaric distracts the front gate while riders flank the rear postern.",
       "beats": [
         "By sunset, smoke rises from an old overgrown border watch tower with six guards at the front gate.",
@@ -423,7 +566,11 @@
       "asset_src": "images/ch08_raymond_freed.jpg",
       "title": "Rescuing Lord Raymond",
       "location": "Old Watch Fort · Upper Tower Room",
-      "characters": ["Alaric", "Caradoc", "Lord Raymond"],
+      "characters": [
+        "Alaric",
+        "Caradoc",
+        "Lord Raymond"
+      ],
       "summary": "Taking the fort in under two minutes, Alaric and Caradoc unbar the tower door and free Raymond.",
       "beats": [
         "While Alaric challenges the gate captain, his companions burst through the rear postern behind the guards.",
@@ -436,7 +583,11 @@
       "asset_src": "images/ch08_bernier_rides_east.jpg",
       "title": "Bernier Meets Foreign Riders to the East",
       "location": "Wooded Ridge · Overlooking the Valley",
-      "characters": ["Alaric", "Gaston", "Count Bernier"],
+      "characters": [
+        "Alaric",
+        "Gaston",
+        "Count Bernier"
+      ],
       "summary": "Raymond reveals Bernier rode east at night to meet foreign soldiers—meaning Warlord Lothar is already marching.",
       "beats": [
         "Raymond explains that Count Bernier met unfamiliar foreign riders at the fort during the night before leaving him under guard.",
@@ -449,7 +600,12 @@
       "asset_src": "images/ch09_refugees_at_the_gate.jpg",
       "title": "Refugees Reach Bellacourt Ahead of the Storm",
       "location": "Bellacourt · Eastern City Gate",
-      "characters": ["Alaric", "Lord Raymond", "Gate Captain", "Refugees"],
+      "characters": [
+        "Alaric",
+        "Lord Raymond",
+        "Gate Captain",
+        "Refugees"
+      ],
       "summary": "Racing ahead of eastern smoke and burned outposts, Raymond, Alaric, and refugee families slip inside Bellacourt.",
       "beats": [
         "Smoke darkens the eastern sky as frightened villagers tell of unlit warning beacons and forged orders holding royal troops back.",
@@ -459,23 +615,51 @@
       "paragraph_range": "p1-p19"
     },
     {
+      "asset_src": "images/ch09_bellacourt_besieged.jpg",
+      "title": "Bellacourt Is Besieged",
+      "location": "Bellacourt · City Walls & Siege Perimeter",
+      "characters": [
+        "King Charles III",
+        "Lord Raymond",
+        "Alaric",
+        "Marshal Lothar"
+      ],
+      "summary": "Marshal Lothar seals every road around Bellacourt by midnight, trapping the capital in a full siege.",
+      "beats": [
+        "King Charles embraces Raymond and maps out Bellacourt’s defense while loyal armies are still days away.",
+        "By afternoon the eastern road is cut, by evening cavalry holds the south, and by midnight the northern gate is watched.",
+        "Bellacourt stands encircled as the defenders brace for Lothar’s first assault."
+      ],
+      "paragraph_range": "p20-p31"
+    },
+    {
       "asset_src": "images/ch09_crypt_shelter.jpg",
       "title": "Anselm Shelters Families in the Crypt",
       "location": "Notre-Dame du Lys · Cathedral Crypt",
-      "characters": ["Archbishop Anselm", "Bellacourt Families"],
+      "characters": [
+        "Archbishop Anselm",
+        "Bellacourt Families"
+      ],
       "summary": "As Lothar seals Bellacourt and stone-throwers begin firing, Anselm shelters citizens beneath the cathedral.",
       "beats": [
         "Charles embraces Raymond and maps out the defense, knowing loyal armies are days away because the tourney scattered their lords.",
         "Lothar surrounds every road and launches probes against the walls before bringing up heavy stone-throwers.",
         "Guild halls forge arrows while Anselm opens the lantern-lit crypts equally to every citizen—refusing nobles special treatment."
       ],
-      "paragraph_range": "p20-p41"
+      "paragraph_range": "p32-p41"
     },
     {
       "asset_src": "images/ch09_lothar_parley.jpg",
       "title": "King Charles Refuses Marshal Lothar's Terms",
       "location": "Bellacourt · Eastern Battlements & Field",
-      "characters": ["King Charles III", "Lord Raymond", "Alaric", "Archbishop Anselm", "Marshal Lothar", "Count Bernier"],
+      "characters": [
+        "King Charles III",
+        "Lord Raymond",
+        "Alaric",
+        "Archbishop Anselm",
+        "Marshal Lothar",
+        "Count Bernier"
+      ],
       "summary": "Standing united on the wall with Raymond alive beside him, King Charles defies Marshal Lothar's demand to surrender.",
       "beats": [
         "On the fourth evening, Warlord Lothar rides to the eastern wall under a white flag beside a diminished-looking Bernier.",
@@ -488,7 +672,13 @@
       "asset_src": "images/ch09_war_council_martin.jpg",
       "title": "Young Courier Martin Volunteers to Ride",
       "location": "Côte de Lys · Candlelit Map Room",
-      "characters": ["Martin", "Alaric", "King Charles III", "Gawain", "Lord Raymond"],
+      "characters": [
+        "Martin",
+        "Alaric",
+        "King Charles III",
+        "Gawain",
+        "Lord Raymond"
+      ],
       "summary": "With royal armies too far away, brave young courier Martin takes Alaric's token to summon the dragons from Castle Tarn.",
       "beats": [
         "Guild bucket lines fight fires as Bellacourt realizes outside armies cannot arrive in time.",
@@ -501,7 +691,11 @@
       "asset_src": "images/ch09_martin_breakout.jpg",
       "title": "Martin Slips Past the Siege Lines",
       "location": "Bellacourt · Northern Postern & Vineyards",
-      "characters": ["Martin", "Alaric", "Royal Cavalry"],
+      "characters": [
+        "Martin",
+        "Alaric",
+        "Royal Cavalry"
+      ],
       "summary": "As royal cavalry draws enemy scouts west at midnight, Martin slips out through dark vineyards toward the Valley.",
       "beats": [
         "At midnight, Bellacourt's cavalry charges from the western gate to pull Lothar's patrols away.",
@@ -514,7 +708,11 @@
       "asset_src": "images/ch10_hold_the_breach.jpg",
       "title": "Holding the Shattered Eastern Wall",
       "location": "Bellacourt · Eastern Breach",
-      "characters": ["Alaric", "Master Bertrand", "Bretonnian Defenders"],
+      "characters": [
+        "Alaric",
+        "Master Bertrand",
+        "Bretonnian Defenders"
+      ],
       "summary": "Alaric and Master Bertrand fight side-by-side in the rubble to hold back Lothar's morning assault.",
       "beats": [
         "Days pass without word while Lothar's heavy engines batter a breach in the eastern wall.",
@@ -527,7 +725,12 @@
       "asset_src": "images/ch10_vaelor_returns.jpg",
       "title": "Vaelor Leads the Dragon Relief Force",
       "location": "Skies Above Bellacourt · Eastern Plain",
-      "characters": ["Vaelor", "Percival", "Mythral", "Dragon Riders"],
+      "characters": [
+        "Vaelor",
+        "Percival",
+        "Mythral",
+        "Dragon Riders"
+      ],
       "summary": "Just as a battering ram strikes the south gate, riderless sapphire Vaelor leads Percival and the dragons over the ridge.",
       "beats": [
         "On the fifth day, Lothar attacks both the eastern breach and the south gate at once with a covered ram.",
@@ -540,7 +743,11 @@
       "asset_src": "images/ch10_cavalry_sortie.jpg",
       "title": "Charles's Cavalry Charges Out",
       "location": "Bellacourt · Northern & Western Gates",
-      "characters": ["King Charles III", "Bretonnian Cavalry", "Dragon Riders"],
+      "characters": [
+        "King Charles III",
+        "Bretonnian Cavalry",
+        "Dragon Riders"
+      ],
       "summary": "As dragons scatter the siege lines from above, King Charles unleashes his cavalry to break the encirclement.",
       "beats": [
         "Cheers erupt across Bellacourt as heavy gates swing wide.",
@@ -553,7 +760,11 @@
       "asset_src": "images/ch10_alaric_vaelor_reunion.jpg",
       "title": "Alaric and Vaelor Reunited",
       "location": "Bellacourt · Courtyard",
-      "characters": ["Alaric", "Vaelor", "Percival"],
+      "characters": [
+        "Alaric",
+        "Vaelor",
+        "Percival"
+      ],
       "summary": "Vaelor lands in the courtyard for a joyful reunion before carrying Alaric back into the sky to seal the victory.",
       "beats": [
         "Vaelor lands in a swirl of dust and lowers his head gently to meet Alaric.",
@@ -566,7 +777,12 @@
       "asset_src": "images/ch10_bernier_captured.jpg",
       "title": "Count Bernier Faces the King",
       "location": "Bellacourt · Eastern Square",
-      "characters": ["Count Bernier", "King Charles III", "Lord Raymond", "Alaric"],
+      "characters": [
+        "Count Bernier",
+        "King Charles III",
+        "Lord Raymond",
+        "Alaric"
+      ],
       "summary": "Captured near an abandoned wagon, humbled Count Bernier faces King Charles III without bluster.",
       "beats": [
         "Royal cavalry catches Count Bernier near an abandoned supply wagon, where he surrenders quietly.",
@@ -579,7 +795,12 @@
       "asset_src": "images/ch10_anselm_welcome.jpg",
       "title": "Anselm Welcomes Vaelor to Bellacourt",
       "location": "Bellacourt · Eastern Gate",
-      "characters": ["Archbishop Anselm", "Vaelor", "Alaric", "Citizens of Bellacourt"],
+      "characters": [
+        "Archbishop Anselm",
+        "Vaelor",
+        "Alaric",
+        "Citizens of Bellacourt"
+      ],
       "summary": "Before the whole city, Archbishop Anselm lays a bare hand on Vaelor's snout and welcomes the dragons.",
       "beats": [
         "As evening falls, families emerge safely from the cathedral crypts and gather by the gate.",
@@ -592,7 +813,12 @@
       "asset_src": "images/ch11_thanksgiving.jpg",
       "title": "Thanksgiving at Notre-Dame du Lys",
       "location": "Notre-Dame du Lys · Cathedral",
-      "characters": ["Archbishop Anselm", "King Charles III", "Alaric", "Vaelor"],
+      "characters": [
+        "Archbishop Anselm",
+        "King Charles III",
+        "Alaric",
+        "Vaelor"
+      ],
       "summary": "King, knights, guildmasters, and families gather in thanksgiving as dragons shift outside the stained glass.",
       "beats": [
         "For two days the city repairs damaged towers, cares for the wounded, and shares work on the Royal Fields.",
@@ -605,7 +831,13 @@
       "asset_src": "images/ch11_charter.jpg",
       "title": "The Royal Charter of Bretonnia",
       "location": "Côte de Lys · Repaired Great Hall",
-      "characters": ["King Charles III", "Lord Raymond", "Alaric", "Master Bertrand", "Martin"],
+      "characters": [
+        "King Charles III",
+        "Lord Raymond",
+        "Alaric",
+        "Master Bertrand",
+        "Martin"
+      ],
       "summary": "King Charles awards the Dragon Rider Order a permanent Bretonnian estate in gratitude for saving the realm.",
       "beats": [
         "In the repaired hall, Charles offers Alaric a fortified manor beside a river—emphasizing that its villagers are free people owed protection, not property.",
@@ -618,7 +850,11 @@
       "asset_src": "images/ch11_riverside_holding.jpg",
       "title": "A Home by the River",
       "location": "Order's Bretonnian Manor · River & Mill",
-      "characters": ["Alaric", "Vaelor", "Lord Raymond"],
+      "characters": [
+        "Alaric",
+        "Vaelor",
+        "Lord Raymond"
+      ],
       "summary": "Visiting the quiet riverside manor, Alaric realizes the farmers, mill, and children—not the stone tower—are what matter.",
       "beats": [
         "Weeks later, Alaric and Raymond visit the modest square-tower manor above a broad, tree-lined river.",

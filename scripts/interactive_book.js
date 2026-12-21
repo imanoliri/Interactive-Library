@@ -348,12 +348,18 @@ let currentImgIndex = 0;
 function resizeModalImg() {
     if (!modalImg || !modalImg.naturalWidth) return;
     const intrinsicRatio = modalImg.naturalWidth / modalImg.naturalHeight;
-    let reservedBottom = 0;
+    let reservedVertical = 0;
     if (modal && modal.classList.contains('has-story-bar')) {
-        reservedBottom = modal.classList.contains('is-story-expanded') ? 230 : 155;
+        const barHeight = (modalStoryBar && !modalStoryBar.hidden && modalStoryBar.offsetHeight)
+            ? modalStoryBar.offsetHeight
+            : (modal.classList.contains('is-story-expanded') ? 220 : 120);
+        const modalStyle = window.getComputedStyle(modal);
+        const padTop = parseFloat(modalStyle.paddingTop) || 0;
+        const padBottom = parseFloat(modalStyle.paddingBottom) || 0;
+        reservedVertical = padTop + padBottom + barHeight + 24;
     }
-    const maxHeightPx = reservedBottom
-        ? Math.max(190, window.innerHeight - reservedBottom)
+    const maxHeightPx = reservedVertical
+        ? Math.max(180, window.innerHeight - reservedVertical)
         : Math.round(window.innerHeight * 0.95);
     const maxWidthPx = Math.round(window.innerWidth * 0.95);
     const windowRatio = maxWidthPx / maxHeightPx;
@@ -373,6 +379,7 @@ function resizeModalImg() {
 if (modalImg) {
     modalImg.addEventListener('load', resizeModalImg);
     window.addEventListener('resize', resizeModalImg);
+    window.addEventListener('orientationchange', () => setTimeout(resizeModalImg, 120));
 }
 
 function getChapterIndexForImage(imgIndex) {
@@ -625,6 +632,7 @@ function renderStoryBar(imgIndex) {
         body.appendChild(_domEl('p', 'story-bar-summary', beat.summary));
     }
     modalStoryBar.appendChild(body);
+    resizeModalImg();
 }
 
 function setStoryViewMode(mode) {
