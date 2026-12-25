@@ -4,11 +4,12 @@ A static web-based interactive library that combines rendered storybooks with st
 
 ## Project Overview
 
-The repository has three complementary layers:
+The repository has four complementary layers:
 
 1. **Reader surface** — browsable interactive books, images, audio, games, navigation, and reading progress.
 2. **Knowledge base** — structured universes, stories, characters, locations, deities, factions, creatures, events, maps, facts, summaries, decisions, research, and illustration plans.
 3. **Curator** — reusable AI-facing procedures for continuity review, editorial checks, illustration planning, fact checking, catalog maintenance, and progress review.
+4. **Publisher (KDP readiness)** — reproducible versioned dry-run EPUB packaging, interactive-feature adaptation notes, readiness checklists, and independent edition release tracking for Amazon KDP (without live upload or publication).
 
 The goal is to preserve not only the final stories but also the internal logic and development context needed to maintain and extend them consistently.
 
@@ -34,6 +35,7 @@ Interactive-Library/
 ├── curator/               # AI curator skill and reusable review prompts
 │   ├── SKILL.md
 │   └── prompts/
+├── publishing/            # KDP release log & text-only dry-run candidate manifests
 ├── generate_books.py
 ├── interactive_library.js
 ├── interactive_library.css

@@ -20,6 +20,7 @@ Follow `knowledge/AGENTS.md` and `curator/SKILL.md` strictly when resolving univ
   1. `Attack_of_the_Dark_God` (*Valley of Dragons I: Attack of the Dark God*)
   2. `Winter_of_Wolves` (*Valley of Dragons II: Winter of Wolves*)
   3. `Clash_Under_the_Mountain` (*Valley of Dragons III: Clash Under the Mountain*)
+  4. `Land_of_Chivalry` (*Valley of Dragons IV: Land of Chivalry*)
 - **Core world & tone:** Humans, elves, dragons, and allied realms (including the dwarven Kingdom of Khazad-Throm) coexisting as free peoples; Dragon Rider Knights sworn to defend freedom, legitimate authority by consent, honor, tactical courage, and lasting diplomacy.
 - **Adding installments:** Append the new folder slug to `books/Valley_of_Dragons/meta.json` `children_order` *before* running `generate_books.py`; standalone tales belong directly under `books/<Book_Slug>/`.
 
@@ -73,7 +74,7 @@ When launching a new series or tone (e.g., maritime/pirate swashbuckling, Nordic
 
 ---
 
-## 5. Storybook Studio 6-Role Team & Skills Map
+## 5. Storybook Studio 7-Role Team & Skills Map
 
 | Role | ID | Access | Skill (`SKILL.md`) | Responsibility |
 |---|---|---|---|---|
@@ -83,6 +84,7 @@ When launching a new series or tone (e.g., maritime/pirate swashbuckling, Nordic
 | **Illustrator** | `illustrator` | Read/Write (`books`) | `.agents/skills/fantasy-art-direction/SKILL.md` | Locks character/faction/world visuals, creates 2–3 cover candidates (`cover.jpg`), and renders cohesive painterly RPG scene plates (`images/*.jpg`). |
 | **Music & Games** | `music-games` | Read/Write (`books`) | `.agents/skills/ballad-music-combat/SKILL.md` | Outputs structured `Style:` + verbatim `poem.html` lyrics for Suno / Lyria (`song.mp3`) and optional `enemy_metadata.json` encounters. |
 | **Book Builder** | `builder` | Read/Write (`books`, `scripts`) | `.agents/skills/interactive-book-build/SKILL.md` | Runs `generate_books.py`, `scripts/generate_manifest.py`, and `scripts/validate_knowledge.py`; verifies mobile UX, assets, and Draft PR preview build; never edits `books/*/index.html`. |
+| **Publisher** | `publisher` | Read/Write (`publishing`, `docs/publishing`), Read (`books`, `knowledge`) | `.agents/skills/kdp-publishing-readiness/SKILL.md` | Audits books against official Amazon KDP guidance, builds reproducible dry-run packages via `scripts/kdp_publisher.py`, maps interactive-only features, and tracks independent edition revisions in `publishing/release-log.json` (never uploads or publishes live without explicit owner authorization). |
 
 ---
 

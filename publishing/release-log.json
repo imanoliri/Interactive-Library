@@ -1,0 +1,179 @@
+{
+  "schema": "interactive-library-release-log/v1",
+  "updated_at": "2026-12-25",
+  "policy": {
+    "kdp_select_allowed_while_web_live": false,
+    "live_publish_requires_owner_authorization": true,
+    "published_status_requires_verification": true
+  },
+  "books": [
+    {
+      "book_id": "paths-of-magic",
+      "title": "The Paths of Magic",
+      "book_path": "books/Paths_of_Magic",
+      "series": null,
+      "series_order": null,
+      "web_edition": {
+        "version": "web-1.0.0",
+        "status": "live_static",
+        "kdp_select_eligible": false
+      },
+      "editions": {
+        "kindle-ebook": {
+          "status": "candidate",
+          "current_version": null,
+          "blockers": [
+            "cover_not_portrait",
+            "owner_ai_disclosure",
+            "owner_rights_isbn_exclusivity",
+            "owner_previewer_signoff"
+          ],
+          "warnings": [
+            "cover_typography_review",
+            "interior_low_res",
+            "missing_alt_text"
+          ],
+          "revisions": []
+        }
+      }
+    },
+    {
+      "book_id": "attack-of-the-dark-god",
+      "title": "Valley of Dragons I: Attack of the Dark God",
+      "book_path": "books/Valley_of_Dragons/Attack_of_the_Dark_God",
+      "series": "Valley of Dragons",
+      "series_order": 1,
+      "web_edition": {
+        "version": "web-1.0.0",
+        "status": "live_static",
+        "kdp_select_eligible": false
+      },
+      "editions": {
+        "kindle-ebook": {
+          "status": "candidate",
+          "current_version": null,
+          "blockers": [
+            "cover_below_minimum",
+            "cover_not_portrait",
+            "owner_ai_disclosure",
+            "owner_rights_isbn_exclusivity",
+            "owner_previewer_signoff"
+          ],
+          "warnings": [
+            "cover_typography_review",
+            "interior_low_res",
+            "missing_alt_text"
+          ],
+          "revisions": []
+        }
+      }
+    },
+    {
+      "book_id": "winter-of-wolves",
+      "title": "Valley of Dragons II: Winter of Wolves",
+      "book_path": "books/Valley_of_Dragons/Winter_of_Wolves",
+      "series": "Valley of Dragons",
+      "series_order": 2,
+      "web_edition": {
+        "version": "web-1.0.0",
+        "status": "live_static",
+        "kdp_select_eligible": false
+      },
+      "editions": {
+        "kindle-ebook": {
+          "status": "candidate",
+          "current_version": null,
+          "blockers": [
+            "cover_format_mismatch",
+            "cover_below_minimum",
+            "series_sequencing",
+            "owner_ai_disclosure",
+            "owner_rights_isbn_exclusivity",
+            "owner_previewer_signoff"
+          ],
+          "warnings": [
+            "cover_below_ideal",
+            "cover_typography_review",
+            "interior_low_res",
+            "missing_alt_text"
+          ],
+          "revisions": []
+        }
+      }
+    },
+    {
+      "book_id": "clash-under-the-mountain",
+      "title": "Valley of Dragons III: Clash Under the Mountain",
+      "book_path": "books/Valley_of_Dragons/Clash_Under_the_Mountain",
+      "series": "Valley of Dragons",
+      "series_order": 3,
+      "web_edition": {
+        "version": "web-1.0.0",
+        "status": "live_static",
+        "kdp_select_eligible": false
+      },
+      "editions": {
+        "kindle-ebook": {
+          "status": "candidate",
+          "current_version": null,
+          "blockers": [
+            "cover_not_portrait",
+            "series_sequencing",
+            "owner_ai_disclosure",
+            "owner_rights_isbn_exclusivity",
+            "owner_previewer_signoff"
+          ],
+          "warnings": [
+            "cover_typography_review",
+            "missing_alt_text"
+          ],
+          "revisions": []
+        }
+      }
+    },
+    {
+      "book_id": "land-of-chivalry",
+      "title": "Valley of Dragons IV: Land of Chivalry",
+      "book_path": "books/Valley_of_Dragons/Land_of_Chivalry",
+      "series": "Valley of Dragons",
+      "series_order": 4,
+      "web_edition": {
+        "version": "web-1.0.0",
+        "status": "live_static",
+        "kdp_select_eligible": false
+      },
+      "editions": {
+        "kindle-ebook": {
+          "status": "candidate",
+          "current_version": "0.1.0-rc.1",
+          "manifest_path": "publishing/candidates/land-of-chivalry/kindle-ebook/v0.1.0-rc.1/package-manifest.json",
+          "epub_sha256": "ff28433a61122af702c2380abefbd290dc1f8bf28de687ed36b53e911f620bc2",
+          "blockers": [
+            "series_sequencing",
+            "owner_ai_disclosure",
+            "owner_rights_isbn_exclusivity",
+            "owner_previewer_signoff"
+          ],
+          "warnings": [
+            "cover_below_ideal",
+            "cover_typography_review",
+            "intro_production_note_stripped"
+          ],
+          "revisions": [
+            {
+              "version": "0.1.0-rc.1",
+              "status": "candidate",
+              "date": "2026-12-25",
+              "note": "Initial #42 dry-run EPUB 3.0 package (no KDP upload, no pricing, no live publication).",
+              "manifest_path": "publishing/candidates/land-of-chivalry/kindle-ebook/v0.1.0-rc.1/package-manifest.json",
+              "manifest_sha256": "a9587e1bc83ec4f959c8693231254d54c4b4123c85837894d8280c9562c51465",
+              "epub_sha256": "ff28433a61122af702c2380abefbd290dc1f8bf28de687ed36b53e911f620bc2",
+              "supersedes": null,
+              "superseded_by": null
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

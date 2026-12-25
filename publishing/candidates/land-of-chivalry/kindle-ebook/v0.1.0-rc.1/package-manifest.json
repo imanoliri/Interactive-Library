@@ -1,0 +1,79 @@
+{
+  "schema": "interactive-library-kdp-package/v1",
+  "book_id": "land-of-chivalry",
+  "title": "Valley of Dragons IV: Land of Chivalry",
+  "book_path": "books/Valley_of_Dragons/Land_of_Chivalry",
+  "source_file": "Land_of_Chivalry.html",
+  "edition": "kindle-ebook",
+  "version": "0.1.0-rc.1",
+  "web_edition_version": "web-1.0.0",
+  "lifecycle_status": "candidate",
+  "build_timestamp": "2026-12-25T00:00:00Z",
+  "identifier": "urn:interactive-library:land-of-chivalry:kindle-ebook:v0.1.0-rc.1",
+  "artifact_filename": "land-of-chivalry-kindle-ebook-v0.1.0-rc.1.epub",
+  "artifact_path": "dist/kdp/land-of-chivalry/kindle-ebook/v0.1.0-rc.1/land-of-chivalry-kindle-ebook-v0.1.0-rc.1.epub",
+  "epub_sha256": "ff28433a61122af702c2380abefbd290dc1f8bf28de687ed36b53e911f620bc2",
+  "epub_bytes": 16367076,
+  "cover_filename": "cover.jpg",
+  "cover": {
+    "exists": true,
+    "format": "JPEG",
+    "width": 1024,
+    "height": 1536,
+    "size_bytes": 428577,
+    "ext_mismatch": false
+  },
+  "word_count": 10666,
+  "verification": {
+    "ok": true,
+    "errors": [],
+    "xhtml_files": 17,
+    "chapter_pages": 11,
+    "has_ballad": true,
+    "has_web_edition_note": true,
+    "interior_images": 49,
+    "interior_images_with_alt": 49
+  },
+  "blockers": [
+    {
+      "code": "series_sequencing",
+      "owner": "owner",
+      "message": "Book 4 of 'Valley of Dragons'; commercial KDP launch should release books in order starting with Book 1."
+    },
+    {
+      "code": "owner_ai_disclosure",
+      "owner": "owner",
+      "message": "Confirm KDP AI-generated content disclosure (text, cover art, interior illustrations)."
+    },
+    {
+      "code": "owner_rights_isbn_exclusivity",
+      "owner": "owner",
+      "message": "Confirm rights, imprint, ISBN choice, and non-exclusivity (do NOT enroll in KDP Select while hosted publicly on web)."
+    },
+    {
+      "code": "owner_previewer_signoff",
+      "owner": "owner",
+      "message": "Verify rendered package in Amazon Kindle Previewer / KDP Online Previewer before authorizing upload."
+    }
+  ],
+  "warnings": [
+    {
+      "code": "cover_below_ideal",
+      "owner": "illustrator",
+      "message": "cover.jpg (1024x1536) is below ideal KDP portrait size (1600x2560 px)."
+    },
+    {
+      "code": "cover_typography_review",
+      "owner": "illustrator",
+      "message": "Web cover.jpg is textless art; add title/author typography (and series label if applicable) before live KDP upload."
+    },
+    {
+      "code": "intro_production_note_stripped",
+      "owner": "publisher",
+      "message": "Source Intro contains studio target-word/production note; KDP packager strips it automatically."
+    }
+  ],
+  "previous_version": null,
+  "revision_note": null,
+  "live_kdp_action_taken": false
+}
