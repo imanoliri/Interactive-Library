@@ -1,0 +1,28 @@
+{
+  "book_id": "land-of-chivalry",
+  "title": "Valley of Dragons IV: Land of Chivalry",
+  "author": "Imanol Irizar",
+  "series": "Valley of Dragons",
+  "series_order": 4,
+  "language": "en",
+  "blurb": "Alaric and the Dragon Rider Order travel to the Bretonnian Lands for a grand tourney and are drawn into a struggle of chivalry, faith, conspiracy and war that will decide whether dragons are feared or welcomed in Bellacourt.",
+  "tags": [
+    "fantasy",
+    "dragons",
+    "knights",
+    "chivalry",
+    "tournament",
+    "heraldry",
+    "church",
+    "siege",
+    "medieval"
+  ],
+  "edition": "kindle-ebook",
+  "version": "0.1.0-rc.1",
+  "web_edition_version": "web-1.0.0",
+  "kdp_select_enrolled": false,
+  "ai_disclosure_status": "owner_confirmation_required",
+  "isbn": null,
+  "pricing_committed": false,
+  "live_kdp_upload": false
+}
