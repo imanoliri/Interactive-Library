@@ -14,6 +14,7 @@ from PIL import Image
 from scripts.interactive_book_words_to_ignore import function_words, particles_to_ignore
 from scripts.combat_templates import COMBAT_TEMPLATES
 from scripts.book_template import INTERACTIVE_BOOK_TEMPLATE, CONTENTS_PAGE_TEMPLATE
+from scripts.mini_game_slot import resolve_book_mini_game
 from scripts.passage_markdown import (
     build_story_beats,
     parse_passage_markdown,
@@ -214,8 +215,8 @@ def get_chapters_to_json(chapters, tab_names):
     return dict(zip(tab_names[1:], chapters[1:]))
 
 
-def add_content_tab(chapters, tab_names, content_dir):
-    chapters.append(generate_contents_page(get_content_links(content_dir)))
+def add_content_tab(chapters, tab_names, content_dir, mini_game=None):
+    chapters.append(generate_contents_page(get_content_links(content_dir), mini_game=mini_game))
     tab_names.append("Contents")
     return chapters, tab_names
 
@@ -229,7 +230,7 @@ def get_content_links(base_path):
     ]
 
 
-def generate_contents_page(content_links):
+def generate_contents_page(content_links, mini_game=None):
     def snake_to_camel_with_spaces(snake_str):
         words = snake_str.split("_")
         camel_case_str = " ".join(word.capitalize() for word in words)
@@ -238,10 +239,19 @@ def generate_contents_page(content_links):
     def get_name_from_file_path(fp):
         return snake_to_camel_with_spaces(fp.split("/")[-1].split(".")[0])
 
-    button_html = "\n\t\t\t\t".join(
-        f"<button onclick=\"window.location.href='{content}'\">{get_name_from_file_path(content)}</button>"
-        for content in content_links
-    )
+    items = []
+    if mini_game and mini_game.get("entry"):
+        esc_entry = html.escape(mini_game["entry"], quote=True)
+        esc_title = html.escape(mini_game.get("title") or "Companion Mini-Game")
+        items.append(
+            f"<button class=\"companion-game-card\" onclick=\"window.location.href='{esc_entry}'\">"
+            f"🎮 Play Mini-Game: {esc_title}</button>"
+        )
+    for content in content_links:
+        items.append(
+            f"<button onclick=\"window.location.href='{content}'\">{get_name_from_file_path(content)}</button>"
+        )
+    button_html = "\n\t\t\t\t".join(items)
 
     return CONTENTS_PAGE_TEMPLATE.replace("{buttons}", button_html)
 
@@ -257,6 +267,7 @@ def generate_static_html(
     has_cover: bool = True,
     has_story_beats: bool = False,
     story_beats_json: str = "",
+    mini_game: dict | None = None,
 ):
     template = Template(INTERACTIVE_BOOK_TEMPLATE)
     return template.render(
@@ -270,6 +281,7 @@ def generate_static_html(
         has_cover=has_cover,
         has_story_beats=has_story_beats,
         story_beats_json=story_beats_json,
+        mini_game=mini_game,
     )
 
 
@@ -336,11 +348,12 @@ def _compile_html_content(bookdir: str, title: str, html_book: str):
     )
 
     # Generate html interactive book
+    mini_game = resolve_book_mini_game(bookdir)
     chapters, tab_names = parse_html_book(html_book, bookdir=bookdir)
     save_to_json(
         get_chapters_to_json(chapters, tab_names), f"{bookdir}/story_by_chapters.json"
     )
-    chapters, tab_names = add_content_tab(chapters, tab_names, contents_dir)
+    chapters, tab_names = add_content_tab(chapters, tab_names, contents_dir, mini_game=mini_game)
     story_beats = load_story_beats(bookdir)
     story_beats_json = (
         json.dumps(story_beats, ensure_ascii=False).replace("</", "<\\/")
@@ -357,6 +370,7 @@ def _compile_html_content(bookdir: str, title: str, html_book: str):
         has_cover=os.path.isfile(f"{bookdir}/cover.jpg"),
         has_story_beats=(story_beats is not None),
         story_beats_json=story_beats_json,
+        mini_game=mini_game,
     )
 
     # Save book locally

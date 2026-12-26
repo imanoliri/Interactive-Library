@@ -127,7 +127,7 @@ def validate_repo(root: Path) -> int:
     book_files: list[Path] = []
     for p in sorted(glob.glob(str(root / "books" / "**" / "*.html"), recursive=True)):
         path = Path(p)
-        if path.name in ("index.html", "poem.html") or "/contents/" in path.as_posix():
+        if path.name in ("index.html", "poem.html") or "/contents/" in path.as_posix() or "/game/" in path.as_posix():
             continue
         book_files.append(path)
 

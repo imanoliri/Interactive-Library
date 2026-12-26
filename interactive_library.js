@@ -95,6 +95,14 @@ function render() {
         clone.querySelector('.book-tags').textContent = node.meta.tags.map(t => `#${t}`).join(' ');
       }
 
+      // Optional companion mini-game badge (avoid nested anchors)
+      if (node.mini_game && node.mini_game.entry) {
+        const badge = document.createElement('span');
+        badge.className = 'book-game-badge';
+        badge.textContent = `🎮 ${node.mini_game.badge || node.mini_game.title || 'Mini-Game'}`;
+        clone.appendChild(badge);
+      }
+
       // Cover
       const img = clone.querySelector('.book-cover');
       if (node.cover) {

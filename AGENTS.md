@@ -49,6 +49,7 @@ To provide descriptive information for the library hub and control the display o
     *   `author`: The author of the book.
     *   `tags`: A list of strings used for filtering/categorizing on the hub.
     *   `blurb`: A short description or summary of the content.
+    *   `mini_game` *(optional)*: Declares a book-attached companion mini-game (`{"id", "title", "subtitle", "entry": "game/index.html", "badge"}`). If omitted, `scripts/mini_game_slot.py` automatically discovers `books/<Book>/game/index.html` (with optional `game/game.json`). Validated as a safe relative path, ignored as a folder in `books/manifest.json`, exposed as `mini_game` on the book manifest node (hub badge), injected as `#playMiniGameBtn` in `.song-banner` (`G` shortcut outside combat), and featured first in the `Contents` tab.
     *   `children_order`: A list of strings (folder names or file names) that defines the explicit sorting order for its children. Entries not in this list will be sorted alphabetically after the explicitly ordered ones.
 
 *What happens under the hood?*

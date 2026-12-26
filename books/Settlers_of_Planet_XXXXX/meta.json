@@ -13,5 +13,12 @@
     "adventure"
   ],
   "blurb": "Forty years after landing on Planet Five-X, second-generation explorer and repairman Cadox uncovers a singing crystalline lattice beneath the mine—moments before an Earth reclamation cruiser eclipses the sun and triggers an eighteen-hour fight for survival, sovereignty, and first contact.",
+  "mini_game": {
+    "id": "colony-command",
+    "title": "Colony Command",
+    "subtitle": "18-Hour Reclamation Siege Survival & Breakthrough Strategy",
+    "entry": "game/index.html",
+    "badge": "Colony Command"
+  },
   "children_order": []
 }
