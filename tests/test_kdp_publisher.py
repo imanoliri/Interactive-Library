@@ -38,6 +38,7 @@ class KdpPublisherTests(unittest.TestCase):
                 "winter-of-wolves",
                 "clash-under-the-mountain",
                 "land-of-chivalry",
+                "settlers-of-planet-xxxxx",
             },
         )
 
@@ -66,6 +67,13 @@ class KdpPublisherTests(unittest.TestCase):
         self.assertIn("intro_production_note_stripped", {w["code"] for w in loc["warnings"]})
         self.assertIn("series_sequencing", {b["code"] for b in loc["blockers"]})
         self.assertIn("owner_ai_disclosure", {b["code"] for b in loc["blockers"]})
+
+        # Settlers of Planet XXXXX passes all technical KDP checks (10 chapters, 20 alt-tagged plates)
+        spx = by_id["settlers-of-planet-xxxxx"]
+        self.assertEqual(spx["readiness"], "dry_run_ready_owner_gates_pending")
+        self.assertEqual(spx["chapters"], 10)
+        self.assertEqual(spx["images"]["total_images"], 20)
+        self.assertEqual(spx["images"]["images_with_alt"], 20)
 
     def test_deterministic_epub_packaging_matches_committed_manifest(self) -> None:
         committed = json.loads(DRY_RUN_MANIFEST_PATH.read_text(encoding="utf-8"))

@@ -1,0 +1,16 @@
+{
+  "story_id": "settlers-of-planet-xxxxx",
+  "issue": 50,
+  "approved_manuscript_artifact": "art-4a941ede",
+  "owner_decision_id": "dec-d685a739",
+  "owner_action": "approve_v2_full_manuscript_for_repo",
+  "prose_words": 10792,
+  "chapters": 10,
+  "passages": 20,
+  "artwork": {
+    "cover": "cover.jpg (1024x1536 progressive JPEG, text-free vector-rendered rasterization of owner-approved run-5314a729 SVG)",
+    "interior_plates": "20 widescreen plates images/v2_01..v2_20.jpg (1280x720 progressive JPEG, text-free vector-rendered rasterizations of owner-approved run-5314a729 SVGs)",
+    "ai_painterly_raster_status": "Deferred due to external HTTP 429 quota exhaustion (image-generator subagent reset ~1h18m; gemini-api-key free-tier limit 0 across image models); drop-in replaceable once quota resets or paid billing is enabled."
+  },
+  "policy": "Owner-approved manuscript integration and cohesive raster art pass staged on Draft PR pending explicit public-release approval."
+}

@@ -1,0 +1,259 @@
+{
+  "story_id": "settlers-of-planet-xxxxx",
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Chapter 1: Skyfall Over Five-X",
+      "act": "Act I",
+      "clock": "T-18:00",
+      "pillars": [
+        "Action",
+        "Tech",
+        "External"
+      ],
+      "summary": "An unannounced reclamation cruiser eclipses the sun and drops kinetic skiffs onto the Landing Pad while a gravimetric pulse cracks the northern mine.",
+      "passages": [
+        {
+          "slug": "v2_01_gravimetric_core",
+          "title": "Passage 1 — The Pulse in the Basalt Cut",
+          "location": "Northern Core-Drill Mine & Drone Launch Ramp",
+          "summary": "Deep in the stepped basalt mine trench, Cadox drills through forty-year strata and triggers a gravimetric anomaly—moments before an unscheduled orbital cruiser blots out Five-X's amber sun."
+        },
+        {
+          "slug": "v2_02_skyfall_shield",
+          "title": "Passage 2 — Drop-Skiffs and the Plasma Sky",
+          "location": "Contested Landing Pad, Garage & Atmospheric Processor 1",
+          "summary": "Korr delivers an eighteen-hour Reclamation Ultimatum as drop-skiffs smash into the Landing Pad. Cadox and Ren burst out of the garage in Strider-IV and race a collapsing causeway to ignite the MHD Plasma Sky-Shield."
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Chapter 2: The Charter & The Dead Beacon",
+      "act": "Act I",
+      "clock": "T-15:20",
+      "pillars": [
+        "External",
+        "Tech"
+      ],
+      "summary": "Earth's political vise tightens while the colony intercepts a stranded Directorate science team pinned beyond the western solar array.",
+      "passages": [
+        {
+          "slug": "v2_03_kiln_assay",
+          "title": "Passage 1 — Reading the Singing Rock",
+          "location": "Materials Processing Kiln & Assay Lab",
+          "summary": "Inside the heat-shimmering kiln room and assay lab, Cadox, Maren, and Councilor Hal confirm that the core sample is not mineral brine at all—it is a room-temperature xeno-superconductor ringing in prime-number intervals, explaining why Earth's Directorate sent a warship."
+        },
+        {
+          "slug": "v2_04_lyra_signal",
+          "title": "Passage 2 — A Friendly Frequency in the Wreckage",
+          "location": "Outer Solar Arrays & Recreation Hall",
+          "summary": "Inside the inner Recreation Hall, Nadia gathers the sixty children beneath shelter arches while Jorin checks the shield bus. Suddenly a downed drop-skiff past the western solar arrays transmits an urgent encrypted rescue frequency from Dr. Lyra Vance, warning that Korr dropped a planetary Harvester Bore-Rig."
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Chapter 3: Canyon Run Under Orbital Fire",
+      "act": "Act I",
+      "clock": "T-12:45",
+      "pillars": [
+        "Action",
+        "External"
+      ],
+      "summary": "Hunter-seeker drones and the dropping Class IX Harvester Bore-Rig turn the basalt canyon into a kill box while Cadox races to pull Dr. Lyra Vance clear.",
+      "passages": [
+        {
+          "slug": "v2_05_harvester_drop",
+          "title": "Passage 1 — The Iron Needle Falls",
+          "location": "Western Solar Arrays, Northern Fault & Basalt Canyon",
+          "summary": "Cadox hauls Dr. Lyra Vance into Strider-IV seconds before an orbital tracer blasts her wrecked skiff apart. Behind them, Korr rams the towering Class IX Harvester Bore-Rig straight through a seam in the plasma canopy onto the Northern Fault."
+        },
+        {
+          "slug": "v2_06_hunter_chase",
+          "title": "Passage 2 — Three Hunter-Drones in the Narrows",
+          "location": "Basalt Narrows Corridor",
+          "summary": "Three sleek Directorate hunter-drones corner Strider-IV inside the Basalt Narrows. Cadox whips the six-wheel crawler onto the sheer canyon wall with mag-harpoons, dropping a rockslide onto his pursuers as Lyra decodes Korr's next target."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Chapter 4: Manifold Dark, Hydroponics Bright",
+      "act": "Act II",
+      "clock": "T-10:15",
+      "pillars": [
+        "Action",
+        "Tech"
+      ],
+      "summary": "Orbital microwave bursts scorch Processor Two's capacitors, forcing Five-X to convert its living greenhouse and maintenance pipes into an emergency war engine.",
+      "passages": [
+        {
+          "slug": "v2_07_hydro_shunt",
+          "title": "Passage 1 — Green Breath as a Weapon",
+          "location": "Command Center & Hydroponics Glass Tunnels",
+          "summary": "An orbital microwave sweep fries Processor Two's banks. Inside the mist-filled Hydroponics glass tunnels, Maren confronts Lyra over the siege—then watches the defector bleed bare-handed to seal a rupture as half the colony's crops turn into a live thermal heat-sink."
+        },
+        {
+          "slug": "v2_08_manifold_crawl",
+          "title": "Passage 2 — Arc-Flash in the Narrow Tube",
+          "location": "Maintenance Manifold Beneath Life Support",
+          "summary": "Crawling blind through live brine-steam inside the cramped Maintenance Manifold, Cadox swaps a scorched copper bus-shunt with forty-five seconds left before Processor One loses polarity lock and exposes the Nursery Dome."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Chapter 5: The Singer in the Mantle",
+      "act": "Act II",
+      "clock": "T-07:30",
+      "pillars": [
+        "Action",
+        "Tech",
+        "External"
+      ],
+      "summary": "Korr's siphon pierces the planetary lattice. Cadox and Lyra drop into a floating-debris gravimetric abyss and forge a harmonic collar under drone fire.",
+      "passages": [
+        {
+          "slug": "v2_09_abyssal_descent",
+          "title": "Passage 1 — Falling Upward Through the Skylight",
+          "location": "Volcanic Skylight & Mantle Resonator Vault",
+          "summary": "Descending on braided mag-winches through a cracking volcanic skylight, Cadox and Directorate defector Dr. Lyra Vance reach the colossal Mantle Resonator just as Korr's crimson Harvester Bore-Rig rips through the vault ceiling."
+        },
+        {
+          "slug": "v2_10_sintering_collar",
+          "title": "Passage 2 — Cold-Plasma Under Crossfire",
+          "location": "Floating Mineral Shelf, Resonator Core",
+          "summary": "While hunter-drones sweep the floating shelves, Cadox fires up the Cold-Plasma Atomic Sintering Forge to print a diamondoid harmonic collar live from crushed mantle crystal—unleashing a beam that punches past Korr's ship."
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Chapter 6: Punching Through the Blackout",
+      "act": "Act II",
+      "clock": "T-05:10",
+      "pillars": [
+        "External",
+        "Tech",
+        "Action"
+      ],
+      "summary": "To halt Korr politically before he splits the crust, Ren launches a phased-array swarm-relay straight through the ion storm to leak live proof to Earth High Relay.",
+      "passages": [
+        {
+          "slug": "v2_11_swarm_launch",
+          "title": "Passage 1 — Thirty Wings Into Thunder",
+          "location": "Drone Station & Upper Canyon Ridge",
+          "summary": "Cadox and Ren climb to the windswept Drone Station above the upper canyon ridge. Linking thirty scout drones into a self-healing optical/neutrino swarm, Ren sacrifices six decoy wings to punch unedited proof of Korr's fracture weapon past orbital jamming."
+        },
+        {
+          "slug": "v2_12_earth_assembly",
+          "title": "Passage 2 — Forty Minutes to Earth",
+          "location": "Earth High Relay & Five-X Command Center",
+          "summary": "Forty light-minutes away at Earth High Relay, Envoy-Prime Sora Chen receives Ren's unedited broadcast—triggering an explosive Sol-Meridian Assembly showdown while Korr exploits the light lag to push the Harvester Bore-Rig to eighty-five percent."
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Chapter 7: Forging the 38-Degree Lance",
+      "act": "Act II",
+      "clock": "T-03:00",
+      "pillars": [
+        "Tech",
+        "Action"
+      ],
+      "summary": "One shot only: turn scrap drill steel and raw mantle crystal into a six-foot capacitor-fed rail-lance, then jump Strider-IV across an expanding fissure before the basin floor drops away.",
+      "passages": [
+        {
+          "slug": "v2_13_workshop_overdrive",
+          "title": "Passage 1 — Diamondoid on the Lathe",
+          "location": "Colony Workshop & Garage Bay",
+          "summary": "Racing worsening tremors shaking the workshop rafters, Cadox, Jorin, and Lyra sinter the six-foot tungsten-cored diamondoid Tectonic Rail-Lance straight onto Strider-IV's roof rack as Jorin remembers why the founders left Earth."
+        },
+        {
+          "slug": "v2_14_caldera_crack",
+          "title": "Passage 2 — The Floor Gives Way",
+          "location": "Garage Ramp & Inner Basin Perimeter",
+          "summary": "The first major tectonic rift tears straight between the Solar Arrays and the Garage. Maren hands over her emergency hydroponics battery pack before Cadox rockets Strider-IV airborne across the glowing chasm toward the 38° firing ridge."
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Chapter 8: Siege of the Faraday Dome",
+      "act": "Act III",
+      "clock": "T-01:20",
+      "pillars": [
+        "Action",
+        "External"
+      ],
+      "summary": "ISV Meridian Crown fires hammer-pulses directly against Five-X's Sky-Shield while Nadia, Maren, and Jorin hold 340 settlers safe and push the fusion core past redline.",
+      "passages": [
+        {
+          "slug": "v2_15_nursery_shield",
+          "title": "Passage 1 — Lances Against the Glass",
+          "location": "Faraday Shelter Dome & Nursery Arch",
+          "summary": "Orbital hammer-pulses smash Five-X's cyan canopy white-hot. Inside the Faraday Shelter Dome, Nadia keeps sixty children calm drawing glowing sky-ribs on floor tablets while Maren battles bare-handed to seal a punctured outer airlock bulkhead."
+        },
+        {
+          "slug": "v2_16_core_132",
+          "title": "Passage 2 — Holding the Heart at 132%",
+          "location": "Subterranean Aneutronic Pinch-Fusion Core",
+          "summary": "When Processor Two drops dark under sustained orbital glare, Jorin locks the Pinch-Fusion Core transfer bar past redline to 132% load—buying Cadox ninety golden seconds to fire the 38° Tectonic Rail-Lance from the shearing ridge."
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Chapter 9: The Thirty-Eight-Degree Lance & The Answer From Beyond",
+      "act": "Act III",
+      "clock": "T-00:14",
+      "pillars": [
+        "Action",
+        "Tech",
+        "External"
+      ],
+      "summary": "90 seconds until crustal cascade. Cadox fires along a shearing caldera rim—severing the siphon and waking something beyond the outer rim.",
+      "passages": [
+        {
+          "slug": "v2_17_rail_lance_shot",
+          "title": "Passage 1 — Ninety Seconds on the Rim",
+          "location": "38° Caldera Ridge Overlook",
+          "summary": "Balanced on a shearing caldera lip with Jorin holding the fusion core at 132% and Nadia shielding sixty children below, Cadox fires the 38° Tectonic Rail-Lance straight through Korr's Harvester siphon beam."
+        },
+        {
+          "slug": "v2_18_outer_rim_reply",
+          "title": "Passage 2 — Fourteen Minutes Later",
+          "location": "Ridge Overlook, Command Center & Low Orbit",
+          "summary": "As Five-X's gauges drop smoothly back into green, the violet-gold neutrino pillar peaks above the retreating fleet—and fourteen minutes later, a coherent geometric reply arrives from beyond the outer Heliosphere."
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Chapter 10: Sovereign Horizon",
+      "act": "Act III",
+      "clock": "T+02:00",
+      "pillars": [
+        "External",
+        "Tech"
+      ],
+      "summary": "Not a quiet epilogue—a seismic geopolitical turn as Five-X claims sovereignty over humanity's first confirmed interstellar threshold.",
+      "passages": [
+        {
+          "slug": "v2_19_sovereignty_broadcast",
+          "title": "Passage 1 — Not a Colony. A Threshold.",
+          "location": "Recreation Hall & Repaired Landing Pad",
+          "summary": "Under a calm amber dawn crowned by lingering geometric rings, Hal refuses forced reclamation live to Earth High Relay and appoints Dr. Lyra Vance to co-chair Five-X's First-Contact Science Directorate as an unarmed Commander Korr lands at the repaired Landing Pad."
+        },
+        {
+          "slug": "v2_20_new_map_beyond",
+          "title": "Passage 2 — Map for the Stars",
+          "location": "Recreation Hall & First-Landing Plaque",
+          "summary": "Inside the sunlit Recreation Hall beside the forty-year brass landing plaque, Nadia and the children hang Cadox's framed Resonator map—showing both Five-X's basin and the outer-rim beacon—moments before Ren's receiver catches a faster second signal."
+        }
+      ]
+    }
+  ]
+}
