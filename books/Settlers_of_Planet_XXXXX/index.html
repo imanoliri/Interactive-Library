@@ -9,7 +9,7 @@
     <link rel="stylesheet" href="magic_combat_system.css">
     <link rel="stylesheet" href="reader_review.css">
 </head>
-<body data-book-slug="Settlers_of_Planet_XXXXX" data-has-cover="1" data-has-song="0" data-has-poem="1" data-has-story-beats="1">
+<body data-book-slug="Settlers_of_Planet_XXXXX" data-has-cover="1" data-has-song="0" data-has-poem="1" data-has-story-beats="1" data-has-mini-game="1" data-mini-game-entry="game/index.html">
     <div id="readingProgressBar"></div>
     <h1>Settlers of Planet XXXXX</h1>
     <div class="song-banner">
@@ -17,6 +17,9 @@
         
         
         <button class="poem-btn" data-poem="poem.html" title="Read the Poem (O)">📜 Read the Poem</button>
+        
+        
+        <a id="playMiniGameBtn" class="mini-game-btn" href="game/index.html" title="Play Colony Command (G)">🎮 Play Mini-Game</a>
         
         
     </div>
@@ -238,7 +241,8 @@
         <div class="tab">
             <!-- <h1>Contents</h1> -->
             <div class="contents-grid">
-                <button onclick="window.location.href='contents/anagrams/anagrams.html'">Anagrams</button>
+                <button class="companion-game-card" onclick="window.location.href='game/index.html'">🎮 Play Mini-Game: Colony Command</button>
+				<button onclick="window.location.href='contents/anagrams/anagrams.html'">Anagrams</button>
 				<button onclick="window.location.href='contents/memory_images/memory_images.html'">Memory Images</button>
 				<button onclick="window.location.href='contents/word_cloud/word_cloud.html'">Word Cloud</button>
 				<button onclick="window.location.href='contents/sudoku/sudoku.html'">Sudoku</button>
