@@ -18,7 +18,7 @@ INTERACTIVE_BOOK_TEMPLATE = """
     <link rel="stylesheet" href="magic_combat_system.css">
     <link rel="stylesheet" href="reader_review.css">
 </head>
-<body data-book-slug="{{ book_slug }}" data-has-cover="{{ '1' if has_cover else '0' }}" data-has-song="{{ '1' if has_song else '0' }}" data-has-poem="{{ '1' if has_poem else '0' }}" data-has-story-beats="{{ '1' if has_story_beats else '0' }}">
+<body data-book-slug="{{ book_slug }}" data-has-cover="{{ '1' if has_cover else '0' }}" data-has-song="{{ '1' if has_song else '0' }}" data-has-poem="{{ '1' if has_poem else '0' }}" data-has-story-beats="{{ '1' if has_story_beats else '0' }}" data-has-mini-game="{{ '1' if mini_game else '0' }}"{% if mini_game %} data-mini-game-entry="{{ mini_game.entry }}"{% endif %}>
     <div id="readingProgressBar"></div>
     <h1>{{ title }}</h1>
     <div class="song-banner">
@@ -28,6 +28,9 @@ INTERACTIVE_BOOK_TEMPLATE = """
         {% endif %}
         {% if has_poem %}
         <button class="poem-btn" data-poem="poem.html" title="Read the Poem (O)">📜 Read the Poem</button>
+        {% endif %}
+        {% if mini_game %}
+        <a id="playMiniGameBtn" class="mini-game-btn" href="{{ mini_game.entry }}" title="Play {{ mini_game.title }} (G)">🎮 Play Mini-Game</a>
         {% endif %}
         {% if has_song %}
         <label class="vol">

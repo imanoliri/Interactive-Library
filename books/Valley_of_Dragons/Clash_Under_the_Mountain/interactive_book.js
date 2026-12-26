@@ -1037,6 +1037,14 @@ document.addEventListener("keydown", (e) => {
         }
     }
 
+    if (e.key.toLowerCase() === "g") {
+        const gameBtn = document.getElementById('playMiniGameBtn');
+        if (gameBtn) {
+            e.preventDefault();
+            gameBtn.click();
+        }
+    }
+
     if (e.key.toLowerCase() === "p") {
         e.preventDefault();
         playSong();

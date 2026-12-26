@@ -1,5 +1,9 @@
 import os
 import json
+try:
+    from scripts.mini_game_slot import resolve_book_mini_game
+except ImportError:
+    from mini_game_slot import resolve_book_mini_game
 
 BOOKS_DIR = "books"
 MANIFEST_FILE = "books/manifest.json"
@@ -38,13 +42,17 @@ def build_tree(current_path):
     # Check if this directory is a "Book"
     if os.path.exists(os.path.join(current_path, "index.html")) and \
        os.path.exists(os.path.join(current_path, "interactive_book.js")):
-        return {
+        node = {
             "type": "book",
             "name": name,
             "path": current_path.replace("\\", "/").replace("books/", ""),
             "cover": "cover.jpg" if os.path.exists(os.path.join(current_path, "cover.jpg")) else None,
             "meta": meta
         }
+        mini_game = resolve_book_mini_game(current_path)
+        if mini_game:
+            node["mini_game"] = mini_game
+        return node
 
     # Otherwise, treat as a Directory
     children_nodes = []
@@ -59,7 +67,7 @@ def build_tree(current_path):
     valid_entries = []
     for entry in entries:
         full_entry_path = os.path.join(current_path, entry)
-        if os.path.isdir(full_entry_path) and entry != "contents" and entry != "images":
+        if os.path.isdir(full_entry_path) and entry not in ("contents", "images", "game"):
            valid_entries.append(entry)
 
     # 2. Sort Entries
