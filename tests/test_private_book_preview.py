@@ -137,6 +137,15 @@ Inside the courtyard, Marta strained fresh ash from the cistern barrel and nodde
             self.assertEqual(len(b64_matches), 3)  # cover + 2 plates, each stored once
             self.assertEqual(len(set(b64_matches)), 3)
 
+            # Mobile/WebView slideshow CSS fix: .slide-img-wrap + zero vh collapse on #modalImg
+            self.assertIn('<div class="slide-img-wrap"><img id="modalImg" alt="Scene plate"></div>', html_text)
+            modal_css_blocks = re.findall(r"#modalImg\s*\{([^}]*)\}", html_text)
+            self.assertTrue(modal_css_blocks)
+            for block in modal_css_blocks:
+                self.assertNotIn("vh", block.lower())
+            self.assertIn("width: 100%;", modal_css_blocks[0])
+            self.assertIn("height: auto;", modal_css_blocks[0])
+
 
 if __name__ == "__main__":
     unittest.main()

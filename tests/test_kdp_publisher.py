@@ -39,6 +39,7 @@ class KdpPublisherTests(unittest.TestCase):
                 "clash-under-the-mountain",
                 "land-of-chivalry",
                 "settlers-of-planet-xxxxx",
+                "dead-city",
             },
         )
 
@@ -74,6 +75,13 @@ class KdpPublisherTests(unittest.TestCase):
         self.assertEqual(spx["chapters"], 10)
         self.assertEqual(spx["images"]["total_images"], 20)
         self.assertEqual(spx["images"]["images_with_alt"], 20)
+
+        # Dead City passes all technical KDP checks (10 chapters, 20 alt-tagged plates)
+        dc = by_id["dead-city"]
+        self.assertEqual(dc["readiness"], "dry_run_ready_owner_gates_pending")
+        self.assertEqual(dc["chapters"], 10)
+        self.assertEqual(dc["images"]["total_images"], 20)
+        self.assertEqual(dc["images"]["images_with_alt"], 20)
 
     def test_deterministic_epub_packaging_matches_committed_manifest(self) -> None:
         committed = json.loads(DRY_RUN_MANIFEST_PATH.read_text(encoding="utf-8"))

@@ -477,14 +477,24 @@ html, body {{
   padding: 8px;
   min-height: 180px;
 }}
-#modalImg {{
-  flex: 1 1 auto;
+.slide-img-wrap {{
+  flex: 1 1 0;
   min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}}
+#modalImg {{
+  width: 100%;
+  height: auto;
   max-width: 100%;
-  max-height: min(62vh, 520px);
+  max-height: 520px;
   object-fit: contain;
   border-radius: 8px;
   display: block;
+}}
+#modalImg[hidden] {{
+  display: none;
 }}
 .slide-wip {{
   flex: 1 1 auto;
@@ -797,7 +807,7 @@ html, body {{
   .vc-buttons {{ grid-template-columns: 1fr; }}
   .slideshow-stage {{ padding: 4px; gap: 4px; }}
   .slide-nav-btn {{ min-width: 34px; padding: 4px 6px; }}
-  #modalImg {{ max-height: min(52vh, 360px); }}
+  #modalImg {{ max-height: 360px; }}
   .chapter-footer button {{ flex: 1 1 48%; }}
 }}
 </style>
@@ -857,7 +867,7 @@ html, body {{
     </div>
     <div class="slideshow-stage">
       <button id="modalPrev" class="slide-nav-btn" type="button" aria-label="Previous plate">&#10094;</button>
-      <img id="modalImg" alt="Scene plate">
+      <div class="slide-img-wrap"><img id="modalImg" alt="Scene plate"></div>
       <div id="slideWip" class="slide-wip" hidden></div>
       <button id="modalNext" class="slide-nav-btn" type="button" aria-label="Next plate">&#10095;</button>
     </div>
