@@ -1,3 +1,26 @@
+function safeStorageGet(key, fallback = null) {
+    try {
+        const val = window.localStorage ? window.localStorage.getItem(key) : null;
+        return val === null ? fallback : val;
+    } catch (_e) {
+        return fallback;
+    }
+}
+
+function safeStorageSet(key, value) {
+    try {
+        if (window.localStorage) window.localStorage.setItem(key, value);
+    } catch (_e) {}
+}
+
+function isEmbeddedFrame() {
+    try {
+        return window.self !== window.top;
+    } catch (_e) {
+        return true;
+    }
+}
+
 document.addEventListener('DOMContentLoaded', () => {
     const select = document.getElementById('tab-select')
     if (select) {
@@ -7,8 +30,13 @@ document.addEventListener('DOMContentLoaded', () => {
         })
         
         // Restore progress
-        const savedProgress = localStorage.getItem('reading_progress');
-        const progressObj = savedProgress ? JSON.parse(savedProgress) : {};
+        const savedProgress = safeStorageGet('reading_progress');
+        let progressObj = {};
+        try {
+            progressObj = savedProgress ? JSON.parse(savedProgress) : {};
+        } catch (_e) {
+            progressObj = {};
+        }
         const currentPath = window.location.pathname;
         const savedVal = progressObj[currentPath];
         
@@ -68,8 +96,13 @@ function showTab(index) {
 
     // Save Progress
     const currentPath = window.location.pathname;
-    const savedProgress = localStorage.getItem('reading_progress');
-    const progressObj = savedProgress ? JSON.parse(savedProgress) : {};
+    const savedProgress = safeStorageGet('reading_progress');
+    let progressObj = {};
+    try {
+        progressObj = savedProgress ? JSON.parse(savedProgress) : {};
+    } catch (_e) {
+        progressObj = {};
+    }
     
     // Save both index and title for better display on hub, plus timestamp for recency
     progressObj[currentPath] = {
@@ -77,7 +110,7 @@ function showTab(index) {
         title: chapterTitle,
         ts: Date.now()
     };
-    localStorage.setItem('reading_progress', JSON.stringify(progressObj));
+    safeStorageSet('reading_progress', JSON.stringify(progressObj));
     
     updateProgressBar();
 }
@@ -110,9 +143,26 @@ function navChapter(direction) {
     }
 }
 
+function isPoemDialogOpen(dlg) {
+    return Boolean(dlg && (dlg.open || dlg.classList.contains('is-inline-open')));
+}
+
+function closePoemDialog(dlg) {
+    if (!dlg) return;
+    if (dlg.classList.contains('is-inline-open')) {
+        dlg.classList.remove('is-inline-open');
+        dlg.removeAttribute('open');
+    } else if (dlg.open && typeof dlg.close === 'function') {
+        dlg.close();
+    } else {
+        dlg.removeAttribute('open');
+    }
+}
+
 async function openPoem(url) {
     const dlg = document.getElementById('poemDialog')
     const box = document.getElementById('poemContent')
+    if (!dlg || !box) return
 
     // Fetch as text (since your poem.html is just text)
     const txt = await fetch(url, { cache: 'no-store' }).then(r => r.text())
@@ -120,6 +170,15 @@ async function openPoem(url) {
     // If it's plain text: show with line breaks preserved.
     // If you actually store real HTML in poem.html, replace the next line with: box.innerHTML = txt;
     box.innerHTML = txt
+
+    if (isEmbeddedFrame() || typeof dlg.showModal !== 'function') {
+        dlg.classList.add('is-inline-open')
+        dlg.setAttribute('open', '')
+        if (typeof dlg.scrollIntoView === 'function') {
+            dlg.scrollIntoView({ behavior: 'smooth', block: 'nearest' })
+        }
+        return
+    }
 
     dlg.showModal()
 
@@ -133,7 +192,7 @@ async function openPoem(url) {
                 e.clientX <= rect.right &&
                 e.clientY >= rect.top &&
                 e.clientY <= rect.bottom
-            if (!inDialog) dlg.close()
+            if (!inDialog) closePoemDialog(dlg)
         },
         { once: true }
     )
@@ -152,7 +211,7 @@ const poemCloseBtn = document.querySelector('.poem-close');
 if (poemCloseBtn) {
     poemCloseBtn.addEventListener('click', () => {
         const dlg = document.getElementById('poemDialog');
-        if (dlg) dlg.close();
+        closePoemDialog(dlg);
     });
 }
 
@@ -207,7 +266,7 @@ function adjustVolume(volValue) {
     if (!songAudio) return
     const value = typeof volValue !== 'undefined' ? volValue : (volSlider ? volSlider.value : 0.8)
     songAudio.volume = value
-    localStorage.setItem('songVol', value)
+    safeStorageSet('songVol', value)
 
     if (volSlider && volSlider.value !== value) volSlider.value = value
     if (modalVolSlider && modalVolSlider.value !== value) modalVolSlider.value = value
@@ -235,9 +294,10 @@ let lastAwakenTime = 0;
 let isHoveringUi = false;
 let isReviewUiPinned = false;
 const VALID_STORY_MODES = ['summary', 'beats', 'passage'];
-let isStoryBarVisible = localStorage.getItem('reader_story_bar_visible') !== '0';
-let storyViewMode = VALID_STORY_MODES.includes(localStorage.getItem('reader_story_view_mode'))
-    ? localStorage.getItem('reader_story_view_mode')
+let isStoryBarVisible = safeStorageGet('reader_story_bar_visible') !== '0';
+const _savedStoryViewMode = safeStorageGet('reader_story_view_mode');
+let storyViewMode = VALID_STORY_MODES.includes(_savedStoryViewMode)
+    ? _savedStoryViewMode
     : 'summary';
 let storyBeatsMap = {};
 
@@ -639,8 +699,8 @@ function setStoryViewMode(mode) {
     const normalized = VALID_STORY_MODES.includes(mode) ? mode : 'summary';
     storyViewMode = normalized;
     isStoryBarVisible = true;
-    localStorage.setItem('reader_story_view_mode', normalized);
-    localStorage.setItem('reader_story_bar_visible', '1');
+    safeStorageSet('reader_story_view_mode', normalized);
+    safeStorageSet('reader_story_bar_visible', '1');
     if (normalized !== 'summary' && slideshowIntervalId) {
         toggleSlideshow();
     }
@@ -652,7 +712,7 @@ function setStoryViewMode(mode) {
 function toggleStoryBar(forceVisible) {
     const next = typeof forceVisible === 'boolean' ? forceVisible : !isStoryBarVisible;
     isStoryBarVisible = next;
-    localStorage.setItem('reader_story_bar_visible', next ? '1' : '0');
+    safeStorageSet('reader_story_bar_visible', next ? '1' : '0');
     renderStoryBar(currentImgIndex);
     resizeModalImg();
     resetModalHideTimeout();
@@ -984,8 +1044,8 @@ document.addEventListener("keydown", (e) => {
 
     if (e.key.toLowerCase() === "o") {
         e.preventDefault();
-        if (poemDialog && poemDialog.open) {
-            poemDialog.close();
+        if (isPoemDialogOpen(poemDialog)) {
+            closePoemDialog(poemDialog);
         } else {
             const poemBtn = document.querySelector('.poem-btn');
             if (poemBtn) openPoem(poemBtn.getAttribute('data-poem'));
@@ -1002,7 +1062,7 @@ document.addEventListener("keydown", (e) => {
     }
 
     if (e.code === "Space") {
-        if (isSlideshowOpen && (!poemDialog || !poemDialog.open)) {
+        if (isSlideshowOpen && !isPoemDialogOpen(poemDialog)) {
             e.preventDefault();
             toggleSlideshow();
         }

@@ -159,6 +159,16 @@ img:hover {
     background: rgba(0, 0, 0, 0.6);
 }
 
+#poemDialog.is-inline-open {
+    display: block;
+    position: relative;
+    inset: auto;
+    width: min(72ch, 100%);
+    max-width: 100%;
+    margin: 0.75rem auto 1rem;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+}
+
 #poemContent {
     font-size: 20px;
     padding: 1.25rem 1.5rem;
@@ -300,7 +310,8 @@ img:hover {
 
 #fullscreenImgModal.has-story-bar {
     padding-top: 4.5rem;
-    padding-bottom: 8.5rem;
+    padding-bottom: 1.5rem;
+    overflow-y: auto;
     box-sizing: border-box;
 }
 
