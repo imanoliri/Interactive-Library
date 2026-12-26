@@ -1,0 +1,95 @@
+{
+  "story_id": "the-patrician",
+  "events": [
+    {
+      "order": 1,
+      "passage": "pa_01_warm_counting_house",
+      "place": "opel",
+      "summary": "Eighteen-year-old Georg closes a complex grain account from Rheingendorf cleanly under his father's praise, while his mother notices his attention drifting past the leaded glass toward Opel's working sound below."
+    },
+    {
+      "order": 2,
+      "passage": "pa_02_coopers_lane",
+      "place": "opel",
+      "summary": "Slipping out through the service arch into Opel's working waterfront, Georg meets cheerful apprentice cooper Toby and learns firsthand how a single split oak stave can ruin an entire fishing crew's winter wages."
+    },
+    {
+      "order": 3,
+      "passage": "pa_03_bakers_scale",
+      "place": "opel",
+      "summary": "Watching early morning trade on Baker's Lane before sunrise, Georg sees widows counting thin brass coins and a damp Rheingendorf rye cart bogged down in mud, realizing that ledger margins become meals on real tables."
+    },
+    {
+      "order": 4,
+      "passage": "pa_04_storm_surge_wharf",
+      "place": "opel",
+      "summary": "A sudden late-spring storm surge washes over Opel's low quay toward dry grain sacks; when Georg hesitates beside dock foreman Bram, he sheds his fine cloak, joins Toby on a hand-barrow, and helps save the cargo before the crest hits."
+    },
+    {
+      "order": 5,
+      "passage": "pa_05_shy_morning_call",
+      "place": "opel",
+      "summary": "Placed beside his father at the dawn hiring bell for the first time, Georg battles fierce shyness as thirty weathered stevedores wait on his word, while envious senior clerk Lukas passes him a deliberately muddled dockage tally sheet."
+    },
+    {
+      "order": 6,
+      "passage": "pa_06_fair_tally",
+      "place": "opel",
+      "summary": "Spending the evening checking barrel-marks crate by crate in lamplight beside Bram, Georg uncovers fourteen under-counted herring casks owed to Toby's cask crew and reads the corrected tally openly at dawn—earning the workers' genuine respect."
+    },
+    {
+      "order": 7,
+      "passage": "pa_07_rival_underbid",
+      "place": "opel",
+      "summary": "Ostentatious rival merchant Konrad Vane underbids Stromberg House on a prized timber-and-pitch contract bound for Schutwan and Fredenmunsa by an impossibly exact two brass pennies per load; Heinrich refuses to step in, inviting Georg to uncover how Vane knew their sealed number."
+    },
+    {
+      "order": 8,
+      "passage": "pa_08_ink_and_sealing_wax",
+      "place": "opel",
+      "summary": "Tracing specks of green sealing wax, trimmed scrap copy-lines, and extra lantern-oil hours to envious senior clerk Lukas, Georg confronts him squarely beside Heinrich without vindictiveness, revokes his keys cleanly, and earns his father's quiet trust to lead the autumn sail north to Asham."
+    },
+    {
+      "order": 9,
+      "passage": "pa_09_silver_gull_departure",
+      "place": "opel",
+      "summary": "With Heinrich kept ashore by a recovering chest chill and the southeastern Cielumnian run shadowed by post-war suspicion, Georg receives the Stromberg seal-ring and assumes sole command of his first voyage north to Asham aboard *Silver Gull*."
+    },
+    {
+      "order": 10,
+      "passage": "pa_10_asham_market",
+      "place": "asham",
+      "summary": "Finding rival merchant Konrad Vane dominating Asham's front pier with loud silver and Fasasan broadcloth bids, Georg inspects the overlooked back-lane storehouses personally and assembles a balanced, sturdy cargo."
+    },
+    {
+      "order": 11,
+      "passage": "pa_11_rejected_bargain",
+      "place": "asham",
+      "summary": "When Konrad Vane tries to tease Georg into buying a flashy lot of corded steppe flax from a Fasasan caravan for a quick flip, Georg discovers hidden mildew dampness at the bale's core and politely refuses, protecting the ship's credit and his crew's respect."
+    },
+    {
+      "order": 12,
+      "passage": "pa_12_autumn_squall",
+      "place": "lofenheim",
+      "summary": "Sailing south-southwest from Asham, an east-northeasterly autumn squall drives *Silver Gull* off course past dark basalt shoals lining Sasburgia's outer headland; Georg works the halyard beside Toby and helps lash shifting pitch casks below deck until dawn brings calm."
+    },
+    {
+      "order": 13,
+      "passage": "pa_13_lofenheim_shelter",
+      "place": "lofenheim",
+      "summary": "Seeking shelter in outer Sasburgian port Lofenheim with a split yard-spar after the squall, Georg refuses to gouge storm-stranded townsfolk for double coin, earning loyal friendship, winter oak-curing rights, and a mended spar by dusk."
+    },
+    {
+      "order": 14,
+      "passage": "pa_14_tieben_salt_trade",
+      "place": "tieben",
+      "summary": "Turning east into the sheltered sound toward Tieben, word of Stromberg House's honest grain and bound spar reaches salt-master Oren ahead of Konrad Vane arriving south-southwest from Asham, securing a lasting multi-year route that benefits crew, ship, and port alike."
+    },
+    {
+      "order": 15,
+      "passage": "pa_15_opel_homecoming",
+      "place": "opel",
+      "summary": "Returning south-southeast across the sound to Opel beneath golden morning light, Georg receives Bram's joyful line-catch, his parents' unconditional embrace before checking any manifest, and the quiet respect of harbor folk who know he has truly earned the name Patrician."
+    }
+  ]
+}

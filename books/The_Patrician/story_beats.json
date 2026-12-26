@@ -1,0 +1,309 @@
+{
+    "schema": "interactive-library-story-beats/v1",
+    "book_slug": "The_Patrician",
+    "title": "The Patrician",
+    "plates": [
+        {
+            "asset_src": "images/pa_01_warm_counting_house.jpg",
+            "title": "Warmth Above the Masts",
+            "location": "Upper-floor counting house of the Stromberg townhouse, Opel (capital of Sasburgia)",
+            "characters": [
+                "Georg Stromberg",
+                "Heinrich Stromberg",
+                "Clara Stromberg"
+            ],
+            "summary": "Eighteen-year-old Georg closes a complex grain account from Rheingendorf cleanly under his father's praise, while his mother notices his attention drifting past the leaded glass toward Opel's working sound below.",
+            "beats": [
+                "Georg balances a Rheingendorf barley tariff and Hinzenburg credit line quickly while hearth warmth fills the room.",
+                "Heinrich praises the clean math and sets his heavy brass-rimmed spectacles beside the ledger.",
+                "Clara notices Georg watching the cranes and cargo skiffs down on Opel's wet stone quay.",
+                "Georg feels a quiet restlessness about inheriting a house whose hard labor he has never touched."
+            ],
+            "image_brief": "Painterly Germanic medieval-fantasy maritime oil book-plate illustration of a sunlit upstairs merchant counting house overlooking Opel's bustling brick-gabled harbor in Sasburgia; a lean, clean-shaven eighteen-year-old young man with neat dark-brown hair in a navy wool doublet sits beside an oak desk holding a brass-clasped ledger satchel, glancing out leaded glass windows toward tall merchant masts below, while a dignified silver-streaked bearded father in a fur-trimmed burgundy coat examines a parchment and a calm dark-haired mother in an embroidered linen collar holds a steaming stoneware mug; rich amber morning light, zero text, zero watermarks, child-safe heroic adventure tone.",
+            "paragraph_range": "p1-p7"
+        },
+        {
+            "asset_src": "images/pa_02_coopers_lane.jpg",
+            "title": "Steam and Oak Staves",
+            "location": "Back courtyard gate and Cooper's Lane, lower Opel (Sasburgia)",
+            "characters": [
+                "Georg Stromberg",
+                "Toby"
+            ],
+            "summary": "Slipping out through the service arch into Opel's working waterfront, Georg meets cheerful apprentice cooper Toby and learns firsthand how a single split oak stave can ruin an entire fishing crew's winter wages.",
+            "beats": [
+                "Georg slips quietly past the service arch in a plain cloak over his navy doublet.",
+                "He follows the sharp rhythmic knock of wooden mallets down into Cooper's Lane near Opel's lower slipway.",
+                "Apprentice Toby welcomes him with a quick grin while steam-bending oak staves.",
+                "Toby explains how a single hairline crack ruins brined herring bound up the strait and costs an entire crew's pay."
+            ],
+            "image_brief": "Painterly Germanic medieval-fantasy maritime oil book-plate illustration of a lively timber-framed cooper's workshop opening onto a cobbled harbor lane in lower Opel; a cheerful nineteen-year-old apprentice in a scuffed leather apron guides curved steaming oak barrel staves over a low charcoal brazier while a lean young merchant in a plain navy wool doublet holding a brass-clasped ledger satchel watches intently amid wood curls and stacked herring casks; warm amber forge glow contrasting misty harbor air, zero text, zero watermarks, child-safe heroic adventure tone.",
+            "paragraph_range": "p1-p7"
+        },
+        {
+            "asset_src": "images/pa_03_bakers_scale.jpg",
+            "title": "Half-Groats in the Mud",
+            "location": "Baker's Lane, just uphill from Opel's tidal grain landings",
+            "characters": [
+                "Georg Stromberg",
+                "townsfolk (baker",
+                "widow",
+                "carter)"
+            ],
+            "summary": "Watching early morning trade on Baker's Lane before sunrise, Georg sees widows counting thin brass coins and a damp Rheingendorf rye cart bogged down in mud, realizing that ledger margins become meals on real tables.",
+            "beats": [
+                "Georg walks up Baker's Lane while street lanterns still haze in blue pre-dawn mist.",
+                "A baker weighs dark rye loaves carefully against brass scale weights while widows count half-groats.",
+                "Down the alley, a wet Rheingendorf grain cart sinks axle-deep in mud, threatening the morning flour run.",
+                "Georg puts his shoulder to the wagon rail alongside the carter and feels real weight behind a shilling."
+            ],
+            "image_brief": "Painterly Germanic medieval-fantasy maritime oil book-plate illustration of a misty pre-dawn cobblestone street in Opel lined with warm glowing bakehouse windows and timber eaves; a lean young merchant in a navy wool doublet pauses by the lantern light watching a stout baker weigh dark rye loaves on brass balance scales for a shawled widow counting coins, while down the lane two carters heave a wooden grain wagon out of muddy wheel ruts; warm golden hearth light meeting blue morning fog, zero text, zero watermarks, child-safe heroic adventure tone.",
+            "paragraph_range": "p8-p15"
+        },
+        {
+            "asset_src": "images/pa_04_storm_surge_wharf.jpg",
+            "title": "Salt on the Low Pallets",
+            "location": "Low stone quay and timber freight wharf, Opel harbor (Sasburgia)",
+            "characters": [
+                "Georg Stromberg",
+                "Bram",
+                "Toby",
+                "dockhands"
+            ],
+            "summary": "A sudden late-spring storm surge washes over Opel's low quay toward dry grain sacks; when Georg hesitates beside dock foreman Bram, he sheds his fine cloak, joins Toby on a hand-barrow, and helps save the cargo before the crest hits.",
+            "beats": [
+                "High wind drives white foam over the lower seawall toward thirty stacked sacks of winter rye brought in from Rheingendorf.",
+                "Foreman Bram snaps brisk orders, openly skeptical when Georg arrives hovering beside the crane post.",
+                "Georg hesitates for one sharp heartbeat over his ruined wool cloak, then sheds it and grabs a hand-barrow.",
+                "Working beside Toby, Georg hauls heavy soaked sacks to the upper pallets until Bram grunts quiet respect."
+            ],
+            "image_brief": "Painterly Germanic medieval-fantasy maritime oil book-plate illustration of a stormy late-spring harbor quay in Opel lashed by spraying white waves beneath heavy slate clouds; a broad-shouldered dock foreman with rolled canvas sleeves shouts orders toward cargo pallets while a lean young merchant in a rain-darkened navy wool doublet without a cloak and a cheerful young apprentice in a leather apron heft burlap grain sacks onto a wooden hand-barrow together; dynamic sea spray, warm brass storm lanterns, zero text, zero watermarks, child-safe heroic adventure tone.",
+            "paragraph_range": "p1-p6"
+        },
+        {
+            "asset_src": "images/pa_05_shy_morning_call.jpg",
+            "title": "Thirty Quiet Pairs of Eyes",
+            "location": "Stromberg wharf yard beneath the dawn hiring bell, Opel",
+            "characters": [
+                "Georg Stromberg",
+                "Heinrich Stromberg",
+                "Lukas",
+                "Bram",
+                "dockworkers"
+            ],
+            "summary": "Placed beside his father at the dawn hiring bell for the first time, Georg battles fierce shyness as thirty weathered stevedores wait on his word, while envious senior clerk Lukas passes him a deliberately muddled dockage tally sheet.",
+            "beats": [
+                "Heinrich rings the brass hiring bell and gestures for Georg to read the morning assignments and tally.",
+                "Standing before thirty silent dockworkers, Georg's throat tightens and his quiet voice falters on the first line.",
+                "Senior clerk Lukas hands Georg a messy, crossed-out tally sheet with a tight, smug smile.",
+                "Rather than forcing a loud show of authority, Georg notices a suspicious erased figure and chooses to pause."
+            ],
+            "image_brief": "Painterly Germanic medieval-fantasy maritime oil book-plate illustration of a crisp misty morning dockside yard in Opel beneath a brass hiring bell mounted on a timber post; a dignified silver-streaked bearded merchant in a fur-trimmed burgundy coat stands calmly beside his lean nineteen-year-old son in a navy wool doublet clutching a brass-clasped ledger satchel, facing a crowd of rugged stevedores and a broad-shouldered foreman, while a sharp-featured clerk with dark ink-stained sleeves smiles tightly as he offers a cluttered parchment sheet; golden low dawn sun breaking through fog, zero text, zero watermarks, child-safe heroic adventure tone.",
+            "paragraph_range": "p1-p7"
+        },
+        {
+            "asset_src": "images/pa_06_fair_tally.jpg",
+            "title": "True Marks by Lamplight",
+            "location": "Warehouse salt loft by night, then Opel's hiring yard at dawn",
+            "characters": [
+                "Georg Stromberg",
+                "Bram",
+                "Toby",
+                "Lukas",
+                "Heinrich Stromberg",
+                "dockworkers"
+            ],
+            "summary": "Spending the evening checking barrel-marks crate by crate in lamplight beside Bram, Georg uncovers fourteen under-counted herring casks owed to Toby's cask crew and reads the corrected tally openly at dawn\u2014earning the workers' genuine respect.",
+            "beats": [
+                "Georg and Bram work patiently through stacked crates in the chilly loft by brass lantern light.",
+                "Chalk tally marks reveal fourteen barrels shifted to the inner rack and rubbed off Lukas's tally sheet.",
+                "At morning bell, Georg reads the corrected total aloud cleanly and credits Toby's crew in open ledger.",
+                "Instead of mocking whispers, the dockworkers offer quiet nods, and Lukas watches bitterly from the doorway."
+            ],
+            "image_brief": "Painterly Germanic medieval-fantasy maritime oil book-plate illustration of a warm lantern-lit timber warehouse interior in Opel packed with stacked oak herring casks; a lean nineteen-year-old merchant in a navy wool doublet kneels beside a wooden crate comparing a parchment ledger with white chalk marks on the barrel head while a broad-shouldered salt-weathered dock foreman holds a brass oil lantern high; deep rich shadows, amber wood tones, golden candlelight, zero text, zero watermarks, child-safe heroic adventure tone.",
+            "paragraph_range": "p8-p14"
+        },
+        {
+            "asset_src": "images/pa_07_rival_underbid.jpg",
+            "title": "Two Brass Pennies Short",
+            "location": "Stromberg townhouse counting house and Guildhall arches, Opel",
+            "characters": [
+                "Georg Stromberg",
+                "Heinrich Stromberg",
+                "Konrad Vane"
+            ],
+            "summary": "Ostentatious rival merchant Konrad Vane underbids Stromberg House on a prized timber-and-pitch contract bound for Schutwan and Fredenmunsa by an impossibly exact two brass pennies per load; Heinrich refuses to step in, inviting Georg to uncover how Vane knew their sealed number.",
+            "beats": [
+                "Konrad Vane struts past Opel's harbor guild gate wearing a gold-braided green cloak after winning the timber contract.",
+                "His winning bid undercuts Stromberg House's sealed offer by precisely two brass pennies per wagon load.",
+                "Heinrich declines to pull old council favors to overturn the award, handing the puzzle to Georg instead.",
+                "Georg realizes the number could only have leaked from inside the counting house between dusk and dawn."
+            ],
+            "image_brief": "Painterly Germanic medieval-fantasy maritime oil book-plate illustration of a warm merchant guild landing outside a brick counting house in Opel; a sleek, ostentatious forty-eight-year-old rival merchant in a gold-braided emerald green cloak smiles complacently while holding a wax-sealed contract tube, passing beneath arched windows where a dignified silver-streaked bearded merchant in burgundy and his lean twenty-year-old son in a navy wool doublet observe thoughtfully from the courtyard shadow; golden late-summer light, crisp harbor architecture, zero text, zero watermarks, child-safe heroic adventure tone.",
+            "paragraph_range": "p1-p7"
+        },
+        {
+            "asset_src": "images/pa_08_ink_and_sealing_wax.jpg",
+            "title": "Wax, Keys, and Quiet Honor",
+            "location": "Clerk's inner rail and upper counting house, Stromberg townhouse, Opel",
+            "characters": [
+                "Georg Stromberg",
+                "Lukas",
+                "Heinrich Stromberg"
+            ],
+            "summary": "Tracing specks of green sealing wax, trimmed scrap copy-lines, and extra lantern-oil hours to envious senior clerk Lukas, Georg confronts him squarely beside Heinrich without vindictiveness, revokes his keys cleanly, and earns his father's quiet trust to lead the autumn sail north to Asham.",
+            "beats": [
+                "Checking the clerk's drawer and lantern-oil log, Georg matches pale emerald sealing-wax specks and trimmed scrap copy-lines.",
+                "Lukas returns after dusk and tries to brush off the missing oil and scrap slips with tight sarcasm.",
+                "With Heinrich sitting silently as witness, Georg presents the proof cleanly, refuses vindictive gossip, and demands the brass ledger keys.",
+                "Lukas leaves silently with his reputation spared publicly, and Heinrich quietly hands Georg authority for the autumn voyage north up the strait to Asham."
+            ],
+            "image_brief": "Painterly Germanic medieval-fantasy maritime oil book-plate illustration of a quiet dusk-lit upstairs counting house in Opel; a lean twenty-year-old merchant in a navy wool doublet places a brass key ring and a scrap of green wax-stained parchment firmly on the oak table before a pale, sharp-featured senior clerk in dark ink-stained sleeves, while a dignified silver-streaked bearded father in a fur-trimmed burgundy coat sits calmly in witness beside warm amber hearth light and harbor towers glowing through the window; solemn dignified mood, zero text, zero watermarks, child-safe heroic adventure tone.",
+            "paragraph_range": "p8-p14"
+        },
+        {
+            "asset_src": "images/pa_09_silver_gull_departure.jpg",
+            "title": "The Seal-Ring on the Quay",
+            "location": "Opel stone mole and the timber gangplank of *Silver Gull* (Sasburgia)",
+            "characters": [
+                "Georg Stromberg",
+                "Heinrich Stromberg",
+                "Clara Stromberg",
+                "Bram",
+                "Toby",
+                "Captain Hendrik"
+            ],
+            "summary": "With Heinrich kept ashore by a recovering chest chill and the southeastern Cielumnian run shadowed by post-war suspicion, Georg receives the Stromberg seal-ring and assumes sole command of his first voyage north to Asham aboard *Silver Gull*.",
+            "beats": [
+                "Dawn mist clings to Opel's stone mole as Heinrich leans on an ash cane, unable to risk open water with a recovering chest chill.",
+                "Heinrich explains why they steer north to Neutral Asham rather than southeast past Pforzheim, Kodeck, and Hauheterswe toward Marnorum, where Cielumnian ports remain tense since the last war.",
+                "Bram checks the last barrel sling on the pier while Captain Hendrik and Toby welcome Georg aboard *Silver Gull* as the accountable merchant factor.",
+                "Georg crosses the gangplank into the morning tide, pausing once to acknowledge his parents before entering the sailing date and northerly course inside his ledger satchel."
+            ],
+            "image_brief": "Painterly Germanic medieval-fantasy maritime oil book-plate illustration of Opel's golden-misted harbor stone mole at dawn; a dignified silver-bearded father in a fur-trimmed burgundy merchant coat presses a brass signet ring into the hand of his clean-shaven young son in a navy wool doublet holding a brass-clasped ledger satchel; a warm mother in an embroidered linen collar stands beside them while a sturdy oak merchant cog with furled square sail waits at the timber gangplank, dock foreman and cheerful young cooper waving from deck under drifting gulls; warm ochre and slate-blue lighting, richly textured brushwork, child-safe heroic adventure framing, zero text or watermarks.",
+            "paragraph_range": "p1-p8"
+        },
+        {
+            "asset_src": "images/pa_10_asham_market.jpg",
+            "title": "Brine, Pitch, and Quiet Buying",
+            "location": "Asham's sun-washed timber wharves and back-lane storehouses (Fasasanian Empire)",
+            "characters": [
+                "Georg Stromberg",
+                "Konrad Vane",
+                "Captain Hendrik",
+                "Toby"
+            ],
+            "summary": "Finding rival merchant Konrad Vane dominating Asham's front pier with loud silver and Fasasan broadcloth bids, Georg inspects the overlooked back-lane storehouses personally and assembles a balanced, sturdy cargo.",
+            "beats": [
+                "Sun-bleached coastal savanna port Asham greets *Silver Gull* after her straight northerly run up the strait, smelling of dry grass, cured fish, and overland trade dust from Fasasan.",
+                "Cloaked in gold-braided green, Konrad Vane clinks a loud purse and buys up choice crimson broadcloth brought overland from Fasasan to unsettle local factors.",
+                "Georg leads Captain Hendrik and Toby into the quieter back-lane storehouses, testing salt-fish brine by nose and pitch casks by beam-weight and chime.",
+                "Georg completes prompt-coin purchases for a balanced winter cargo of cured fish, pitch, coarse salt, dry barley, and seasoned planks while Vane overpays for luxury cloth."
+            ],
+            "image_brief": "Painterly maritime medieval-fantasy oil book-plate illustration of the bustling sun-washed savanna coastal port of Asham in the Fasasanian Empire, golden grass bluffs rising behind clay-walled and timber-framed trade sheds beneath crisp autumn skies; along a distant sunny quay a rival merchant in a gold-braided green cloak gestures boastfully beside dyed crimson caravan cloth bolts, while in the foreground inside an open oak storehouse a clean-shaven young merchant in a navy wool doublet inspects salted fish barrels and pine-pitch casks alongside a bearded shipmaster in oiled navy wool and a cheerful young cooper holding a hanging scale; warm lantern light contrasting bright sea air, rich oil texture, child-safe heroic adventure framing, zero text or watermarks.",
+            "paragraph_range": "p1-p8"
+        },
+        {
+            "asset_src": "images/pa_11_rejected_bargain.jpg",
+            "title": "Damp Flax Beneath the Arcade",
+            "location": "Covered timber market arcade along Asham's inner quay (Fasasania)",
+            "characters": [
+                "Georg Stromberg",
+                "Konrad Vane",
+                "Captain Hendrik",
+                "Toby"
+            ],
+            "summary": "When Konrad Vane tries to tease Georg into buying a flashy lot of corded steppe flax from a Fasasan caravan for a quick flip, Georg discovers hidden mildew dampness at the bale's core and politely refuses, protecting the ship's credit and his crew's respect.",
+            "beats": [
+                "Late afternoon coastal drizzle settles over Asham as dock lanterns glow amber beneath the covered timber arcade.",
+                "Konrad Vane intercepts Georg beside a tall stack of corded steppe flax brought overland from Fasasan, offering a flashy quick-flip bargain and teasing him for hauling humble fish and pitch.",
+                "Curious clerks watch as Georg borrows Toby's iron bale-hook to inspect deep inside the flax bundle rather than trusting its dry outer wrapping.",
+                "Georg discovers damp mildew at the core, declines politely without gloating, and earns quiet respect from both Fasasanian factors and his own crew."
+            ],
+            "image_brief": "Painterly maritime medieval-fantasy oil book-plate illustration beneath a rain-glistening timber market arcade in coastal savanna Asham lit by warm hanging iron lanterns; a clean-shaven young merchant in a navy wool doublet probes deep inside a corded flax bale with an iron bale-hook, inspecting damp darkened fibers with calm poise while a flamboyant rival in a gold-braided green cloak smiles mockingly across a pile of stacked bales, bearded shipmaster and loyal young cooper standing watchfully behind beside two curious local clerks; dramatic warm-gold versus cool-blue twilight shadows, oil canvas brushwork, child-safe heroic adventure framing, zero text or watermarks.",
+            "paragraph_range": "p9-p16"
+        },
+        {
+            "asset_src": "images/pa_12_autumn_squall.jpg",
+            "title": "Halyards and Shifting Pitch",
+            "location": "Storm-tossed mouth of the northern strait off Sasburgia's western headland shoals aboard *Silver Gull*",
+            "characters": [
+                "Georg Stromberg",
+                "Captain Hendrik",
+                "Toby"
+            ],
+            "summary": "Sailing south-southwest from Asham, an east-northeasterly autumn squall drives *Silver Gull* off course past dark basalt shoals lining Sasburgia's outer headland; Georg works the halyard beside Toby and helps lash shifting pitch casks below deck until dawn brings calm.",
+            "beats": [
+                "Leaving Asham on a south-southwesterly course toward Sasburgia, a fierce autumn gale slams off the east-northeast and drives *Silver Gull* dangerously near dark basalt shoals off the western headland.",
+                "Captain Hendrik holds the heavy oak tiller steady while barking clear orders to shorten sail and round west past the cape before the wind drags the cog onto rock.",
+                "Rather than retreating to the dry cabin, Georg stows his ledger satchel safely in oilskin and hauls the wet halyard beside Toby and the crew.",
+                "A deep wooden thud below reveals shifting pitch casks, so Georg and Toby dive beneath the hatch with lantern and wedges to re-lash the cargo until pale dawn breaks."
+            ],
+            "image_brief": "Painterly maritime medieval-fantasy oil book-plate illustration of a stout medieval merchant cog leaning across white-crested storm waves beneath bruised slate-grey clouds off dark jagged basalt shoals along a wooded headland; at the stern a steady bearded shipmaster in an oiled navy coat grips the heavy oak tiller while on the rain-swept deck a clean-shaven young merchant in a soaked navy wool doublet hauls the heavy hemp halyard alongside a determined young cooper and sailors reefing the billowing square sail; crisp dramatic silver sea-spray illuminated by a warm glowing stern lantern, child-safe heroic adventure framing, zero text or watermarks.",
+            "paragraph_range": "p1-p8"
+        },
+        {
+            "asset_src": "images/pa_13_lofenheim_shelter.jpg",
+            "title": "Fair Grain and a Bound Spar",
+            "location": "Lantern-lit shingle beach and timber curing racks of Lofenheim, outer western Sasburgia",
+            "characters": [
+                "Georg Stromberg",
+                "Captain Hendrik",
+                "Toby",
+                "Marta (port elder)"
+            ],
+            "summary": "Seeking shelter in outer Sasburgian port Lofenheim with a split yard-spar after the squall, Georg refuses to gouge storm-stranded townsfolk for double coin, earning loyal friendship, winter oak-curing rights, and a mended spar by dusk.",
+            "beats": [
+                "*Silver Gull* drops anchor in sheltered Lofenheim on Sasburgia's western shore with a hairline split running along her upper yard-spar from the autumn squall.",
+                "Local elder Marta greets Georg beside a driftwood brazier, explaining that the gale flooded their low grain cellar and left boats short of pitch.",
+                "Georg resists the easy temptation to double prices on desperate harbor families, choosing honest Opel margin in exchange for written winter hull-oak curing rights.",
+                "Grateful Lofenheim shipwrights spend the evening steaming ash splints to bind *Silver Gull*'s split spar tight before sharing hot barley broth by lantern light."
+            ],
+            "image_brief": "Painterly Germanic medieval-fantasy maritime oil book-plate illustration of the cozy timbered fishing port of Lofenheim nestled behind a forested western cape at twilight, glowing with warm amber oil lanterns hung along drying racks; beside a stone brazier on the wet shingle beach a clean-shaven young merchant in a navy wool doublet shakes hands warmly with a dignified grey-haired town elder woman in a woolen shawl beside open sacks of dry barley grain and pitch casks, while in the shallow bay behind them village boatbuilders work cheerfully around the anchored merchant cog mending her split wooden spar; warm firelight reflected on calm teal water, oil canvas texture, child-safe heroic adventure framing, zero text or watermarks.",
+            "paragraph_range": "p1-p8"
+        },
+        {
+            "asset_src": "images/pa_14_tieben_salt_trade.jpg",
+            "title": "The Salt-Master's Covenant",
+            "location": "Tieben's outer salt-house jetty on Sasburgia's central sound",
+            "characters": [
+                "Georg Stromberg",
+                "Konrad Vane",
+                "Captain Hendrik",
+                "Toby",
+                "Oren (salt-master)"
+            ],
+            "summary": "Turning east into the sheltered sound toward Tieben, word of Stromberg House's honest grain and bound spar reaches salt-master Oren ahead of Konrad Vane arriving south-southwest from Asham, securing a lasting multi-year route that benefits crew, ship, and port alike.",
+            "beats": [
+                "*Silver Gull* sails east from Lofenheim into Tieben's sound jetty just as Konrad Vane's flashy vessel\u2014having waited out the squall in Asham and dropped south-southwest down the strait\u2014sweeps around the outer channel buoy.",
+                "Vane's crew shouts impatiently for first docking and waves stamped credit notes to sweep up the autumn salt harvest.",
+                "Independent salt-master Oren walks straight past Vane's factor, revealing that fishing skiffs from Lofenheim already carried word of Georg's fair grain.",
+                "Oren seals a fair multi-year salt route with Stromberg House using Georg's signet ring in warm wax, proving steady trust outlasts noisy bids."
+            ],
+            "image_brief": "Painterly Germanic medieval-fantasy maritime oil book-plate illustration of a sunlit coastal stone jetty at Tieben lined with shingled salt-houses and white oak barrels; an elderly salt-master in a salt-crusted linen apron extends a warm parchment covenant across a cedar counter toward a clean-shaven young merchant in a navy wool doublet pressing a brass signet ring into crimson wax, while a bearded shipmaster and cheerful young cooper smile nearby and a rival merchant's gilded pennant ship waits impatiently beyond the buoy; crisp golden-blue daylight, textured maritime oil brushwork, child-safe heroic adventure framing, zero text or watermarks.",
+            "paragraph_range": "p9-p16"
+        },
+        {
+            "asset_src": "images/pa_15_opel_homecoming.jpg",
+            "title": "The Name on the Harbor",
+            "location": "Opel stone mole and Stromberg quay in golden morning light (capital of Sasburgia)",
+            "characters": [
+                "Georg Stromberg",
+                "Heinrich Stromberg",
+                "Clara Stromberg",
+                "Bram",
+                "Toby",
+                "Captain Hendrik"
+            ],
+            "summary": "Returning south-southeast across the sound to Opel beneath golden morning light, Georg receives Bram's joyful line-catch, his parents' unconditional embrace before checking any manifest, and the quiet respect of harbor folk who know he has truly earned the name Patrician.",
+            "beats": [
+                "Golden morning sunlight illuminates Opel's stone mole as *Silver Gull* sails south-southeast home from Tieben with her patched yard-spar proudly visible aloft.",
+                "Bram catches Toby's thrown bow-line on the first coil with a booming grin, honoring both young crewmates as full harbor equals.",
+                "Heinrich and Clara greet Georg warmly on the sunlit quay without asking once to inspect the manifest or count the silver box.",
+                "Dockworkers, carters, and townsfolk tip their woolen caps as Georg walks past\u2014recognizing that he earned the name Patrician of Opel through work, service, and steady judgment."
+            ],
+            "image_brief": "Painterly Germanic medieval-fantasy maritime oil book-plate illustration of a radiant golden morning homecoming at Opel's warm brick-gabled harbor quay in Sasburgia; the sturdy oak merchant cog *Silver Gull* glides smoothly beside the stone mole with her neatly bound repaired spar visible overhead, a broad-shouldered dock foreman with rolled canvas sleeves grinning warmly as he catches the thrown mooring line from a joyful young cooper; on the sunlit cobblestone pier a dignified silver-bearded father in a fur-trimmed burgundy coat and warm mother in an embroidered linen collar embrace their clean-shaven young son in a weathered navy wool doublet holding his brass-clasped ledger satchel, while townsfolk and dockworkers tip their woolen caps respectfully; uplifting golden ochre and crisp sea-blue oil canvas palette, child-safe heroic adventure framing, zero text or watermarks.",
+            "paragraph_range": "p1-p8"
+        }
+    ]
+}

@@ -1,0 +1,109 @@
+{
+  "story_id": "the-patrician",
+  "locked_numbers": {
+    "chapters": 10,
+    "passages": 15,
+    "prose_words": 6319,
+    "opel_population": 27525,
+    "rheingendorf_population": 14224,
+    "asham_population": 1827,
+    "fasasan_population": 12568,
+    "lofenheim_population": 5965,
+    "tieben_population": 9720,
+    "enzheim_population": 2661,
+    "canon_hotspots_verified": 17,
+    "canon_water_waypoints": 189,
+    "invented_place_names": 0,
+    "banned_term_hits": 0
+  },
+  "canon_routes_referenced": [
+    {
+      "from": "Bareshahr (#313)",
+      "from_state": "Fasasania",
+      "to": "Fasasan (#2)",
+      "to_state": "Fasasania",
+      "commodity": "Net_Food",
+      "amount": 5,
+      "distance": 22.19
+    },
+    {
+      "from": "Rheingendorf (#318)",
+      "from_state": "Sasburgia",
+      "to": "Opel (#12)",
+      "to_state": "Sasburgia",
+      "commodity": "Net_Food",
+      "amount": 30,
+      "distance": 40.31
+    },
+    {
+      "from": "Opel (#12)",
+      "from_state": "Sasburgia",
+      "to": "Fredenmunsa (#36)",
+      "to_state": "Sasburgia",
+      "commodity": "Net_Gold",
+      "amount": 5,
+      "distance": 93.27
+    },
+    {
+      "from": "Opel (#12)",
+      "from_state": "Sasburgia",
+      "to": "Hinzenburg (#123)",
+      "to_state": "Sasburgia",
+      "commodity": "Net_Gold",
+      "amount": 5,
+      "distance": 45.18
+    },
+    {
+      "from": "Marnorum (#239)",
+      "from_state": "Cielumnia",
+      "to": "Rodutum (#141)",
+      "to_state": "Cielumnia",
+      "commodity": "Net_Gold",
+      "amount": 5,
+      "distance": 54.68
+    },
+    {
+      "from": "Apinium (#179)",
+      "from_state": "Cielumnia",
+      "to": "Supinorum (#172)",
+      "to_state": "Cielumnia",
+      "commodity": "Net_Gold",
+      "amount": 5,
+      "distance": 34.7
+    },
+    {
+      "from": "Opel (#12)",
+      "from_state": "Sasburgia",
+      "to": "Schutwan (#175)",
+      "to_state": "Sasburgia",
+      "commodity": "Net_Gold",
+      "amount": 5,
+      "distance": 66.89
+    },
+    {
+      "from": "Opel (#12)",
+      "from_state": "Sasburgia",
+      "to": "Adefidshahr (#237)",
+      "to_state": "Sasburgia",
+      "commodity": "Net_Gold",
+      "amount": 5,
+      "distance": 126.8
+    },
+    {
+      "from": "Pulbium (#22)",
+      "from_state": "Vebutegia",
+      "to": "Laylostan (#393)",
+      "to_state": "Cielumnia",
+      "commodity": "Net_Gold",
+      "amount": 5,
+      "distance": 94.31
+    }
+  ],
+  "established_book_1_anchors": [
+    "Lofenheim winter hull-oak curing rights granted by elder Marta",
+    "Tieben three-year salt covenant sealed with salt-master Oren",
+    "Asham autumn cured fish and pine-pitch trade",
+    "Georg Stromberg's brass gull signet ring entrusted by Heinrich",
+    "Heinrich Stromberg's chest chill recovery before Silver Gull's homecoming"
+  ]
+}
