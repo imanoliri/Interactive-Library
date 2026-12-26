@@ -1,0 +1,145 @@
+{
+  "universe": "planet-xxxxx",
+  "breakthrough_technologies": [
+    {
+      "id": "mantle-resonator",
+      "name": "The Mantle Resonator",
+      "category": "xeno-physics",
+      "summary": "Planetary-scale xeno-crystalline superconductor lattice pulsing at 0.47 Hz and bending local gravity under shear."
+    },
+    {
+      "id": "cold-plasma-atomic-sintering-forge",
+      "name": "Cold-Plasma Atomic Sintering Field Forge",
+      "category": "frontier-manufacturing",
+      "summary": "Ionized argon-basalt vapor deposition building diamondoid phase-ceramic jackets (<30% crystal ratio rule, 27% used)."
+    },
+    {
+      "id": "mhd-plasma-sky-shield",
+      "name": "MHD Plasma Sky-Shield",
+      "category": "planetary-defense",
+      "summary": "Magnetohydrodynamic cyan-teal ionized canopy anchored across Atmospheric Processors 1 and 2."
+    },
+    {
+      "id": "phased-array-swarm-relay",
+      "name": "Phased-Array Neutrino/Laser Swarm-Relay",
+      "category": "communications",
+      "summary": "Thirty-drone tactical mesh (six decoys, twenty-four phased uplink nodes) piercing orbital jamming to reach Earth High Relay."
+    },
+    {
+      "id": "strider-iv-and-tectonic-rail-lance",
+      "name": "Strider-IV Mag-Lev Crawler & 38° Tectonic Rail-Lance",
+      "category": "field-vehicle-and-weapon",
+      "summary": "Six-wheeled articulated crawler fitted with magnetic cliff-harpoons and a six-foot tungsten-cored sintered diamondoid rail-lance."
+    }
+  ],
+  "colony_systems": [
+    {
+      "number": 1,
+      "name": "Landing Pad & Beacons",
+      "v1_baseline": "Scorched dawn relay check",
+      "v2_integration": "Hot-drop skiff assault & electromagnetic launch flare (Ch 1, 10)"
+    },
+    {
+      "number": 2,
+      "name": "Garage & Rover Bay",
+      "v1_baseline": "Fixing suspension bolt on Rover Two",
+      "v2_integration": "Strider-IV combat rollout through collapsing doors (Ch 1, 7)"
+    },
+    {
+      "number": 3,
+      "name": "Core-Drill Mine",
+      "v1_baseline": "Calm wet salt core extraction",
+      "v2_integration": "Gravimetric rupture & floating-shale shockwave (Ch 1)"
+    },
+    {
+      "number": 4,
+      "name": "Solar Arrays",
+      "v1_baseline": "Brushing amber dust off wiper rail",
+      "v2_integration": "EMP-hardened backup spine + severed decoy pylon trap (Ch 2, 8)"
+    },
+    {
+      "number": 5,
+      "name": "Materials Processing Kiln",
+      "v1_baseline": "Warming canister past brick kiln",
+      "v2_integration": "High-temp plasma crucible feeding atomic sintering (Ch 2, 7)"
+    },
+    {
+      "number": 6,
+      "name": "Assay Lab",
+      "v1_baseline": "Brine-gypsum strip test",
+      "v2_integration": "Xeno-crystal resonance decode & Earth proof packet (Ch 2, 6)"
+    },
+    {
+      "number": 7,
+      "name": "Living Quarters & School",
+      "v1_baseline": "Evening broth & crayon drawings",
+      "v2_integration": "Zero-notice evacuation & moral heart under ultimatum (Ch 2, 8)"
+    },
+    {
+      "number": 8,
+      "name": "Nursery Wing",
+      "v1_baseline": "Cozy quiet bedtime arch",
+      "v2_integration": "Sealed inside Faraday Shelter beneath orbital lance glare (Ch 8, 10)"
+    },
+    {
+      "number": 9,
+      "name": "Atmospheric Processor 1",
+      "v1_baseline": "Chipping salty crust from louver",
+      "v2_integration": "Primary MHD Plasma Sky-Shield emitter spire (Ch 1, 4)"
+    },
+    {
+      "number": 10,
+      "name": "Atmospheric Processor 2",
+      "v1_baseline": "Backup air duct maintenance",
+      "v2_integration": "Inverted polarity shield anchor knocked hot in siege (Ch 4, 8)"
+    },
+    {
+      "number": 11,
+      "name": "Command Center",
+      "v1_baseline": "Calm oxygen ratio tracking",
+      "v2_integration": "Tactical CIC battling Korr's jamming & Earth Assembly link (Ch 3, 9)"
+    },
+    {
+      "number": 12,
+      "name": "Hydroponics Glass Tunnels",
+      "v1_baseline": "Clearing mineral flecks off kale",
+      "v2_integration": "Living O2 scrubber + bio-capacitor emergency shunt (Ch 4, 8)"
+    },
+    {
+      "number": 13,
+      "name": "Maintenance Manifold",
+      "v1_baseline": "Slow brass valve quarter-turns",
+      "v2_integration": "Live plasma-arc crawl beneath reactor overload (Ch 4)"
+    },
+    {
+      "number": 14,
+      "name": "Subterranean Nuclear Reactor",
+      "v1_baseline": "Bracing humming coolant ring",
+      "v2_integration": "Upgraded Aneutronic Pinch-Fusion Core pushed to 132% (Ch 5, 8)"
+    },
+    {
+      "number": 15,
+      "name": "Drone Station & Relays",
+      "v1_baseline": "Routine twin-rotor launch",
+      "v2_integration": "Phased-array swarm punching truth through orbit (Ch 1, 6, 9)"
+    },
+    {
+      "number": 16,
+      "name": "Workshop & Ceramic Flange",
+      "v1_baseline": "Turning steel sleeve on lathe",
+      "v2_integration": "Cold-Plasma Atomic Sintering of diamondoid rail-spike (Ch 5, 7)"
+    },
+    {
+      "number": 17,
+      "name": "Shelter Dome & 38° Bore",
+      "v1_baseline": "Calm dusk mats & steam vent",
+      "v2_integration": "Faraday Shield Siege + 38° Tectonic Rail-Lance shot (Ch 8, 9)"
+    },
+    {
+      "number": 18,
+      "name": "Recreation Hall & Plaque",
+      "v1_baseline": "Hanging map next to brass plaque",
+      "v2_integration": "First-Contact Council Room & Sovereignty Charter broadcast (Ch 10)"
+    }
+  ]
+}

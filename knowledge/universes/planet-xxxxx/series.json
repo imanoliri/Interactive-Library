@@ -1,0 +1,10 @@
+{
+  "id": "planet-xxxxx",
+  "type": "series",
+  "universe_id": "planet-xxxxx",
+  "name": "Settlers of Planet XXXXX",
+  "status": "accepted",
+  "story_ids": [
+    "settlers-of-planet-xxxxx"
+  ]
+}

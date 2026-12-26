@@ -1,0 +1,47 @@
+{
+  "story_id": "settlers-of-planet-xxxxx",
+  "external_world_collisions": [
+    {
+      "id": "sol-meridian-charter",
+      "title": "Sol-Meridian Reclamation Charter #40-R",
+      "summary": "Energy-starved Earth invokes abandoned-frontier charter to reclaim Five-X; 40-minute one-way / 80-minute round-trip light lag respected throughout."
+    },
+    {
+      "id": "orbital-siege",
+      "title": "ISV Meridian Crown & Harvester Bore-Rig",
+      "summary": "Six drop-skiffs across two assault waves plus autonomous Class IX Harvester Bore-Rig escalating from pre-charge to 40% to 70% to 85% before being severed."
+    },
+    {
+      "id": "lyra-defection",
+      "title": "Dr. Lyra Vance Defection",
+      "summary": "Directorate xenogeologist brings seismic shear models and defects after proving the siphon risks planetary breakup; left wrist injured in Ch 4 and kept bandaged through Ch 10."
+    },
+    {
+      "id": "outer-rim-contact",
+      "title": "Non-Terran Prime-Ratio Reply",
+      "summary": "Coherent reply (2, 3, 5, 7, 11, 13) arrives +14m 06s post-pillar (~7 light-minute local-dark bearing or non-local outer-rim coupling), distinct from Earth's 40m light-lag burst."
+    }
+  ],
+  "locked_numbers": {
+    "years_post_landing": 40,
+    "settlers": 340,
+    "children": 60,
+    "harmonic_hz": 0.47,
+    "relay_drones_total": 30,
+    "relay_drones_decoy": 6,
+    "relay_drones_uplink": 24,
+    "crystal_sinter_ratio_pct": 27,
+    "crystal_brittle_limit_pct": 30,
+    "fusion_core_redline_pct": 132,
+    "rail_lance_angle_deg": 38,
+    "rail_lance_length_ft": 6,
+    "earth_one_way_light_min": 40,
+    "reply_round_trip": "14m 06s"
+  },
+  "verified_continuity_checks": [
+    "Monotonic clock progression from T-18:00 to T+02:00 across Chapters 1-10.",
+    "All 18/18 Writing Ideas colony systems integrated into active consequential scenes.",
+    "All 9 locked cast members present with consistent roles and injury continuity.",
+    "40-minute Earth light-lag causality verified for Sora Chen's Ch 9 delayed burst."
+  ]
+}
