@@ -1,0 +1,685 @@
+{
+    "schema": "interactive-library-story-beats/v1",
+    "book_slug": "Valley_of_Dragons/Sons_of_the_Fjord",
+    "title": "Valley of Dragons V: Sons of the Fjord",
+    "plates": [
+        {
+            "asset_src": "images/ch01_tarn_council.jpg",
+            "title": "Counsel at Castle Tarn",
+            "location": "Castle Tarn \u00b7 Great Hall",
+            "characters": [
+                "Alaric",
+                "Gawain",
+                "Percival",
+                "Astrid"
+            ],
+            "summary": "Northern seeress Astrid arrives at Castle Tarn with word that war-jarl Hakon is seizing ancient Sea-Oath Relics across the thawed fjordlands.",
+            "beats": [
+                "The Valley rests in steady peace after Khazad-Throm and Bretonnia.",
+                "Astrid warns that Hakon exploits the post-thaw vacuum left after Freyja's winter dispersed.",
+                "Gawain and Percival remain to guard the Valley and the Bretonnian manor while Alaric answers the sea-summons."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of Alaric in worn silver plate with red dragon badge, elven paladins Gawain and Percival, and northern seeress Astrid in a sea-green hooded wool cloak holding an ash staff beside a candlelit stone map table, no text.",
+            "paragraph_range": "p1-p8"
+        },
+        {
+            "asset_src": "images/ch01_bram_joins.jpg",
+            "title": "The Dwarven Surveyor",
+            "location": "Castle Tarn \u00b7 Courtyard",
+            "characters": [
+                "Alaric",
+                "Vaelor",
+                "Bram",
+                "Astrid"
+            ],
+            "summary": "Under the Khazad-Throm treaty, dwarven smith-surveyor Bram joins the expedition to inspect the abandoned northern mine of Deep-Vein.",
+            "beats": [
+                "Bram presents a sealed parchment bearing Khazad-Throm's request to survey Deep-Vein.",
+                "Vaelor greets Bram with calm curiosity, remembering the dwarves of the mountain war.",
+                "The company prepares packs for the steep northern descent to the fjords."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of a sunlit mountain keep courtyard where Alaric checks saddle straps beside sapphire-blue dragon Vaelor while braided copper-bearded dwarf Bram adjusts a leather surveyor satchel and Astrid looks north toward misted peaks, no text.",
+            "paragraph_range": "p9-p15"
+        },
+        {
+            "asset_src": "images/ch01_north_road_coast.jpg",
+            "title": "Down to the Salt Wind",
+            "location": "Northern Coast \u00b7 Overlook above the Fjord",
+            "characters": [
+                "Alaric",
+                "Vaelor",
+                "Astrid",
+                "Bram"
+            ],
+            "summary": "The companions reach the wind-scoured ridge where sunlit basalt fjords unfold beneath scudding clouds.",
+            "beats": [
+                "The air turns cold and briny as southern pines give way to twisted birch and sea-thrift.",
+                "Astrid explains the watching gods weigh deeds by fairness, not plunder.",
+                "Far below, a lone oak drakkar waits at a weathered timber pier."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of a wide heroic overlook above deep cobalt Nordic fjords framed by steep dark rock cliffs and pine ridges, sapphire dragon Vaelor gliding calmly in crisp sunlight as Alaric, Astrid, and Bram descend a stone trail, no text.",
+            "paragraph_range": "p16-p20"
+        },
+        {
+            "asset_src": "images/ch01_vindskjold_launch.jpg",
+            "title": "Launching the Vindskjold",
+            "location": "Northern Fjord \u00b7 Launch Slipway",
+            "characters": [
+                "Alaric",
+                "Sigurd",
+                "Astrid",
+                "Bram",
+                "Vaelor"
+            ],
+            "summary": "Master shipwright Sigurd welcomes the travelers aboard the oak drakkar *Vindskjold* and pushes off into the open fjord.",
+            "beats": [
+                "Sigurd tests oak planks, tarred seams, and hemp rigging before welcoming the crew.",
+                "Bram marvels at the clinker-built timber flex, comparing it to dwarven bridge-trusses.",
+                "The striped woollen sail fills with crisp breeze and carries them toward Hafnvik."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of weathered bearded shipwright Sigurd in russet wool tunic and oiled leather vest steadying the steering oar of an oak dragon-prowed drakkar with red-and-cream striped woollen sail while Alaric holds his deep-blue wing-and-wave shield on deck and sapphire dragon Vaelor flies beside the mast, no text.",
+            "paragraph_range": "p21-p27"
+        },
+        {
+            "asset_src": "images/ch02_hafnvik_arrival.jpg",
+            "title": "Harbor of Hafnvik",
+            "location": "Hafnvik \u00b7 Timber Quay",
+            "characters": [
+                "Alaric",
+                "Sigurd",
+                "Vaelor",
+                "Jarl Eirik"
+            ],
+            "summary": "*Vindskjold* enters the busy timber harbor of Hafnvik, where townsfolk stare uneasily at Vaelor banking above the boathouses.",
+            "beats": [
+                "Smoke from peat hearths and tar cauldrons curls above the shingle beach.",
+                "Vaelor lands respectfully outside the harbor so livestock and horses stay calm.",
+                "Townsfolk gather along the quay as gray-streaked Jarl Eirik steps forward."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of a welcoming sunlit Nordic fjord village with turf-roofed timber halls, stacked firewood, drying fishing nets, and wooden quays as the oak drakkar Vindskjold glides in and sapphire dragon Vaelor lands calmly on an outer grassy skerry, no text.",
+            "paragraph_range": "p1-p5"
+        },
+        {
+            "asset_src": "images/ch02_eirik_hall.jpg",
+            "title": "Jarl Eirik's Caution",
+            "location": "Hafnvik \u00b7 Longhall",
+            "characters": [
+                "Alaric",
+                "Astrid",
+                "Jarl Eirik",
+                "Bram"
+            ],
+            "summary": "Jarl Eirik weighs memories of the frost war against Astrid's oath before granting the Order a hearing.",
+            "beats": [
+                "Eirik recalls how Freyja's warriors used northern fjords only a season past.",
+                "Alaric speaks plainly of Bretonnia's lesson: no outsider comes to rule Hafnvik.",
+                "Eirik agrees to open the storehouses, provided the crew respects village law."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration inside a warm timber Nordic longhall lit by amber hearth-fire and hanging bronze lamps, gray-bearded Jarl Eirik in a dark blue fur-trimmed cloak speaking calmly across a carved oak table to Alaric, Astrid, and Bram, no text.",
+            "paragraph_range": "p6-p10"
+        },
+        {
+            "asset_src": "images/ch02_wool_sail_loft.jpg",
+            "title": "Checking Timber, Wool, and Stores",
+            "location": "Hafnvik \u00b7 Sail-Loft and Dockside",
+            "characters": [
+                "Sigurd",
+                "Bram",
+                "Alaric",
+                "Astrid"
+            ],
+            "summary": "The crew inspects spare oak planks, sheep-tallow woollen sailcloth, salt fish, braided ropes, and freshwater casks before facing the outer fjords.",
+            "beats": [
+                "Sigurd shows Alaric how woven sheep's wool rubbed with tallow sheds North Sea spray.",
+                "A shortage of greased sailcloth and seasoned planking creates a clear provisioning choice.",
+                "Sheep farmers from the hillside pastures bring word of Hakon's tax-boats pressing close."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of a bustling sunlit Nordic dockside sail-loft with women weaving striped wool cloth, Sigurd inspecting coiled hemp ropes and stacked oak timber beside barrels of salt fish, and Bram testing iron rivets with a small hammer, no text.",
+            "paragraph_range": "p11-p15"
+        },
+        {
+            "asset_src": "images/ch02_hafnvik_departure.jpg",
+            "title": "Tide at the Breakwater",
+            "location": "Hafnvik \u00b7 Harbor Breakwater",
+            "characters": [
+                "Alaric",
+                "Jarl Eirik",
+                "Sigurd",
+                "Vaelor"
+            ],
+            "summary": "With provisions lashed beneath the deck boards and oarsmen aboard, *Vindskjold* clears the breakwater beneath Eirik's watching eye.",
+            "beats": [
+                "Crew stows water casks, barley loaves, wool cloth, and repair timber evenly along the keel.",
+                "Sigurd notes the barometer feel of wind shifting off the northern ridge.",
+                "The drakkar bends north toward the silent smoke of Skaldvik."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of dusk-gold light along a rocky fjord breakwater as Jarl Eirik lifts a bronze-trimmed hand in farewell from the timber jetty while Vindskjold's oars sweep cleanly into dark blue water beneath Vaelor's circling silhouette, no text.",
+            "paragraph_range": "p16-p19"
+        },
+        {
+            "asset_src": "images/ch03_skaldvik_ruins.jpg",
+            "title": "Quiet Ashes at Skaldvik",
+            "location": "Skaldvik \u00b7 Burned Jetty and Meadow",
+            "characters": [
+                "Alaric",
+                "Astrid",
+                "Sigurd",
+                "Bram"
+            ],
+            "summary": "*Vindskjold* lands at Skaldvik to find overturned fishing racks, half-burned roofs, and a quiet silence left by Hakon's reavers.",
+            "beats": [
+                "Thin gray curls rise from damp peat roofs where rain extinguished the embers.",
+                "Sigurd notes Hakon took grain and tarred boats but missed the hidden cliff-cellar track.",
+                "Alaric insists the crew scout thoroughly before touching a single fallen crate."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration in cool overcast daylight of a wide coastal Nordic village bay with weathered half-burned timber boathouses, scattered wooden barrels, wet shingle shore, and Alaric and Astrid stepping cautiously ashore with clean steel and calm protective stances, no text, no gore.",
+            "paragraph_range": "p1-p5"
+        },
+        {
+            "asset_src": "images/ch03_cellar_survivors.jpg",
+            "title": "Voices Below the Turf",
+            "location": "Skaldvik \u00b7 Cliffside Root Cellar",
+            "characters": [
+                "Alaric",
+                "Astrid",
+                "Bram",
+                "Elder Tova"
+            ],
+            "summary": "Villagers emerge cautiously from a mossy turf cellar, relieved to find the dragon-knights are protectors rather than raiders.",
+            "beats": [
+                "Elder Tova explains Hakon searched for the Tide-Compass but could not read the old ebb-mark.",
+                "A wet spring gale approaches, leaving the families without a sound roof.",
+                "Alaric faces a clear choice between pausing to mend their shelter or rushing the receding tide."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of a stone-and-turf hillside cellar opening as ordinary Nordic families with woven shawls and lanterns step out into soft sunlight toward gentle Alaric and Astrid, Bram setting a small sack of barley bread on a flat rock, no text.",
+            "paragraph_range": "p6-p10"
+        },
+        {
+            "asset_src": "images/ch03_tide_cave_entry.jpg",
+            "title": "Mouth of the Ebb-Cave",
+            "location": "Skaldvik \u00b7 Sea-Cave Arch",
+            "characters": [
+                "Alaric",
+                "Astrid",
+                "Bram",
+                "Vaelor"
+            ],
+            "summary": "At low tide, Alaric, Astrid, and Bram wade into the sculpted basalt sea-cave while Vaelor holds watch on the rock ledge outside.",
+            "beats": [
+                "Seaweed marks the exact ceiling height reached twice daily by the fjord flood.",
+                "Bram spots chiselled stair-notches cut safely above the surge line by older hands.",
+                "A faint chime echoes deeper inside where the relic rests."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of a soaring natural basalt sea-cave arch reflecting turquoise shallow tidewater, amber lantern light glowing off wet slate walls as Alaric, Astrid, and Bram wade calmly along stepping stones while sapphire Vaelor rests outside in daylight, no text.",
+            "paragraph_range": "p11-p14"
+        },
+        {
+            "asset_src": "images/ch03_tide_compass_found.jpg",
+            "title": "The Tide-Compass of Skaldvik",
+            "location": "Skaldvik \u00b7 Inner Tidal Shrine",
+            "characters": [
+                "Alaric",
+                "Astrid",
+                "Bram"
+            ],
+            "summary": "The companions claim the brass-and-whalebone Tide-Compass from a carved wave-pedestal just as incoming surf washes over the outer stones.",
+            "beats": [
+                "The needle trembles once and swings steadily toward the deep-water channel north.",
+                "Astrid cautions that the Tide-Compass guides honest passage, not blind haste.",
+                "Carrying the first relic safely out to *Vindskjold*, they weigh anchor before flood tide fills the cave."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of an ancient carved stone pedestal rising from clear turquoise cave water holding an ornate brass-and-ivory circular compass needle glowing faintly warm gold as Astrid and Alaric carefully lift it with lantern light shimmering overhead, no text.",
+            "paragraph_range": "p15-p19"
+        },
+        {
+            "asset_src": "images/ch04_fog_sea_gate.jpg",
+            "title": "The Sea-Gate Closes In",
+            "location": "Outer Fjord \u00b7 Basalt Sea-Stacks",
+            "characters": [
+                "Sigurd",
+                "Alaric",
+                "Astrid",
+                "Vaelor"
+            ],
+            "summary": "*Vindskjold* enters a labyrinth of mist-wrapped basalt pillars where submerged reefs scrape close beneath the keel.",
+            "beats": [
+                "Visibility drops until the crew navigates by Sigurd's lead-line and Vaelor's low circling calls.",
+                "White surf bursts unpredictably around invisible flat skerries.",
+                "The Tide-Compass needle begins spinning rapidly between two dark currents."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of a narrow misty sea-gate flanked by towering dark basalt sea-stacks under silver morning fog, the oak drakkar Vindskjold gliding carefully forward while sapphire dragon Vaelor soars high between stone spires scouting clear channels, no text.",
+            "paragraph_range": "p1-p4"
+        },
+        {
+            "asset_src": "images/ch04_serpent_rises.jpg",
+            "title": "Shadow Beneath the Swell",
+            "location": "Serpent Reef \u00b7 Deep Channel",
+            "characters": [
+                "Alaric",
+                "Sigurd",
+                "Astrid",
+                "Vaelor"
+            ],
+            "summary": "A towering northern sea-serpent loops gracefully and imposingly across the distant fjord gap, guarding the reef passage.",
+            "beats": [
+                "The sea-serpent's dark dorsal ridge parts the swell without striking straight at the hull.",
+                "Sigurd grips the steering oar steady, warning that panic snaps oars faster than monsters.",
+                "Astrid recognizes the guardian from old coast ballads about keeping the reef sacred."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration at wide dramatic heroic distance of an enormous emerald-slate Nordic sea-serpent coiling across misty fjord water between distant sea-stacks, while Vindskjold rides upright in the foreground with Alaric holding calm shield posture at the prow and Vaelor circling high above, child-safe heroic adventure framing, no text, no gore.",
+            "paragraph_range": "p5-p9"
+        },
+        {
+            "asset_src": "images/ch04_vaelor_scouts_channel.jpg",
+            "title": "Guiding the Way Through Fog",
+            "location": "Serpent Reef \u00b7 Narrow Skerry Channel",
+            "characters": [
+                "Vaelor",
+                "Alaric",
+                "Sigurd",
+                "Astrid",
+                "Bram"
+            ],
+            "summary": "Answering the ancient tide-warning song rather than drawing steel, *Vindskjold* glides calmly beneath Vaelor's watchful wings as the sea-serpent yields the deep lane.",
+            "beats": [
+                "Mist lifts in thin gold ribbons along the far side of the stacks.",
+                "Alaric keeps his voice steady across the rowing benches, steadying nervous hands.",
+                "The longship slips past the swirling tail-wake into deep blue water."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of dramatic sunburst rays piercing storm-fog over foaming turquoise reef water, sapphire dragon Vaelor banking gracefully above a glowing channel lane while Vindskjold's oarsmen pull in steady rhythm around dark rocks, no text.",
+            "paragraph_range": "p10-p13"
+        },
+        {
+            "asset_src": "images/ch04_clear_northern_sound.jpg",
+            "title": "Beyond the White Surf",
+            "location": "Northern Sound \u00b7 Open Fjord Water",
+            "characters": [
+                "Sigurd",
+                "Bram",
+                "Astrid"
+            ],
+            "summary": "Exhausted and soaked in cold salt spray, the crew clears the reefs and sights the sheer iron-streaked cliffs holding Deep-Vein mine.",
+            "beats": [
+                "Crew wrings cold brine from wool cloaks and passes round dry barley cakes.",
+                "Bram points excitedly to crisp square-cut dwarven stonework perched high on the cliff.",
+                "Sigurd spots a sheltered shingle cove beneath the old ore-hoist timbers."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of Vindskjold sailing out of retreating gray sea-fog into crisp sunlit cobalt water facing dramatic towering slate cliffs marked with ancient squared stone masonry high above the waterline, no text.",
+            "paragraph_range": "p14-p17"
+        },
+        {
+            "asset_src": "images/ch05_deep_vein_gate.jpg",
+            "title": "The Old Dwarven Hoist",
+            "location": "Deep-Vein \u00b7 Cliffside Mine Portal",
+            "characters": [
+                "Bram",
+                "Alaric",
+                "Astrid",
+                "Vaelor"
+            ],
+            "summary": "Bram traces sister-runes carved into the weathered cliff gate of Deep-Vein while Vaelor curls on the stone loading terrace outside.",
+            "beats": [
+                "Deep-Vein predates Freyja's frost war and once traded bog-iron with coastal kings.",
+                "Bram identifies Khazad-Throm mason marks matching the hall of General Bhor's elders.",
+                "Cold damp air drafts out from the darkened gallery carrying the drip of trapped seawater."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of a grand weathered square-cut dwarven stone archway built into a rugged slate fjord cliff above old timber ore-piers, copper-bearded dwarf Bram tracing runes with a lantern while Alaric, Astrid, and resting sapphire dragon Vaelor look on in golden afternoon light, no text.",
+            "paragraph_range": "p1-p4"
+        },
+        {
+            "asset_src": "images/ch05_flooded_gallery.jpg",
+            "title": "Tides Under the Stone",
+            "location": "Deep-Vein \u00b7 Upper Sluice Gallery",
+            "characters": [
+                "Bram",
+                "Alaric",
+                "Astrid"
+            ],
+            "summary": "Inside the echoing hall, rusted bronze sluice-gates leak fjord seepage across broken timber rails and ledger slabs.",
+            "beats": [
+                "Bram explains how dwarven engineers used gravity channels and oak wedges to drain tidal mines.",
+                "He spots a weathered brass survey plate showing where the vault bends above sea level.",
+                "A deep creak rolls from the lower shaft as seawater pressure builds against the gate."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of a vast dry-and-damp carved dwarven stone gallery illuminated by warm glowing amber lanterns, stout oak beam trusses overhead, clear ankle-deep water rippling across grooved stone channels as Bram inspects a bronze sluice wheel beside Alaric and Astrid, no text.",
+            "paragraph_range": "p5-p9"
+        },
+        {
+            "asset_src": "images/ch05_mine_wardens.jpg",
+            "title": "Wardens of the Vault",
+            "location": "Deep-Vein \u00b7 Runic Anchor Chamber",
+            "characters": [
+                "Alaric",
+                "Bram",
+                "Astrid"
+            ],
+            "summary": "Two carved limestone mine-wardens stand quietly flanking the Runic Anchor-Stone pedestal, awakening only to test intruders' resolve.",
+            "beats": [
+                "Alaric recognizes echoes of the weathered guardians from the Bretonnian abbey.",
+                "Rather than smashing the hall apart, Bram reads the mason's balance-mark beneath the plinth.",
+                "Careful leverage and calm steel let the companions reach the pedestal safely."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of a noble carved dwarven vault chamber with two broad stone guardian statues illuminated by warm lantern-light standing calmly flanking a dark basalt anchor-stone etched with faint silver sea-runes as Alaric raises his deep-blue shield beside Bram holding his hammer defensively, zero gore, no text.",
+            "paragraph_range": "p10-p14"
+        },
+        {
+            "asset_src": "images/ch05_anchor_stone_claimed.jpg",
+            "title": "Lifting the Anchor-Stone",
+            "location": "Deep-Vein \u00b7 Hoist Platform and Shore",
+            "characters": [
+                "Bram",
+                "Sigurd",
+                "Vaelor"
+            ],
+            "summary": "Using the restored timber hoist and ropes, the crew lowers the heavy Runic Anchor-Stone onto *Vindskjold*'s midship cradle.",
+            "beats": [
+                "The Anchor-Stone hums softly against the hull ribs, steadying the boat's roll against fjord chop.",
+                "Bram records the mine's condition in his wax-bound ledger for Khazad-Throm.",
+                "The crew sets course south-east for Kaldholm's Thing assembly before Hakon reaches them."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of sturdy wooden cliffside pulleys lowering a dark iron-bound runic stone wrapped in hemp slings down toward the deck of Vindskjold as Sigurd directs oarsmen below and Bram checks knots from the ledge beside Vaelor, bright crisp coastal light, no text.",
+            "paragraph_range": "p15-p18"
+        },
+        {
+            "asset_src": "images/ch06_kaldholm_market.jpg",
+            "title": "Harborside of Kaldholm",
+            "location": "Kaldholm \u00b7 Timber Market-Haven",
+            "characters": [
+                "Sigurd",
+                "Bram",
+                "Astrid"
+            ],
+            "summary": "*Vindskjold* shelters in the bustling market-haven of Kaldholm to barter wool, salt fish, and dwarven rivets for seasoned oak repair planks and fresh rope.",
+            "beats": [
+                "Storm-tossed longships from six different fjords crowd the timber booms.",
+                "Sigurd bargains carefully for straight-grained oak patches and waxed hemp line.",
+                "Word spreads quickly that the blue dragon sails alongside Astrid of the Sea-Oaths."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of a lively sunlit Nordic harbor town built on terraced timber piers packed with merchants trading wool bales, oak planks, coils of rope, dried cod, and iron fittings while colorful pennants ripple in the breeze above Vindskjold, no text.",
+            "paragraph_range": "p1-p4"
+        },
+        {
+            "asset_src": "images/ch06_thing_circle.jpg",
+            "title": "The Stone Circle of the Thing",
+            "location": "Kaldholm \u00b7 Law-Rock Meadow",
+            "characters": [
+                "Alaric",
+                "Astrid",
+                "Jarl Eirik"
+            ],
+            "summary": "Chieftains, boatbuilders, and smallholders gather on the grass slope of Kaldholm's Law-Rock to debate trade tolls and Hakon's threats.",
+            "beats": [
+                "Smallholder captains protest Hakon's iron tolls levied across their fishing lanes.",
+                "Jarl Eirik arrives late with news from Hafnvik, weighing whether to commit his oars.",
+                "The Thing demands open proof before granting safe harbor against a war-jarl."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of a wide hillside grassy meadow ring of seated Nordic jarls, fishermen, and shipwrights gathered around a mossy flat Law-Rock overlooking the sparkling fjord, Astrid standing tall with her ash staff beside Alaric while dark-cloaked envoy spokesmen face them across the ring, no text.",
+            "paragraph_range": "p5-p9"
+        },
+        {
+            "asset_src": "images/ch06_hakon_envoy.jpg",
+            "title": "The Iron-Oar's Demand",
+            "location": "Kaldholm \u00b7 Law-Rock Assembly",
+            "characters": [
+                "Alaric",
+                "Astrid",
+                "Jarl Eirik",
+                "Hakon's Envoy"
+            ],
+            "summary": "A dark-cloaked captain bearing Jarl Hakon's iron-oar token demands the Dragon Riders hand over the two relics or leave the north immediately.",
+            "beats": [
+                "Hakon's envoy promises wealth and safe passage if the outsiders bow to iron strength.",
+                "Alaric recalls the Valley's own vow: legitimate authority comes by consent, never fear.",
+                "Tension rises over whether to stay for public oath-taking or slip out before dawn."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of a stern northern captain holding a heavy black-iron model oar before the gathered Thing ring while Alaric stands calm and square-shouldered beside his wing-and-wave shield and Astrid addresses the watching elders under dramatic late-afternoon clouds, no text.",
+            "paragraph_range": "p10-p13"
+        },
+        {
+            "asset_src": "images/ch06_night_harbor_watch.jpg",
+            "title": "Lanterns on the Mooring",
+            "location": "Kaldholm \u00b7 Outer Timber Pier",
+            "characters": [
+                "Alaric",
+                "Sigurd",
+                "Vaelor"
+            ],
+            "summary": "Under shifting northern twilight, Alaric and Sigurd walk the quiet piers reviewing planks, rigging, and the long shadow of the approaching Sound.",
+            "beats": [
+                "Sigurd shows Alaric the fresh oak scarfs seated along the waterline strakes.",
+                "Two twin ravens wheel once across the harbor lamps before vanishing toward the misted hills.",
+                "Morning tide will carry them toward the Whispering Grove for the third and final relic."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of tranquil northern twilight indigo sky over calm harbor water dotted with glowing amber ship lanterns, Alaric and bearded Sigurd talking quietly beside Vindskjold's dragon-carved prow while sapphire dragon Vaelor sleeps curled along the stone quay wall, no text.",
+            "paragraph_range": "p14-p18"
+        },
+        {
+            "asset_src": "images/ch07_grove_ascent.jpg",
+            "title": "Path of the Standing Stones",
+            "location": "Whispering Grove \u00b7 Cliff Path",
+            "characters": [
+                "Astrid",
+                "Alaric",
+                "Bram",
+                "Vaelor"
+            ],
+            "summary": "Climbing a mossy ridge drenched in rolling sea-mist, the companions pass carved weathered guide-stones leading into the ancient druidic grove.",
+            "beats": [
+                "Wind moves through heather and dwarf birch like low whispered song.",
+                "Bram notes the stones are wedged without mortar, balanced to stand a thousand gales.",
+                "Astrid explains the grove shelters no treasure for conquerors\u2014only a hearth for oath-keepers."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of a serene windswept emerald coastal hillside shrouded in soft luminous sea-mist, winding turf trail lined with mossy standing stones overlooking distant silver sea as Astrid leads Alaric and Bram upward beneath Vaelor gliding calmly above the cloud layer, no text.",
+            "paragraph_range": "p1-p4"
+        },
+        {
+            "asset_src": "images/ch07_raven_circle.jpg",
+            "title": "Beneath the Twin Ravens",
+            "location": "Whispering Grove \u00b7 Ancient Stone Ring",
+            "characters": [
+                "Alaric",
+                "Astrid",
+                "Bram"
+            ],
+            "summary": "Inside the mist-silvered circle, two large black ravens perch silently atop the north lintel as cold sea-fog tightens around the stone altar.",
+            "beats": [
+                "The ravens neither flee nor caw, watching each visitor's hands and shields.",
+                "Astrid translates the weathered rune-ring: *\"Who feeds the fire takes the wind; who steals the spark drinks salt.\"*",
+                "No sword can strike a riddle built on intent."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of an awe-inspiring ancient circle of tall mossy gray standing stones under pearlescent sky-breaks, two glossy black ravens perched high on a massive stone lintel watching calmly as Alaric, Astrid, and Bram step respectfully toward a central unlit bronze brazier, no text.",
+            "paragraph_range": "p5-p8"
+        },
+        {
+            "asset_src": "images/ch07_hearth_brazier_trial.jpg",
+            "title": "The Hearth-Brazier Awakens",
+            "location": "Whispering Grove \u00b7 Altar Stone",
+            "characters": [
+                "Alaric",
+                "Astrid",
+                "Bram"
+            ],
+            "summary": "Tested by the watching gods, Alaric answers the riddle of the Hearth-Brazier, kindling clean golden flame across the misty clearing.",
+            "beats": [
+                "The Tide-Compass and Runic Anchor-Stone chime softly in answer to the flame.",
+                "Warmth spreads through the grove, melting mist into crisp blue air.",
+                "Far across the eastern sound, dark sails appear between the headland cliffs."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of a warmly glowing bronze-and-iron tripod brazier bursting cleanly into radiant amber flame atop a moss-covered stone altar inside a standing-stone ring, soft mist parting in golden light around calm resolute Alaric, Astrid, and Bram, no text.",
+            "paragraph_range": "p9-p12"
+        },
+        {
+            "asset_src": "images/ch07_hakon_sails_sighted.jpg",
+            "title": "Black Sails in the Sound",
+            "location": "Whispering Grove \u00b7 Eastern Ridge Overlook",
+            "characters": [
+                "Alaric",
+                "Vaelor",
+                "Astrid"
+            ],
+            "summary": "Looking down from the sunlit ridge, the companions spot Jarl Hakon's three black-sailed longships chaining off the narrow Sound of Sogne.",
+            "beats": [
+                "Vaelor drops gently onto the ridge beside Alaric, low rumble vibrating through his chest.",
+                "Astrid counts Hakon's flagship *Hrafn* flanked by two timber-ramming escorts.",
+                "Alaric maps the cliffs, tides, and boom-chain position before hurrying back to *Vindskjold*."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration from a sweeping cliffside overlook showing three menacing black-sailed Viking longships anchored across a narrow cobalt basalt fjord connected by heavy iron boom-chains, sapphire dragon Vaelor lifting alert wings beside Alaric and Astrid looking down from heather cliffs, no text.",
+            "paragraph_range": "p13-p16"
+        },
+        {
+            "asset_src": "images/ch08_sound_of_sogne.jpg",
+            "title": "Entering the Basalt Narrows",
+            "location": "Sound of Sogne \u00b7 Narrow Fjord Mouth",
+            "characters": [
+                "Alaric",
+                "Sigurd",
+                "Bram",
+                "Vaelor"
+            ],
+            "summary": "Storm clouds gather over the vertical cliffs as *Vindskjold* drives toward Hakon's chained blockade with the Hearth-Brazier burning bright at the bow.",
+            "beats": [
+                "White spray lashes the hull while Bram bolts iron bracing onto the prow-timbers.",
+                "Sigurd keeps the bow tilted slightly into the swell so oars clear the gusts.",
+                "Hakon's horns echo between the dark stone walls as his crew raises shields across the chain."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of dramatic cobalt storm clouds parting over towering basalt fjord cliffs as oak drakkar Vindskjold charges bravely forward through white spray with a glowing amber brazier at the bow, crew gripping shields calmly, and Vaelor soaring high toward the chained blockade ahead, no text, no gore.",
+            "paragraph_range": "p1-p5"
+        },
+        {
+            "asset_src": "images/ch08_breaking_the_chain.jpg",
+            "title": "Wings Over the Boom-Chain",
+            "location": "Sound of Sogne \u00b7 Blockade Chain",
+            "characters": [
+                "Vaelor",
+                "Alaric",
+                "Bram",
+                "Sigurd"
+            ],
+            "summary": "As Hakon tries to trap *Vindskjold* inside the narrowing cliffs, Vaelor sweeps low with focused golden-orange fire to snap the hemp-wrapped iron winch cables.",
+            "beats": [
+                "Hakon's bowmen fire warnings high into the gusts; Vaelor uses rock eddies to turn the wind.",
+                "Bram spots the shore-side timber capstan holding the chain taut.",
+                "Friendly allied sails appear behind the fog bank if Hafnvik or Kaldholm rallied to the oath."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of sapphire dragon Vaelor banking swiftly over churning white sea-spray, unleashing a bright controlled ribbon of orange flame onto heavy iron-and-rope mooring winches between anchored black-sailed longships while Vindskjold surges bravely through the gap, heroic adventure style, no gore, no text.",
+            "paragraph_range": "p6-p9"
+        },
+        {
+            "asset_src": "images/ch08_deck_shield_wall.jpg",
+            "title": "Holding the Steering Oar",
+            "location": "Sound of Sogne \u00b7 Mid-Deck of *Vindskjold*",
+            "characters": [
+                "Sigurd",
+                "Bram",
+                "Astrid",
+                "Alaric"
+            ],
+            "summary": "*Hrafn* slams beside *Vindskjold* along the drifting wreckage; Sigurd guards the steering oar while Bram and Astrid keep the boarding bridge clear.",
+            "beats": [
+                "Iron grapnels bite the gunwale as waves tilt both decks.",
+                "Bram uses a heavy dwarf-hammer blow to snap the iron hook before it tears the strake.",
+                "Hakon leaps cleanly onto the raised deck plank calling out Alaric by name."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of two wooden longships locked broadside on surging slate-blue sea spray, Sigurd steadying the giant steering oar while Bram braces beside his round shield and Alaric steps onto the oak gunwale facing dark-cloaked Jarl Hakon holding a broad war-axe, heroic clean steel, no blood, no gore, no text.",
+            "paragraph_range": "p10-p13"
+        },
+        {
+            "asset_src": "images/ch08_alaric_vs_hakon.jpg",
+            "title": "The Duel on the Gunwale",
+            "location": "Sound of Sogne \u00b7 *Hrafn* Foredeck",
+            "characters": [
+                "Alaric",
+                "Jarl Hakon",
+                "Vaelor",
+                "Sigurd"
+            ],
+            "summary": "Amid rolling thunder and bright clearing sky-breaks, Alaric meets Jarl Hakon in a disciplined shield-and-sword duel that breaks the war-jarl's pride without slaughter.",
+            "beats": [
+                "Hakon swings with heavy momentum; Alaric uses footwork and shield-angle to wear him out.",
+                "A sharp crest tips the hull, knocking Hakon's axe sliding safely past the bulwark.",
+                "Instead of striking a fallen foe, Alaric lowers his blade and offers Hakon a witness's chance before the Thing."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of a heroic sword-and-axe clash between calm resolute Alaric with his deep-blue wing-and-wave shield and proud Jarl Hakon wearing a dark iron-ringed cloak and iron-bossed shield upon the wet oak deck of a Viking longship, bright golden sunlight breaking through receding storm clouds with Vaelor framed above, clean steel, zero blood, zero gore, no text.",
+            "paragraph_range": "p14-p20"
+        },
+        {
+            "asset_src": "images/ch09_sea_altar_dawn.jpg",
+            "title": "Morning at the Sea-Altar",
+            "location": "Altar Island \u00b7 Sunlit Basalt Headland",
+            "characters": [
+                "Alaric",
+                "Astrid",
+                "Jarl Eirik",
+                "Jarl Hakon",
+                "Elder Tova",
+                "Bram"
+            ],
+            "summary": "Under clear golden dawn after the gale, northern captains gather upon the cliffside Sea-Altar of Nj\u00f6r\u00f0r to hear Hakon swear restitution to Skaldvik.",
+            "beats": [
+                "Storm clouds vanish into crisp northern sky over flat glistening water.",
+                "Under the Thing's oath, Hakon's ships return Skaldvik's grain, timber, and fishing gear.",
+                "Astrid sets the Tide-Compass, Runic Anchor-Stone, and Hearth-Brazier together upon the wet salt-carved stone."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of a radiant golden-hour sunrise across a calm sapphire Nordic fjord seen from a terraced basalt headland stone altar, gathered jarls, shipwrights, Astrid, Sigurd, Bram, and Alaric standing respectfully while humbled unarmed Hakon bows before the Thing witnesses, no text.",
+            "paragraph_range": "p1-p4"
+        },
+        {
+            "asset_src": "images/ch09_storm_horn_reward.jpg",
+            "title": "The Storm-Horn of the Drakkar",
+            "location": "Altar Island \u00b7 Sea-Altar",
+            "characters": [
+                "Alaric",
+                "Astrid",
+                "Vaelor",
+                "Sigurd"
+            ],
+            "summary": "Answering the kept oaths, the three relics chime in harmony and awaken the bronze-bound Storm-Horn of the Drakkar\u2014Nj\u00f6r\u00f0r's blessing for fair winds and open-sea passage.",
+            "beats": [
+                "A deep wind hums smoothly through the stone ring without bending a single blade of grass.",
+                "Sigurd fits the carved sea-blessing brace onto *Vindskjold*'s oak prow.",
+                "The Order now holds true bearing for any distant sea beyond the Valley's borders."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of a magnificent bronze-bound curved sea-horn resting in radiant amber-gold light atop a wet stone altar flanked by the brass compass, runic anchor-stone, and glowing tripod brazier while Alaric raises the horn in awe and sapphire dragon Vaelor spreads gleaming wings against golden clouds, no text.",
+            "paragraph_range": "p5-p8"
+        },
+        {
+            "asset_src": "images/ch09_northern_compact.jpg",
+            "title": "Peace of the Fjordlands",
+            "location": "Hafnvik \u00b7 Harbor Pier",
+            "characters": [
+                "Alaric",
+                "Jarl Eirik",
+                "Astrid",
+                "Bram",
+                "Sigurd"
+            ],
+            "summary": "Before sailing south, the companions seal a free trade-and-aid compact uniting Hafnvik, Kaldholm, Skaldvik, Khazad-Throm, and the Dragon Rider Order.",
+            "beats": [
+                "Eirik grants safe harbor and timber trade to every ally bearing the Order's blue-wave token.",
+                "Bram notes the dwarves' northern guild-house may reopen Deep-Vein peacefully next spring.",
+                "The Storm-Horn sounds once clear across the fjord as *Vindskjold* turns south into open water."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of cheerful sunlit dockside farewell at Hafnvik where timber wagons, wool bales, and dwarven iron crates stack beside the pier, Jarl Eirik clasps Alaric's forearm warmly beside Astrid and Bram as Vindskjold's striped sail hangs ready in crisp morning wind, no text.",
+            "paragraph_range": "p9-p13"
+        },
+        {
+            "asset_src": "images/ch09_southern_plea.jpg",
+            "title": "A Sail from the Free Coast",
+            "location": "Southern Sea-Lanes \u00b7 Open Horizon",
+            "characters": [
+                "Alaric",
+                "Sigurd",
+                "Bram",
+                "Vaelor"
+            ],
+            "summary": "Sailing homeward on steady blessed winds, *Vindskjold* sights a storm-battered southern merchant caravel carrying a desperate plea from the Free Coast.",
+            "beats": [
+                "Warm southern currents replace the cold slate waters of the fjords.",
+                "A weary merchant captain cries that corsairs have seized a governor's daughter along the warm archipelagos of the Free Coast.",
+                "Holding the Storm-Horn steady, Alaric turns his gaze toward a horizon where law and outlaw are harder to tell apart."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of warm golden-turquoise southern seas where the oak drakkar Vindskjold approaches a smaller patched merchant ship with faded terracotta sails waving a bright distress pennant, sapphire dragon Vaelor soaring wide across sunny cumulus clouds while Alaric leans calmly over the carved dragon prow, no text.",
+            "paragraph_range": "p14-p19"
+        }
+    ]
+}

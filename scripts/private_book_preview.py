@@ -19,6 +19,7 @@ import base64
 import html
 import io
 import json
+import re
 import sys
 from pathlib import Path
 from typing import Any
@@ -32,6 +33,66 @@ if str(REPO_ROOT) not in sys.path:
 from scripts.passage_markdown import parse_passage_markdown  # noqa: E402
 
 DEFAULT_MAX_BYTES = 1_850_000
+
+_REQUIRED_MARKERS = (
+    'id="slideshowPanel"',
+    'id="modalPrev"',
+    'id="modalNext"',
+    'id="modalCloseBtn"',
+    'id="modalStoryBar"',
+    'id="modalStoryToggleBtn"',
+    'data-mode="summary"',
+    'data-mode="beats"',
+    'data-mode="passage"',
+)
+_SLIDE_WRAP_RE = re.compile(
+    r'<div[^>]*class="[^"]*\bslide-img-wrap\b[^"]*"[^>]*>\s*<img[^>]*id="modalImg"[^>]*>\s*</div>',
+    re.I | re.S,
+)
+_CSS_RULE_RE = re.compile(r"([^{}]+)\{([^{}]*)\}")
+_VH_UNIT_RE = re.compile(r"\b\d*\.?\d+vh\b", re.I)
+_MODAL_HIDDEN_RE = re.compile(
+    r"#modalImg\s*\[\s*hidden\s*\][^{]*\{[^}]*display\s*:\s*none\b",
+    re.I | re.S,
+)
+_FIXED_INSET_RE = re.compile(r"position\s*:\s*fixed\s*;\s*inset\s*:\s*0", re.I)
+_URL_RE = re.compile(r'https?://[^\s"\'<>\\]+')
+
+
+def validate_preview_html_static(html_text: str) -> list[str]:
+    """Validate Issue-#55 and slideshow iframe-safety invariants statically."""
+    errors: list[str] = []
+    lower = html_text.lower()
+
+    if "<dialog" in lower:
+        errors.append("Found forbidden <dialog> element")
+    if ".showmodal(" in lower:
+        errors.append("Found forbidden .showModal() call")
+    if _FIXED_INSET_RE.search(html_text):
+        errors.append("Found forbidden 'position: fixed; inset: 0' overlay rule")
+
+    non_svg_urls = [u for u in _URL_RE.findall(html_text) if u != "http://www.w3.org/2000/svg"]
+    if non_svg_urls:
+        errors.append(f"Found external URL(s): {', '.join(non_svg_urls[:5])}")
+
+    if not _SLIDE_WRAP_RE.search(html_text):
+        errors.append("Missing <div class=\"slide-img-wrap\"> wrapper around <img id=\"modalImg\">")
+
+    if not _MODAL_HIDDEN_RE.search(html_text):
+        errors.append("Missing '#modalImg[hidden] { display: none; }' CSS rule")
+
+    for style_block in re.findall(r"<style[^>]*>(.*?)</style>", html_text, re.I | re.S):
+        for selector, body in _CSS_RULE_RE.findall(style_block):
+            if ("#modalImg" in selector or ".slideshow-stage" in selector) and _VH_UNIT_RE.search(body):
+                errors.append(
+                    f"Forbidden vh unit in slideshow rule '{selector.strip()}': {body.strip()[:120]}"
+                )
+
+    for marker in _REQUIRED_MARKERS:
+        if marker not in html_text:
+            errors.append(f"Missing required slideshow control marker: {marker}")
+
+    return errors
 
 
 def _find_book_markdown(book_dir: Path) -> Path:
@@ -484,6 +545,9 @@ html, body {{
   align-items: center;
   justify-content: center;
 }}
+.slide-img-wrap[hidden] {{
+  display: none;
+}}
 #modalImg {{
   width: 100%;
   height: auto;
@@ -503,6 +567,9 @@ html, body {{
   text-align: left;
   font-family: system-ui, -apple-system, sans-serif;
   font-size: 14px;
+}}
+.slide-wip[hidden] {{
+  display: none;
 }}
 .slide-nav-btn {{
   flex: 0 0 auto;
@@ -867,7 +934,7 @@ html, body {{
     </div>
     <div class="slideshow-stage">
       <button id="modalPrev" class="slide-nav-btn" type="button" aria-label="Previous plate">&#10094;</button>
-      <div class="slide-img-wrap"><img id="modalImg" alt="Scene plate"></div>
+      <div id="slideImgWrap" class="slide-img-wrap"><img id="modalImg" alt="Scene plate"></div>
       <div id="slideWip" class="slide-wip" hidden></div>
       <button id="modalNext" class="slide-nav-btn" type="button" aria-label="Next plate">&#10095;</button>
     </div>
@@ -1089,15 +1156,18 @@ html, body {{
     if (!DATA.plates.length) return;
     activeSlide = (idx + DATA.plates.length) % DATA.plates.length;
     const pl = DATA.plates[activeSlide];
+    const wrapEl = $('slideImgWrap');
     const imgEl = $('modalImg');
     const wipEl = $('slideWip');
     if (pl.asset_idx >= 0 && DATA.assets[pl.asset_idx]) {{
       imgEl.src = DATA.assets[pl.asset_idx];
       imgEl.alt = pl.title || 'Scene illustration';
+      if (wrapEl) wrapEl.hidden = false;
       imgEl.hidden = false;
       wipEl.hidden = true;
     }} else {{
       imgEl.removeAttribute('src');
+      if (wrapEl) wrapEl.hidden = true;
       imgEl.hidden = true;
       wipEl.textContent = `${{pl.title}} — Illustration pending. ${{pl.image_brief || pl.summary || ''}}`;
       wipEl.hidden = false;
@@ -1448,6 +1518,7 @@ def build_private_preview(
     map_svg_path: Path | None = None,
     choices_json_path: Path | None = None,
     actions_json_path: Path | None = None,
+    verify_slideshow: bool = False,
 ) -> dict[str, Any]:
     book_dir = Path(book_dir).resolve()
     output_path = Path(output_path).resolve()
@@ -1490,13 +1561,17 @@ def build_private_preview(
         if size <= max_bytes:
             break
 
+    static_errors = validate_preview_html_static(last_html)
+    if static_errors:
+        raise RuntimeError("Static preview validation failed: " + "; ".join(static_errors))
+
     output_path.write_text(last_html, encoding="utf-8")
     final_bytes = output_path.stat().st_size
     if final_bytes > max_bytes:
         raise RuntimeError(
             f"Generated preview ({final_bytes:,} bytes) exceeds max_bytes ({max_bytes:,})."
         )
-    return {
+    result: dict[str, Any] = {
         "output": str(output_path),
         "bytes": final_bytes,
         "plate_size": list(chosen_preset[0]),
@@ -1504,6 +1579,12 @@ def build_private_preview(
         "cover_size": list(chosen_preset[2]),
         "cover_quality": chosen_preset[3],
     }
+    if verify_slideshow:
+        from scripts.verify_private_preview import verify_private_preview_slideshow
+
+        verification = verify_private_preview_slideshow(output_path)
+        result["slideshow_verification"] = verification
+    return result
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -1515,6 +1596,11 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--map-svg", type=Path, default=None)
     parser.add_argument("--choices-json", type=Path, default=None)
     parser.add_argument("--actions-json", type=Path, default=None)
+    parser.add_argument(
+        "--skip-verify",
+        action="store_true",
+        help="Skip mandatory Playwright slideshow verification preflight.",
+    )
     args = parser.parse_args(argv)
     info = build_private_preview(
         args.book_dir,
@@ -1524,6 +1610,7 @@ def main(argv: list[str] | None = None) -> int:
         map_svg_path=args.map_svg,
         choices_json_path=args.choices_json,
         actions_json_path=args.actions_json,
+        verify_slideshow=not args.skip_verify,
     )
     print(json.dumps(info))
     return 0
