@@ -1,0 +1,121 @@
+{
+  "universe": "planet-xxxxx",
+  "characters": [
+    {
+      "id": "cadox",
+      "name": "Cadox",
+      "type": "human",
+      "faction": "colony-five-x",
+      "roles": [
+        "protagonist",
+        "explorer",
+        "geologist",
+        "repairman"
+      ],
+      "traits": [
+        "resourceful",
+        "calm-under-fire",
+        "second-generation-settler",
+        "protective"
+      ],
+      "status_at_story_end": "alive"
+    },
+    {
+      "id": "maren",
+      "name": "Maren",
+      "type": "human",
+      "faction": "colony-five-x",
+      "roles": [
+        "agronomist",
+        "hydroponics-lead",
+        "bio-capacitor-steward"
+      ],
+      "relationships": {
+        "brother": "cadox"
+      },
+      "status_at_story_end": "alive"
+    },
+    {
+      "id": "jorin",
+      "name": "Jorin",
+      "type": "human",
+      "faction": "colony-five-x",
+      "roles": [
+        "first-generation-engineer",
+        "pinch-fusion-lead",
+        "sintering-co-inventor"
+      ],
+      "status_at_story_end": "alive"
+    },
+    {
+      "id": "ren",
+      "name": "Ren",
+      "type": "human",
+      "faction": "colony-five-x",
+      "roles": [
+        "apprentice",
+        "drone-operator",
+        "swarm-relay-engineer"
+      ],
+      "status_at_story_end": "alive"
+    },
+    {
+      "id": "nadia",
+      "name": "Nadia",
+      "type": "human",
+      "faction": "colony-five-x",
+      "roles": [
+        "teacher",
+        "faraday-shelter-steward"
+      ],
+      "status_at_story_end": "alive"
+    },
+    {
+      "id": "councilor-hal",
+      "name": "Councilor Hal",
+      "type": "human",
+      "faction": "colony-five-x",
+      "roles": [
+        "outpost-coordinator",
+        "sovereignty-spokesperson"
+      ],
+      "status_at_story_end": "alive"
+    },
+    {
+      "id": "commander-vaelen-korr",
+      "name": "Commander Vaelen Korr",
+      "type": "human",
+      "faction": "sol-meridian-directorate",
+      "roles": [
+        "cruiser-captain",
+        "reclamation-commander"
+      ],
+      "vessel": "ISV Meridian Crown",
+      "status_at_story_end": "alive"
+    },
+    {
+      "id": "dr-lyra-vance",
+      "name": "Dr. Lyra Vance",
+      "type": "human",
+      "faction": "colony-five-x",
+      "former_faction": "sol-meridian-directorate",
+      "roles": [
+        "xenogeologist",
+        "defector",
+        "first-contact-co-chair"
+      ],
+      "status_at_story_end": "alive"
+    },
+    {
+      "id": "envoy-prime-sora-chen",
+      "name": "Envoy-Prime Sora Chen",
+      "type": "human",
+      "faction": "earth-high-relay",
+      "roles": [
+        "frontier-committee-chair",
+        "diplomat"
+      ],
+      "status_at_story_end": "alive"
+    }
+  ]
+}

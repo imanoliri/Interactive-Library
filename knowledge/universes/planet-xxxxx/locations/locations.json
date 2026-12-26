@@ -1,0 +1,80 @@
+{
+  "universe": "planet-xxxxx",
+  "locations": [
+    {
+      "id": "landing-pad-and-beacons",
+      "name": "Landing Pad & Beacons",
+      "region": "colony-five-x"
+    },
+    {
+      "id": "garage-and-workshop",
+      "name": "Garage & Colony Workshop",
+      "region": "colony-five-x"
+    },
+    {
+      "id": "northern-core-drill-mine",
+      "name": "Northern Core-Drill Mine",
+      "region": "northern-fault"
+    },
+    {
+      "id": "western-solar-arrays",
+      "name": "Western Solar Arrays",
+      "region": "colony-five-x"
+    },
+    {
+      "id": "ceramic-kiln-and-assay-lab",
+      "name": "Materials Processing Kiln & Assay Lab",
+      "region": "colony-five-x"
+    },
+    {
+      "id": "atmospheric-processors",
+      "name": "Atmospheric Processors 1 & 2",
+      "region": "colony-five-x"
+    },
+    {
+      "id": "hydroponics-glass-tunnels",
+      "name": "Hydroponics Glass Tunnels",
+      "region": "colony-five-x"
+    },
+    {
+      "id": "maintenance-manifold",
+      "name": "Maintenance Manifold",
+      "region": "colony-five-x"
+    },
+    {
+      "id": "subterranean-fusion-core",
+      "name": "Subterranean Aneutronic Pinch-Fusion Core",
+      "region": "colony-five-x"
+    },
+    {
+      "id": "basalt-canyon-narrows",
+      "name": "Northern Basalt Canyon Narrows",
+      "region": "northern-fault"
+    },
+    {
+      "id": "mantle-resonator-vault",
+      "name": "Mantle Resonator Vault",
+      "region": "deep-mantle"
+    },
+    {
+      "id": "faraday-shelter-dome",
+      "name": "Faraday Shelter Dome & Nursery Arch",
+      "region": "colony-five-x"
+    },
+    {
+      "id": "caldera-ridge-38",
+      "name": "38° Caldera Ridge Overlook",
+      "region": "northern-fault"
+    },
+    {
+      "id": "recreation-hall-plaque",
+      "name": "Recreation Hall & First-Landing Plaque",
+      "region": "colony-five-x"
+    },
+    {
+      "id": "earth-high-relay",
+      "name": "Earth High Relay",
+      "region": "earth-orbit"
+    }
+  ]
+}

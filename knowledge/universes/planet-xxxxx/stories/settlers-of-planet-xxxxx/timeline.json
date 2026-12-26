@@ -1,0 +1,65 @@
+{
+  "story_id": "settlers-of-planet-xxxxx",
+  "events": [
+    {
+      "order": 1,
+      "clock": "T-18:00",
+      "chapter": 1,
+      "event": "Cadox triggers the 0.47 Hz crystalline anomaly; ISV Meridian Crown eclipses the sun, issues Directive #40-R, and launches two assault waves (6 drop-skiffs incl. 1 survey craft) as Cadox ignites the MHD Plasma Sky-Shield."
+    },
+    {
+      "order": 2,
+      "clock": "T-15:20",
+      "chapter": 2,
+      "event": "Kiln assay identifies the xeno-crystal signature; Cadox and Ren rescue defector Dr. Lyra Vance from the crashed xenogeology survey craft."
+    },
+    {
+      "order": 3,
+      "clock": "T-12:45",
+      "chapter": 3,
+      "event": "Class IX Harvester Bore-Rig slams onto the northern fault past western solar arrays; Strider-IV evades three hunter-drones in the basalt narrows."
+    },
+    {
+      "order": 4,
+      "clock": "T-10:15",
+      "chapter": 4,
+      "event": "Maren supplies hydroponics bio-capacitor reserves and bandages Lyra's wrist; Cadox and Ren reroute power inside the arcing maintenance manifold."
+    },
+    {
+      "order": 5,
+      "clock": "T-07:30",
+      "chapter": 5,
+      "event": "Cadox and Lyra descend into the Mantle Resonator vault and weld an iridescent cold-plasma sintering collar onto the fracturing node, triggering a mantle beacon."
+    },
+    {
+      "order": 6,
+      "clock": "T-05:10",
+      "chapter": 6,
+      "event": "Ren launches a thirty-drone swarm relay (six decoys, twenty-four phased uplink nodes) to pierce jamming and reach Envoy-Prime Sora Chen at Earth High Relay across 40m light lag."
+    },
+    {
+      "order": 7,
+      "clock": "T-03:00",
+      "chapter": 7,
+      "event": "Workshop overdrive sinters a 6-ft diamondoid rail-lance (27% crystal ratio); Maren delivers greenhouse reserves before Strider-IV leaps the expanding caldera fissure."
+    },
+    {
+      "order": 8,
+      "clock": "T-01:20",
+      "chapter": 8,
+      "event": "Nadia steadies 60 children inside the Faraday Shelter Dome as Maren seals a breached airlock; Jorin forces the Pinch-Fusion Core to 132% load for ninety seconds."
+    },
+    {
+      "order": 9,
+      "clock": "T-00:14",
+      "chapter": 9,
+      "event": "Cadox fires the 38° Tectonic Rail-Lance to sever the Harvester siphon; Sora Chen's delayed reply to the Ch 5 beacon halts Korr, and a prime-ratio geometric reply arrives 14m 06s after the neutrino pillar peaks."
+    },
+    {
+      "order": 10,
+      "clock": "T+02:00",
+      "chapter": 10,
+      "event": "Hal broadcasts Five-X's Sovereignty Charter, Korr docks unarmed beneath lingering hexagonal sky-rings, and Ren detects a faster second outer-rim sequence."
+    }
+  ]
+}

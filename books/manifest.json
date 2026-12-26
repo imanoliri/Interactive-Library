@@ -153,6 +153,29 @@
         "blurb": "The journey of young Magnus to learn all paths of magic and become the greatest wizard of all time. From the coastal Land of Water to the mysterious Mage Tower, Magnus must master the essence of the elements to face the threats of Elysia and beyond.",
         "children_order": []
       }
+    },
+    {
+      "type": "book",
+      "name": "Settlers_of_Planet_XXXXX",
+      "path": "Settlers_of_Planet_XXXXX",
+      "cover": "cover.jpg",
+      "meta": {
+        "title": "Settlers of Planet XXXXX",
+        "author": "Imanol Irizar",
+        "tags": [
+          "sci-fi",
+          "colony",
+          "geology",
+          "frontier",
+          "space",
+          "technology",
+          "first-contact",
+          "survival",
+          "adventure"
+        ],
+        "blurb": "Forty years after landing on Planet Five-X, second-generation explorer and repairman Cadox uncovers a singing crystalline lattice beneath the mine\u2014moments before an Earth reclamation cruiser eclipses the sun and triggers an eighteen-hour fight for survival, sovereignty, and first contact.",
+        "children_order": []
+      }
     }
   ]
 }

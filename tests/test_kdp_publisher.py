@@ -30,14 +30,17 @@ DRY_RUN_MANIFEST_PATH = (
 class KdpPublisherTests(unittest.TestCase):
     def test_audit_detects_real_catalog_issues(self) -> None:
         by_id = {audit_book(d, repo_root=REPO_ROOT)["book_id"]: audit_book(d, repo_root=REPO_ROOT) for d in _discover_book_dirs(REPO_ROOT)}
-        self.assertTrue(
+        self.assertEqual(
+            set(by_id.keys()),
             {
                 "paths-of-magic",
                 "attack-of-the-dark-god",
                 "winter-of-wolves",
                 "clash-under-the-mountain",
                 "land-of-chivalry",
-            }.issubset(by_id.keys())
+                "settlers-of-planet-xxxxx",
+                "sons-of-the-fjord",
+            },
         )
 
         # VoD II cover.jpg is actually PNG bytes and below KDP minimum
@@ -65,6 +68,21 @@ class KdpPublisherTests(unittest.TestCase):
         self.assertIn("intro_production_note_stripped", {w["code"] for w in loc["warnings"]})
         self.assertIn("series_sequencing", {b["code"] for b in loc["blockers"]})
         self.assertIn("owner_ai_disclosure", {b["code"] for b in loc["blockers"]})
+
+        # Settlers of Planet XXXXX passes all technical KDP checks (10 chapters, 20 alt-tagged plates)
+        spx = by_id["settlers-of-planet-xxxxx"]
+        self.assertEqual(spx["readiness"], "dry_run_ready_owner_gates_pending")
+        self.assertEqual(spx["chapters"], 10)
+        self.assertEqual(spx["images"]["total_images"], 20)
+        self.assertEqual(spx["images"]["images_with_alt"], 20)
+
+        # Valley of Dragons V: Sons of the Fjord passes technical KDP checks (9 chapters, 36 alt-tagged plates)
+        sotf = by_id["sons-of-the-fjord"]
+        self.assertEqual(sotf["readiness"], "dry_run_ready_owner_gates_pending")
+        self.assertEqual(sotf["chapters"], 9)
+        self.assertEqual(sotf["series_order"], 5)
+        self.assertEqual(sotf["images"]["total_images"], 36)
+        self.assertEqual(sotf["images"]["images_with_alt"], 36)
 
     def test_deterministic_epub_packaging_matches_committed_manifest(self) -> None:
         committed = json.loads(DRY_RUN_MANIFEST_PATH.read_text(encoding="utf-8"))

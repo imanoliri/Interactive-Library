@@ -1,0 +1,40 @@
+{
+  "id": "settlers-of-planet-xxxxx",
+  "type": "story",
+  "universe_id": "planet-xxxxx",
+  "series_id": "planet-xxxxx",
+  "name": "Settlers of Planet XXXXX",
+  "status": "accepted",
+  "protagonist": "cadox",
+  "chapter_count": 10,
+  "reader_source": "books/Settlers_of_Planet_XXXXX/story_by_chapters.json",
+  "normalized_data": [
+    "chapters.json",
+    "summary.json",
+    "timeline.json",
+    "continuity.json",
+    "production.json"
+  ],
+  "major_entities": [
+    "cadox",
+    "maren",
+    "jorin",
+    "ren",
+    "nadia",
+    "councilor-hal",
+    "commander-vaelen-korr",
+    "dr-lyra-vance",
+    "envoy-prime-sora-chen"
+  ],
+  "major_locations": [
+    "landing-pad-and-beacons",
+    "northern-core-drill-mine",
+    "hydroponics-glass-tunnels",
+    "mantle-resonator-vault",
+    "faraday-shelter-dome",
+    "subterranean-fusion-core",
+    "caldera-ridge-38",
+    "earth-high-relay"
+  ],
+  "core_arc": "Across an eighteen-hour orbital reclamation siege, second-generation settler Cadox and Five-X's crew fuse frontier geology, breakthrough engineering, and hard-won solidarity to defend their home, expose the Harvester threat to Earth, sever the siphon at 38 degrees, and answer humanity's first interstellar contact signal."
+}
