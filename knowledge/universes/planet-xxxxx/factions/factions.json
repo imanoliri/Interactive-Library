@@ -1,0 +1,30 @@
+{
+  "universe": "planet-xxxxx",
+  "factions": [
+    {
+      "id": "colony-five-x",
+      "name": "Colony Five-X",
+      "type": "frontier-settlement",
+      "population": 340,
+      "notes": "Self-reliant second-generation settlement surviving forty years without Earth resupply."
+    },
+    {
+      "id": "sol-meridian-directorate",
+      "name": "Sol-Meridian Directorate",
+      "type": "orbital-authority",
+      "notes": "Issues Reclamation Directive #40-R and dispatches ISV Meridian Crown and the Class IX Harvester Bore-Rig."
+    },
+    {
+      "id": "earth-high-relay",
+      "name": "Earth High Relay Assembly",
+      "type": "planetary-polity",
+      "notes": "Split legislative gallery separated by 40 minutes of one-way light lag; receives Ren's unedited swarm-relay proof packet."
+    },
+    {
+      "id": "outer-rim-signal",
+      "name": "Outer-Rim Prime-Ratio Signal",
+      "type": "non-terran-phenomenon",
+      "notes": "Source of the coherent hexagonal golden-and-violet reply arriving 14m 06s after Five-X's neutrino beam peaks."
+    }
+  ]
+}

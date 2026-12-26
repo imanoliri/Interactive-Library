@@ -1,0 +1,31 @@
+{
+  "id": "planet-xxxxx",
+  "type": "universe",
+  "name": "Planet XXXXX",
+  "status": "accepted",
+  "primary_world": "planet-five-x",
+  "connected_worlds": [
+    "earth-high-relay",
+    "outer-rim-beacon"
+  ],
+  "series": [
+    "planet-xxxxx"
+  ],
+  "stories": [
+    "settlers-of-planet-xxxxx"
+  ],
+  "core_facts": [
+    "Colony Five-X was founded forty years prior to the events of Settlers of Planet XXXXX by 340 settlers including 60 children.",
+    "Cadox is a second-generation settler born on Five-X—explorer, geologist, and field repairman.",
+    "A planetary-scale xeno-crystalline superconductor lattice (the Mantle Resonator) lies beneath Five-X's northern fault.",
+    "Forty minutes of one-way light lag separate Planet Five-X from Earth High Relay (eighty minutes round-trip).",
+    "A coherent prime-ratio geometric reply (2, 3, 5, 7, 11, 13) arrives fourteen minutes and six seconds after Five-X's neutrino pillar peaks."
+  ],
+  "canon_policy": {
+    "accepted_story_text_precedence": [
+      "books/Settlers_of_Planet_XXXXX/story_by_chapters.json",
+      "books/Settlers_of_Planet_XXXXX/Settlers_of_Planet_XXXXX.md"
+    ],
+    "production_material_is_canon": false
+  }
+}
