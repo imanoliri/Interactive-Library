@@ -1,0 +1,28 @@
+{
+  "id": "montreia",
+  "type": "universe",
+  "name": "Montreia",
+  "status": "accepted",
+  "primary_world": "montreia",
+  "series": [
+    "the-patrician"
+  ],
+  "stories": [
+    "the-patrician-ii"
+  ],
+  "core_facts": [
+    "Opel (#12) is the imperial capital of the Sasburgian Empire (Germanic/Naval, population 27,525, 2,039 soldiers, Net_Food -30, Net_Gold +45).",
+    "The Sasburgian Empire and Cielumnian Confederation hold a post-war diplomatic stance of Suspicion following the 1636-1641 Cielumnian War (Vebutegian War).",
+    "The southeastern sea lane links Opel (#12) -> Pforzheim (#199) -> Kodeck (#125) -> Hauheterswe (#38) -> Marnorum (#239), with the eastern reach extending to Drurinetia (#57).",
+    "Hauheterswe (#38, pop 20,422) is guarded immediately inland by Sasburgia's 2nd (Hauheterswe) Regiment (707 troops: 358 infantry, 280 archers, 59 cavalry, 10 artillery).",
+    "Marnorum (#239, pop 22,627, Cielumnian Confederation, Roman/Naval) holds 1,676 soldiers and 1,676 craftsmen and remits Net_Gold 5 credit to Rodutum (#141).",
+    "Drurinetia (#57, pop 3,200, Cielumnian Confederation, Roman/Naval) is an ungarrisoned temperate-deciduous cove east-northeast of Marnorum."
+  ],
+  "canon_policy": {
+    "accepted_story_text_precedence": [
+      "books/The_Patrician_II/story_by_chapters.json",
+      "books/The_Patrician_II/The_Patrician_II.md"
+    ],
+    "production_material_is_canon": false
+  }
+}

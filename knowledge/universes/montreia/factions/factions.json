@@ -1,0 +1,53 @@
+{
+  "universe_id": "montreia",
+  "factions": [
+    {
+      "id": "sasburgian-empire",
+      "type": "empire",
+      "name": "Sasburgian Empire",
+      "capital": "opel",
+      "culture": "Germanic / Naval",
+      "burgs": 70,
+      "diplomacy_to_cielumnia": "Suspicion",
+      "recent_conflicts": [
+        "Cielumnian War (1636-1641)"
+      ]
+    },
+    {
+      "id": "cielumnian-confederation",
+      "type": "confederation",
+      "name": "Cielumnian Confederation",
+      "capital": "besoscri",
+      "culture": "Roman / Naval",
+      "burgs": 30,
+      "diplomacy_to_sasburgia": "Suspicion",
+      "recent_conflicts": [
+        "Vebutegian War (1636-1641)"
+      ]
+    },
+    {
+      "id": "opel-guildhall",
+      "type": "guild",
+      "name": "Opel Guildhall",
+      "seat": "opel",
+      "summary": "Northern maritime merchant council issuing charters and balancing armed convoy lobbies against open-ledger trade."
+    },
+    {
+      "id": "second-hauheterswe-regiment",
+      "type": "regiment",
+      "name": "2nd (Hauheterswe) Regiment",
+      "state": "sasburgian-empire",
+      "coords": {
+        "x": 618.3,
+        "y": 750
+      },
+      "total_troops": 707,
+      "units": {
+        "archers": 280,
+        "artillery": 10,
+        "infantry": 358,
+        "cavalry": 59
+      }
+    }
+  ]
+}

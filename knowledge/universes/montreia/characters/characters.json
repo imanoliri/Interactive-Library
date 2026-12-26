@@ -1,0 +1,99 @@
+{
+  "universe_id": "montreia",
+  "characters": [
+    {
+      "id": "georg-stromberg",
+      "type": "human",
+      "name": "Georg Stromberg",
+      "role": "Protagonist; Patrician of Opel and master of Silver Gull",
+      "faction_id": "opel-guildhall",
+      "age_book_2": 21
+    },
+    {
+      "id": "heinrich-stromberg",
+      "type": "human",
+      "name": "Heinrich Stromberg",
+      "role": "Georg's father and senior Opel merchant; recovered from chest chill",
+      "faction_id": "opel-guildhall"
+    },
+    {
+      "id": "clara-stromberg",
+      "type": "human",
+      "name": "Clara Stromberg",
+      "role": "Georg's mother at the Stromberg house in Opel",
+      "faction_id": "sasburgian-empire"
+    },
+    {
+      "id": "toby",
+      "type": "human",
+      "name": "Toby",
+      "role": "Young cooper aboard Silver Gull",
+      "faction_id": "opel-guildhall",
+      "age_book_2": 21
+    },
+    {
+      "id": "bram",
+      "type": "human",
+      "name": "Bram",
+      "role": "Dock foreman in Opel",
+      "faction_id": "opel-guildhall"
+    },
+    {
+      "id": "captain-hendrik",
+      "type": "human",
+      "name": "Captain Hendrik",
+      "role": "Veteran shipmaster commanding Silver Gull",
+      "faction_id": "opel-guildhall"
+    },
+    {
+      "id": "konrad-vane",
+      "type": "human",
+      "name": "Konrad Vane",
+      "role": "Rival Opel merchant advocating armed escort monopolies",
+      "faction_id": "opel-guildhall",
+      "age_book_2": 49
+    },
+    {
+      "id": "klara-brenner",
+      "type": "human",
+      "name": "Klara Brenner",
+      "role": "Wetland port factor at Pforzheim",
+      "faction_id": "sasburgian-empire"
+    },
+    {
+      "id": "dietmar",
+      "type": "human",
+      "name": "Dietmar",
+      "role": "Master timberwright at Kodeck's rainforest shipways",
+      "faction_id": "sasburgian-empire"
+    },
+    {
+      "id": "captain-albrecht",
+      "type": "human",
+      "name": "Captain Albrecht",
+      "role": "Garrison customs officer at the Hauheterswe boom",
+      "faction_id": "second-hauheterswe-regiment"
+    },
+    {
+      "id": "magistrate-livia",
+      "type": "human",
+      "name": "Magistrate Livia",
+      "role": "Harbor-court magistrate at Marnorum",
+      "faction_id": "cielumnian-confederation"
+    },
+    {
+      "id": "varus",
+      "type": "human",
+      "name": "Varus",
+      "role": "Hired factor acting for Konrad Vane in Marnorum",
+      "faction_id": "opel-guildhall"
+    },
+    {
+      "id": "elder-nicias",
+      "type": "human",
+      "name": "Elder Nicias",
+      "role": "Shipwright and harbour elder at Drurinetia",
+      "faction_id": "cielumnian-confederation"
+    }
+  ]
+}
