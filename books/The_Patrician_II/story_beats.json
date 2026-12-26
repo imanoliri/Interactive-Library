@@ -1,0 +1,311 @@
+{
+    "schema": "interactive-library-story-beats/v1",
+    "book_slug": "The_Patrician_II",
+    "title": "The Patrician II: The Marnorum Charter",
+    "plates": [
+        {
+            "asset_src": "images/p2_01_opel_spring_quay.jpg",
+            "title": "Fresh Oak on the Wet Mole",
+            "location": "Opel (#12), Sasburgia \u2014 capital stone mole & Stromberg counting house",
+            "characters": [
+                "Georg Stromberg",
+                "Heinrich Stromberg",
+                "Clara Stromberg",
+                "Toby",
+                "Bram",
+                "Captain Hendrik"
+            ],
+            "summary": "Six months after Book I's homecoming, *Silver Gull* takes Lofenheim-cured winter hull-oak on Opel's wet quay when a coastal dispatch brings a cautious inquiry from Marnorum's harbor court.",
+            "beats": [
+                "Opel's wet quay hums in spring daylight as Toby and Bram fit Lofenheim-cured winter oak planks along *Silver Gull*'s keel.",
+                "A coastal skiff delivers a wax-sealed Cielumnian inquiry asking whether Sasburgian merchants will quote honest oak, pitch, and salt for Marnorum.",
+                "Georg remembers Heinrich's Book I warning about post-1641 suspicion past Pforzheim, Kodeck, and Hauheterswe.",
+                "Clara sees her son studying the southern chart at supper, recognizing that quiet courage now carries him past Sasburgia's own waters."
+            ],
+            "image_brief": "Painterly Germanic medieval-fantasy maritime oil book-plate of Opel's sunlit brick-gabled stone mole in spring; a stout oak merchant cog undergoing clean hull-oak refit beside timber pallets while a clean-shaven young merchant in a navy wool doublet inspects a wax-sealed parchment inquiry beside a silver-bearded father in burgundy wool, grinning dock foreman, and young cooper holding a mallet; warm ochre morning sky and slate-teal water, child-safe heroic adventure framing, zero text or watermarks.",
+            "paragraph_range": "p1-p7"
+        },
+        {
+            "asset_src": "images/p2_02_guildhall_tariff_debate.jpg",
+            "title": "Escorts or Open Ledgers",
+            "location": "Opel (#12), Sasburgia \u2014 Guildhall chamber overlooking the capital quay",
+            "characters": [
+                "Georg Stromberg",
+                "Heinrich Stromberg",
+                "Konrad Vane",
+                "Bram"
+            ],
+            "summary": "At Opel's Guildhall, Konrad Vane lobbies for an armed escort monopoly through Hauheterswe, while Georg argues that one plain merchant hull carrying honest cargo earns safer passage than cannon.",
+            "beats": [
+                "Senior Opel factors split over Marnorum's letter: older merchants recall the 1636\u20131641 Cielumnian War and distrust Roman/Naval courts.",
+                "Konrad Vane proposes an armed convoy syndicate claiming exclusive freight rights past Hauheterswe, charging heavy silver premiums.",
+                "Georg counters with Book I's lesson\u2014a merchant brig bristling with pikes reads as a raid, while an open-ledger cog lowers tension on both sides.",
+                "Council elders grant Georg a single-vessel charter without monopoly protection, letting Vane send an agent ahead overland or by fast packet."
+            ],
+            "image_brief": "Painterly maritime medieval-fantasy oil illustration inside a vaulted timber-and-brick northern guildhall overlooking harbor masts; a composed young merchant in a navy wool doublet points calmly to an open leather ledger and southern chart across an oak table while a flamboyant rival in a gold-braided green cloak gestures toward brass dividers before seated grey-haired elders; warm leaded-window sunlight and amber hearth shadows, zero text or watermarks.",
+            "paragraph_range": "p8-p14"
+        },
+        {
+            "asset_src": "images/p2_03_pforzheim_wetland_wharves.jpg",
+            "title": "Grain Barges in the Wetland Channels",
+            "location": "Pforzheim (#199), Sasburgia \u2014 wetland coastal port (187.2\u00b0 S, sea 311.4)",
+            "characters": [
+                "Georg Stromberg",
+                "Captain Hendrik",
+                "Toby",
+                "Klara Brenner"
+            ],
+            "summary": "Rounding Sasburgia's western cape through open sea (311.4 water units), *Silver Gull* calls at wetland port Pforzheim to trade Opel salt and nails for smoked wetland eels and dry grain from Klara Brenner.",
+            "beats": [
+                "Leaving Opel, *Silver Gull* sweeps west around the wooded headland and turns south into Pforzheim's reed-lined wetland basin.",
+                "Port factor Klara Brenner checks Georg's clean weights and explains how wetland harvests keep south-coast crews fed while Cielumnian trade remains frozen.",
+                "Georg pays prompt Opel coin for dry surplus grain (`Net_Food: +65`) and smoked wetland eels instead of squeezing her seasonal margin.",
+                "Klara adds a stamped Pforzheim quay receipt and warns that timber yards at Kodeck are holding green-cut knees for impatient speculators."
+            ],
+            "image_brief": "Painterly maritime medieval-fantasy oil illustration of a low timber-built medieval wetland port beside calm brackish channels lined with golden reeds and willow banks; a young merchant in navy wool checks weighed grain sacks and smoked eel barrels alongside a pragmatic middle-aged woman factor in a woven wool shawl and apron, a bearded shipmaster and young cooper loading pallets from a sturdy cog; misty spring gold-and-sage palette, zero text or watermarks.",
+            "paragraph_range": "p1-p7"
+        },
+        {
+            "asset_src": "images/p2_04_kodeck_rainforest_slips.jpg",
+            "title": "Seasoned Knees Under Cedar Rain",
+            "location": "Kodeck (#125), Sasburgia \u2014 temperate rainforest port (98.2\u00b0 E, sea 198.8)",
+            "characters": [
+                "Georg Stromberg",
+                "Captain Hendrik",
+                "Toby",
+                "Dietmar"
+            ],
+            "summary": "Sailing east along the southern shore under rainforest mist to Kodeck, Georg rejects cheaper green oak and buys properly seasoned curved knees from timberwright Dietmar for *Silver Gull*'s ballast and trade sample.",
+            "beats": [
+                "Warm coastal mist and tall temperate rainforest conifers frame Kodeck's slipways (pop 8,188, `Net_Food: +35, Net_Gold: +10`).",
+                "Master timberwright Dietmar shows Georg why impatient buyers from Opel ruin hulls with unseasoned green timber hauled off slick slopes.",
+                "Toby taps out the dry chime of seasoned curved hull-knees stacked under cedar eaves; Georg buys a measured deck lot plus a spare oak billet.",
+                "Before casting off toward Hauheterswe, Dietmar mentions a sister coastal coaster sailing soon behind them carrying duplicate Sasburgian shipping slips."
+            ],
+            "image_brief": "Painterly maritime medieval-fantasy oil illustration of a sheltered rainy cove framed by towering mossy temperate-rainforest evergreens and cedar-shingled boat sheds; beneath overhanging eaves warm lanterns light a bearded timberwright showing curved seasoned oak hull-knees to a young merchant in a rain-damp navy wool doublet and a young cooper tapping wood with a mallet; glistening teal water and warm golden timber tones, zero text or watermarks.",
+            "paragraph_range": "p1-p8"
+        },
+        {
+            "asset_src": "images/p2_05_hauheterswe_customs_boom.jpg",
+            "title": "Timber Chain and Garrison Banners",
+            "location": "Hauheterswe (#38), Sasburgia \u2014 wetland frontier port (130.4\u00b0 SE, sea 85.6)",
+            "characters": [
+                "Georg Stromberg",
+                "Captain Hendrik",
+                "Toby",
+                "Captain Albrecht"
+            ],
+            "summary": "Arriving at Sasburgia's second-largest port (pop 20,422), *Silver Gull* meets the floating timber boom and inland garrison pickets of the 2nd (Hauheterswe) Regiment watching the Cielumnian border.",
+            "beats": [
+                "Approaching Hauheterswe across flat wetland shoals, the crew hears horn signals from the inland watch of the 2nd (Hauheterswe) Regiment (707 troops).",
+                "A heavy iron-bound floating timber boom closes the outer channel until harbor pilots inspect Sasburgian crests and manifest seals.",
+                "Garrison officer Captain Albrecht boards suspiciously, noting that no merchant hull without escort has asked clearance for Marnorum since 1641.",
+                "Georg refuses to flash Opel guild favors or bribery coin, asking strictly for the published frontier customs inspection."
+            ],
+            "image_brief": "Painterly maritime medieval-fantasy oil illustration of a bustling medieval wetland frontier port guarded by a heavy timber harbor boom and distant low rampart watchtowers flying muted purple-and-gold banners; a stern uniformed garrison captain with short spear stands on the rain-slick plank walkway facing a calm young merchant in navy wool offering a brass-clasped ledger satchel while a bearded shipmaster watches beside furled sails; dramatic amber-grey overcast daylight, zero text or watermarks.",
+            "paragraph_range": "p1-p8"
+        },
+        {
+            "asset_src": "images/p2_06_open_hold_inspection.jpg",
+            "title": "Every Barrel Unlatched",
+            "location": "Hauheterswe (#38), Sasburgia \u2014 customs quay & open cargo hold",
+            "characters": [
+                "Georg Stromberg",
+                "Captain Hendrik",
+                "Toby",
+                "Captain Albrecht"
+            ],
+            "summary": "Georg invites Captain Albrecht's quartermaster to inspect every single hatch, stave, and crate down to the bilge, winning a genuine wax-sealed 14-day transit pass and quiet frontier respect.",
+            "beats": [
+                "Toby pries open the sample pitch casks, grain sacks, Tieben salt barrels, and Kodeck curved oak knees in plain daylight on Hauheterswe's plank quay.",
+                "No concealed iron blades, crossbow bolts, or contraband bronze sit beneath the floorboards\u2014only clean cargo weighed to the half-pound.",
+                "Captain Albrecht softens slightly, stamping a clean Sasburgian 14-day transit pass keyed to *Silver Gull*'s hull mark and leaving a copy in the port book.",
+                "As evening fog rolls off the wetlands, Albrecht warns Georg that Marnorum's Roman/Naval harbor court keeps twice the troops on its walls."
+            ],
+            "image_brief": "Painterly maritime medieval-fantasy oil illustration on a wide weathered oak customs pier at dusk; cargo hatches lie open beside neatly arranged barrels of white salt, dark pine pitch, grain sacks, and curved oak timbers as a uniformed officer stamps red wax onto a folded parchment pass beside a lantern held by a composed young merchant in navy wool and a cheerful cooper resting a pry-bar on his shoulder; warm lantern glow reflecting off twilight wetland water, zero text or watermarks.",
+            "paragraph_range": "p9-p15"
+        },
+        {
+            "asset_src": "images/p2_07_border_strait_fog.jpg",
+            "title": "Lanterns Without Pennants",
+            "location": "Open water between Hauheterswe (#38) and Marnorum (#239) (90.9\u00b0 E, sea 64.3)",
+            "characters": [
+                "Georg Stromberg",
+                "Captain Hendrik",
+                "Toby"
+            ],
+            "summary": "On the tense 64.3-unit eastern crossing from Sasburgia into Cielumnian waters, a drifting coastal mist brings a silent oar-driven Cielumnian patrol bireme alongside *Silver Gull*.",
+            "beats": [
+                "Sailing straight east (`90.9\u00b0 E`), morning fog hides both shores across the short frontier water gap.",
+                "Hendrik dims unnecessary deck braziers, keeps a single white trade lantern hoisted high, and orders all gaffs laid flat on deck.",
+                "A low Roman-styled Cielumnian patrol bireme slips silently out of the haze with oar-blades feathered and shield-rack visible along the gunwale.",
+                "Georg steps to the rail alone in plain navy wool, holding up the open-ledger trade flag and speaking honest freight figures rather than loud boasts."
+            ],
+            "image_brief": "Painterly maritime medieval-fantasy oil illustration of two ships meeting carefully in luminous silver-grey morning sea fog; a stout broad-beamed wooden merchant cog flying a plain pale linen trade banner with a single warm white lantern hoisted faces a sleek low-slung Roman-style coastal patrol galley with oars resting quiet and warm bronze fittings glinting faintly; a clean-shaven young merchant stands calmly at the cog's rail raising an open hand, tense yet peaceful mood, zero text or watermarks.",
+            "paragraph_range": "p1-p7"
+        },
+        {
+            "asset_src": "images/p2_08_marnorum_harbor_court.jpg",
+            "title": "Stone Quays and Roman Bronze",
+            "location": "Marnorum (#239), Cielumnian Confederation \u2014 temperate rainforest naval port",
+            "characters": [
+                "Georg Stromberg",
+                "Captain Hendrik",
+                "Toby",
+                "Livia Cassia"
+            ],
+            "summary": "Entering Marnorum's fortified stone harbor (pop 22,627, 1,676 soldiers, 1,676 craftsmen), Georg faces sharp-eyed Port Quaestor Livia Cassia, who needs ship-oak and silver credit for Rodutum (#141) without inviting Sasburgian leverage.",
+            "beats": [
+                "Terraced stone quays, tiled roofs, and steep rainforest hills distinguish Roman/Naval Marnorum sharply from brick-gabled Opel.",
+                "Georg counts uniformed harbor patrols (1,676 soldiers in 2 quartiers) working beside active ropewalks and smithies (1,676 craftsmen).",
+                "Port Quaestor Livia Cassia conducts the hearing with dry legal poise, probing why a Sasburgian guild factor would risk crossing under `Suspicion`.",
+                "Her quiet margin note betrays real economic strain: inland Rodutum (#141) relies on Marnorum's `Net_Gold: 5` remittance credit (`dist 54.68`) to balance its deficit."
+            ],
+            "image_brief": "Painterly maritime medieval-fantasy oil illustration of a grand sun-broken coastal Roman-inspired harbor court backed by misty dark-green temperate rainforest hills and stone arcades; terracotta roofs, bronze mooring bollards, and disciplined guards frame a poised dark-haired woman magistrate in a muted saffron-and-ivory woolen toga-cloak seated behind a marble-topped clerk's table, speaking keenly with a young northern merchant in navy wool holding a brass-clasped satchel; crisp sea daylight with warm bronze accents, zero text or watermarks.",
+            "paragraph_range": "p1-p6"
+        },
+        {
+            "asset_src": "images/p2_09_forged_tariff_claim.jpg",
+            "title": "A Seal Too Clean for Salt Air",
+            "location": "Marnorum (#239), Cielumnian Confederation \u2014 harbor bond warehouse",
+            "characters": [
+                "Georg Stromberg",
+                "Vane's factor",
+                "Livia Cassia",
+                "Toby"
+            ],
+            "summary": "Konrad Vane's dispatched factor abruptly files a sealed claim alleging Georg breached a Hauheterswe military injunction, impounding *Silver Gull*'s timber lot unless Georg buys proof inside three days.",
+            "beats": [
+                "Before Livia Cassia seals an honest dockside trial, Vane's sleek factor lays down a ribboned parchment supposedly stamped by Hauheterswe's garrison.",
+                "The document accuses *Silver Gull* of carrying unauthorized oak knees and bypassing wartime export tolls\u2014threatening confiscation and lasting disgrace.",
+                "Georg inspects the wax and recognizes its crisp pale edge: copied carelessly from old stationery, lacking Captain Albrecht's wet-dock counter-mark.",
+                "Rather than shouting accusation, Georg offers his ship as bond while Livia grants seventy-two hours to fetch corroborating Sasburgian witness papers."
+            ],
+            "image_brief": "Painterly maritime medieval-fantasy oil illustration inside a high-ceilinged stone bond warehouse with shafting afternoon light and stacked amphorae and timber beams; a young northern merchant leans calmly over a clerk's desk examining a suspiciously bright red wax seal on a ribboned parchment while a smug rival factor in an emerald-trimmed cloak stands opposite and a composed Roman-styled magistrate raises a hand ordering stillness; taut atmospheric gold-and-slate palette, zero text or watermarks.",
+            "paragraph_range": "p7-p13"
+        },
+        {
+            "asset_src": "images/p2_10_drurinetia_quiet_cove.jpg",
+            "title": "Where Ships Hide From the Storm",
+            "location": "Drurinetia (#57), Cielumnian Confederation \u2014 eastern deciduous naval cove (74.1\u00b0 ENE, sea 133.1)",
+            "characters": [
+                "Georg Stromberg",
+                "Captain Hendrik",
+                "Toby",
+                "Marcus Verus"
+            ],
+            "summary": "Bound by Marnorum's clock, *Silver Gull* sails east-northeast (`74.1\u00b0 ENE`, sea `133.1`) under light escort guard to tiny ungarrisoned Drurinetia (pop 3,200), finding the rain-delayed Kodeck coaster carrying Dietmar's genuine duplicate manifest.",
+            "beats": [
+                "Sailing past terraced deciduous woods east-northeast of Marnorum, *Silver Gull* enters Drurinetia\u2014a quiet working cove of 3,200 souls with zero garrison.",
+                "Retired shipwright Marcus Verus welcomes both Sasburgian and Cielumnian hands beside his dry-dock kiln, insisting storms care nothing for flags.",
+                "Sheltered behind Drurinetia's breakwater lies the storm-delayed Kodeck coaster carrying Dietmar's authentic signed tally and Hauheterswe harbor log copy.",
+                "Verus lends a spare waterproof copper dispatch tube and marks the quick return currents before a southern blow gathers over open water."
+            ],
+            "image_brief": "Painterly maritime medieval-fantasy oil illustration of a peaceful small Roman-influenced fishing and boatbuilding cove tucked beneath golden-green deciduous forest cliffs; an elderly weathered shipwright with warm silver stubble welcomes a young northern merchant and young cooper beside a moored storm-weathered wooden coaster with stacked oak timber planks under clearing teal skies; quiet human warmth, zero text or watermarks.",
+            "paragraph_range": "p1-p6"
+        },
+        {
+            "asset_src": "images/p2_11_gale_off_eastern_cape.jpg",
+            "title": "Two Hours Lost for Three Lives",
+            "location": "Open water between Drurinetia (#57) and Marnorum (#239) (254.1\u00b0 WSW, sea 133.1)",
+            "characters": [
+                "Georg Stromberg",
+                "Captain Hendrik",
+                "Toby"
+            ],
+            "summary": "Racing west-southwest back toward Marnorum's deadline through a sudden southern rain-squall, Georg halts the run to pull three capsized Cielumnian fishermen aboard\u2014risking his own trial clock.",
+            "beats": [
+                "Dark clouds pile off the southern horizon as *Silver Gull* beats west-southwest toward Marnorum with the verified dispatch tube locked safe in oilskin.",
+                "Midway back, Toby spots a broken lantern bobbing beside a swamped Cielumnian net-skiff clinging to two drifting oars.",
+                "Turning down-wind costs precious daylight against Livia Cassia's bond deadline, yet Georg remembers Lofenheim and orders Hendrik to heave to.",
+                "Crew and cooper haul three shivering fishermen safely onto *Silver Gull*'s waist deck, wrapping them in dry wool before clawing onward into Marnorum's bay."
+            ],
+            "image_brief": "Painterly maritime medieval-fantasy oil illustration of a heroic daytime maritime rescue on white-crested slate-blue waves under scudding storm clouds; sailors and a determined young merchant in soaked navy wool reach down with coiled hemp lines from a stout wooden cog to haul three thankful fishermen from a swamped wooden skiff, warm deck lantern glowing softly against crisp silver spray; child-safe heroic adventure framing, zero text or watermarks.",
+            "paragraph_range": "p1-p7"
+        },
+        {
+            "asset_src": "images/p2_12_truth_in_the_forum.jpg",
+            "title": "Wax Tested by Salt and Water",
+            "location": "Marnorum (#239), Cielumnian Confederation \u2014 waterfront forum & customs steps",
+            "characters": [
+                "Georg Stromberg",
+                "Livia Cassia",
+                "Vane's factor",
+                "Captain Hendrik",
+                "Toby"
+            ],
+            "summary": "Entering Marnorum soaked just before sunset with both the rescued fishermen and the genuine Hauheterswe-stamped duplicate log, Georg breaks Vane's forgery cleanly and signs a cautious bilateral oak-and-salt exchange.",
+            "beats": [
+                "The harbor watch recognizes the rescued fishermen immediately as kin of Marnorum's own net-guild, shifting the courtyard mood before a single word is read.",
+                "Georg lays Captain Albrecht's wet-dock counter-mark and Dietmar's Kodeck duplicate beside Vane's dry forged seal; even rival clerks confirm the mismatch.",
+                "Vane's factor retreats under fine and formal banishment from Cielumnian quays, while Livia Cassia refuses triumphalist speeches in favor of durable terms.",
+                "They seal a modest recurring bilateral exchange\u2014Kodeck oak, Tieben salt, and pitch for Cielumnian bronze fittings and clear ledger credit supporting Rodutum (`#141`)."
+            ],
+            "image_brief": "Painterly maritime medieval-fantasy oil illustration on sunlit stone harbor steps backed by warm terracotta arches at golden hour; a calm Roman-styled magistrate examines two parchment seals side-by-side while grateful fishermen stand respectfully behind a wet, steady young northern merchant in navy wool, flanked by a proud bearded shipmaster and smiling young cooper; rich golden light and deep sea-blue shadows, zero text or watermarks.",
+            "paragraph_range": "p1-p7"
+        },
+        {
+            "asset_src": "images/p2_13_hauheterswe_return_parley.jpg",
+            "title": "Two Copies of One Honest Book",
+            "location": "Hauheterswe (#38), Sasburgia \u2014 frontier quay & boom gate (270.9\u00b0 W, sea 64.3)",
+            "characters": [
+                "Georg Stromberg",
+                "Captain Albrecht",
+                "Livia Cassia's clerk",
+                "Captain Hendrik"
+            ],
+            "summary": "Returning west across the border gap with a Cielumnian customs clerk as witness, Georg sets matching signed manifests on Captain Albrecht's desk\u2014replacing post-war silence with a verifiable port-to-port check.",
+            "beats": [
+                "Hauheterswe's floating timber boom parts swiftly when *Silver Gull* displays both Sasburgian and Marnorum return flags side by side.",
+                "Captain Albrecht verifies the forged seal report coldly, logging an arrest notice for Vane's contraband paper-drawer back in Opel.",
+                "Georg proposes a simple twin-folio ledger shared between Hauheterswe and Marnorum so every legitimate hull carries identical wet-dock marks.",
+                "Even before higher courts lift official `Suspicion`, two busy ports now possess a calm, practical channel to keep peace profitable."
+            ],
+            "image_brief": "Painterly maritime medieval-fantasy oil illustration of a quiet frontier meeting inside a lantern-lit timber customs house overlooking calm twilight wetland channels; a stern Sasburgian garrison officer and a neat Cielumnian clerk sit across an oak table signing twin open ledger books while a young merchant in navy wool stands calmly beside them; warm amber-and-slate palette symbolizing fragile reconciliation, zero text or watermarks.",
+            "paragraph_range": "p8-p13"
+        },
+        {
+            "asset_src": "images/p2_14_kodeck_and_pforzheim_reckoning.jpg",
+            "title": "Dividends Along the Rain Coast",
+            "location": "Kodeck (#125) & Pforzheim (#199), Sasburgia \u2014 southern coastal slipways",
+            "characters": [
+                "Georg Stromberg",
+                "Dietmar",
+                "Klara Brenner",
+                "Toby"
+            ],
+            "summary": "Stopping homeward along the southern coast, Georg pays Dietmar and Klara Brenner their promised share of Marnorum's honest margin in bronze fittings and stamped credit\u2014spreading the charter's trust through working ports.",
+            "beats": [
+                "At Kodeck's rainforest slips, Dietmar laughs aloud when Toby rolls out genuine Cielumnian bronze spikes and fitting rings purchased cleanly without middlemen.",
+                "Further west at Pforzheim's wetland basin, Klara Brenner receives her grain-and-eel dividend plus advance orders for the autumn southern sail.",
+                "Both port factors sign as co-guarantors on Georg's regional dispatch sheet, strengthening Sasburgia's coastal network from the harbor floor upward.",
+                "With fresh breeze pushing north around the western cape, *Silver Gull* turns homeward toward Opel."
+            ],
+            "image_brief": "Painterly maritime medieval-fantasy oil illustration of warm sunlit timber dockside crates overflowing with gleaming coiled bronze fittings, neatly bound sails, and oak planks at a lush green coastal wharf; a smiling young merchant in navy wool shakes hands with a bearded rainforest timberwright as a young cooper checks tallies beside a pragmatic woman factor; cheerful golden daylight and clear coastal blues, zero text or watermarks.",
+            "paragraph_range": "p1-p6"
+        },
+        {
+            "asset_src": "images/p2_15_opel_council_charter.jpg",
+            "title": "A Quiet Seal on the Southern Chart",
+            "location": "Opel (#12), Sasburgia \u2014 capital stone mole & Guildhall steps",
+            "characters": [
+                "Georg Stromberg",
+                "Heinrich Stromberg",
+                "Clara Stromberg",
+                "Bram",
+                "Toby",
+                "Captain Hendrik",
+                "Konrad Vane"
+            ],
+            "summary": "Home at Opel, Georg presents matching wet-dock ledgers before the Guildhall; Konrad Vane's armed monopoly collapses without a shot fired, and the Stromberg house carries the first post-1641 bilateral charter open to every honest Sasburgian hull.",
+            "beats": [
+                "*Silver Gull* eases back beside Opel's stone mole beneath late afternoon sun, her hull low with bronze hardware, verified ledgers, and zero battle scars.",
+                "Bram catches the bow-line cleanly and spots the brass-tipped bronze rings tucked neatly into Toby's cooper pouch.",
+                "Before the full Guildhall, Konrad Vane falls silent as Captain Albrecht's seal report and Marnorum's matching ledger speak plainly for themselves.",
+                "Georg refuses to claim exclusive monopoly over the southern lane, opening the Marnorum charter terms to any Sasburgian master who keeps honest books\u2014fulfilling his father's quiet pride."
+            ],
+            "image_brief": "Painterly Germanic medieval-fantasy maritime oil book-plate of a triumphant yet understated golden afternoon homecoming at Opel's brick-gabled stone mole; a young merchant in navy wool stands beside his proud silver-bearded father and warm mother on sunlit cobblestones holding open twin-stamped ledgers as coopers, dockworkers, and captains gather calmly beneath fluttering pale trade banners and drifting gulls; uplifting ochre, navy, and bronze palette, zero text or watermarks.",
+            "paragraph_range": "p7-p14"
+        }
+    ]
+}

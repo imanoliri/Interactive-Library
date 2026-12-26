@@ -38,6 +38,7 @@ class KdpPublisherTests(unittest.TestCase):
                 "winter-of-wolves",
                 "clash-under-the-mountain",
                 "land-of-chivalry",
+                "the-patrician-ii",
             },
         )
 
@@ -66,6 +67,13 @@ class KdpPublisherTests(unittest.TestCase):
         self.assertIn("intro_production_note_stripped", {w["code"] for w in loc["warnings"]})
         self.assertIn("series_sequencing", {b["code"] for b in loc["blockers"]})
         self.assertIn("owner_ai_disclosure", {b["code"] for b in loc["blockers"]})
+
+        # The Patrician II passes all technical KDP checks (10 chapters, 15 alt-tagged plates)
+        tp2 = by_id["the-patrician-ii"]
+        self.assertEqual(tp2["readiness"], "dry_run_ready_owner_gates_pending")
+        self.assertEqual(tp2["chapters"], 10)
+        self.assertEqual(tp2["images"]["total_images"], 15)
+        self.assertEqual(tp2["images"]["images_with_alt"], 15)
 
     def test_deterministic_epub_packaging_matches_committed_manifest(self) -> None:
         committed = json.loads(DRY_RUN_MANIFEST_PATH.read_text(encoding="utf-8"))

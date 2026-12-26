@@ -1,0 +1,43 @@
+{
+  "id": "the-patrician-ii",
+  "type": "story",
+  "universe_id": "montreia",
+  "series_id": "the-patrician",
+  "name": "The Patrician II: The Marnorum Charter",
+  "status": "accepted",
+  "protagonist": "georg-stromberg",
+  "chapter_count": 10,
+  "passage_count": 15,
+  "reader_source": "books/The_Patrician_II/story_by_chapters.json",
+  "normalized_data": [
+    "chapters.json",
+    "summary.json",
+    "timeline.json",
+    "continuity.json",
+    "production.json"
+  ],
+  "major_entities": [
+    "georg-stromberg",
+    "heinrich-stromberg",
+    "clara-stromberg",
+    "toby",
+    "bram",
+    "captain-hendrik",
+    "konrad-vane",
+    "klara-brenner",
+    "dietmar",
+    "captain-albrecht",
+    "magistrate-livia",
+    "varus",
+    "elder-nicias"
+  ],
+  "major_locations": [
+    "opel",
+    "pforzheim",
+    "kodeck",
+    "hauheterswe",
+    "marnorum",
+    "drurinetia"
+  ],
+  "core_arc": "Six months after Book I, Georg Stromberg steers Silver Gull unarmed past Pforzheim, Kodeck, and the Hauheterswe garrison boom into post-war Roman Marnorum—and east to quiet Drurinetia—proving transparent ledgers and courageous seamanship outlast suspicion and forged injunctions."
+}

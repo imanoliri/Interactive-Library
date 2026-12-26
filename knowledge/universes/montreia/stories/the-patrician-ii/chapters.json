@@ -1,0 +1,172 @@
+{
+  "story_id": "the-patrician-ii",
+  "chapter_count": 10,
+  "passage_count": 15,
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Chapter 1: Spring Timber & the Southern Inquiry",
+      "passages": [
+        {
+          "slug": "p2_01_opel_spring_quay",
+          "title": "Fresh Oak on the Wet Mole",
+          "location": "Opel (#12), Sasburgia — capital stone mole & Stromberg counting house",
+          "summary": "Six months after Book I's homecoming, *Silver Gull* takes Lofenheim-cured winter hull-oak on Opel's wet quay when a coastal dispatch brings a cautious inquiry from Marnorum's harbor court.",
+          "image": "images/p2_01_opel_spring_quay.jpg"
+        },
+        {
+          "slug": "p2_02_guildhall_tariff_debate",
+          "title": "Escorts or Open Ledgers",
+          "location": "Opel (#12), Sasburgia — Guildhall chamber overlooking the capital quay",
+          "summary": "At Opel's Guildhall, Konrad Vane lobbies for an armed escort monopoly through Hauheterswe, while Georg argues that one plain merchant hull carrying honest cargo earns safer passage than cannon.",
+          "image": "images/p2_02_guildhall_tariff_debate.jpg"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Chapter 2: Down the Western Cape to Pforzheim",
+      "passages": [
+        {
+          "slug": "p2_03_pforzheim_wetland_wharves",
+          "title": "Grain Barges in the Wetland Channels",
+          "location": "Pforzheim (#199), Sasburgia — wetland coastal port (187.2° S, sea 311.4)",
+          "summary": "Rounding Sasburgia's western cape through open sea (311.4 water units), *Silver Gull* calls at wetland port Pforzheim to trade Opel salt and nails for smoked wetland eels and dry grain from Klara Brenner.",
+          "image": "images/p2_03_pforzheim_wetland_wharves.jpg"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Chapter 3: Rainforest Shipways at Kodeck",
+      "passages": [
+        {
+          "slug": "p2_04_kodeck_rainforest_slips",
+          "title": "Seasoned Knees Under Cedar Rain",
+          "location": "Kodeck (#125), Sasburgia — temperate rainforest port (98.2° E, sea 198.8)",
+          "summary": "Sailing east along the southern shore under rainforest mist to Kodeck, Georg rejects cheaper green oak and buys properly seasoned curved knees from timberwright Dietmar for *Silver Gull*'s ballast and trade sample.",
+          "image": "images/p2_04_kodeck_rainforest_slips.jpg"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Chapter 4: The Boom at Hauheterswe",
+      "passages": [
+        {
+          "slug": "p2_05_hauheterswe_customs_boom",
+          "title": "Timber Chain and Garrison Banners",
+          "location": "Hauheterswe (#38), Sasburgia — wetland frontier port (130.4° SE, sea 85.6)",
+          "summary": "Arriving at Sasburgia's second-largest port (pop 20,422), *Silver Gull* meets the floating timber boom and inland garrison pickets of the 2nd (Hauheterswe) Regiment watching the Cielumnian border.",
+          "image": "images/p2_05_hauheterswe_customs_boom.jpg"
+        },
+        {
+          "slug": "p2_06_open_hold_inspection",
+          "title": "Every Barrel Unlatched",
+          "location": "Hauheterswe (#38), Sasburgia — customs quay & open cargo hold",
+          "summary": "Georg invites Captain Albrecht's quartermaster to inspect every single hatch, stave, and crate down to the bilge, winning a genuine wax-sealed 14-day transit pass and quiet frontier respect.",
+          "image": "images/p2_06_open_hold_inspection.jpg"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Chapter 5: Sixty-Four Units Across the Line",
+      "passages": [
+        {
+          "slug": "p2_07_border_strait_fog",
+          "title": "Lanterns Without Pennants",
+          "location": "Open water between Hauheterswe (#38) and Marnorum (#239) (90.9° E, sea 64.3)",
+          "summary": "On the tense 64.3-unit eastern crossing from Sasburgia into Cielumnian waters, a drifting coastal mist brings a silent oar-driven Cielumnian patrol bireme alongside *Silver Gull*.",
+          "image": "images/p2_07_border_strait_fog.jpg"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Chapter 6: The Harbor Court of Marnorum",
+      "passages": [
+        {
+          "slug": "p2_08_marnorum_harbor_court",
+          "title": "Stone Quays and Roman Bronze",
+          "location": "Marnorum (#239), Cielumnian Confederation — temperate rainforest naval port",
+          "summary": "Entering Marnorum's fortified stone harbor (pop 22,627, 1,676 soldiers, 1,676 craftsmen), Georg faces sharp-eyed Port Quaestor Livia Cassia, who needs ship-oak and silver credit for Rodutum (#141) without inviting Sasburgian leverage.",
+          "image": "images/p2_08_marnorum_harbor_court.jpg"
+        },
+        {
+          "slug": "p2_09_forged_tariff_claim",
+          "title": "A Seal Too Clean for Salt Air",
+          "location": "Marnorum (#239), Cielumnian Confederation — harbor bond warehouse",
+          "summary": "Konrad Vane's dispatched factor abruptly files a sealed claim alleging Georg breached a Hauheterswe military injunction, impounding *Silver Gull*'s timber lot unless Georg buys proof inside three days.",
+          "image": "images/p2_09_forged_tariff_claim.jpg"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Chapter 7: The Quiet Cove at Drurinetia",
+      "passages": [
+        {
+          "slug": "p2_10_drurinetia_quiet_cove",
+          "title": "Where Ships Hide From the Storm",
+          "location": "Drurinetia (#57), Cielumnian Confederation — eastern deciduous naval cove (74.1° ENE, sea 133.1)",
+          "summary": "Bound by Marnorum's clock, *Silver Gull* sails east-northeast (`74.1° ENE`, sea `133.1`) under light escort guard to tiny ungarrisoned Drurinetia (pop 3,200), finding the rain-delayed Kodeck coaster carrying Dietmar's genuine duplicate manifest.",
+          "image": "images/p2_10_drurinetia_quiet_cove.jpg"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Chapter 8: White Water Off the Eastern Cape",
+      "passages": [
+        {
+          "slug": "p2_11_gale_off_eastern_cape",
+          "title": "Two Hours Lost for Three Lives",
+          "location": "Open water between Drurinetia (#57) and Marnorum (#239) (254.1° WSW, sea 133.1)",
+          "summary": "Racing west-southwest back toward Marnorum's deadline through a sudden southern rain-squall, Georg halts the run to pull three capsized Cielumnian fishermen aboard—risking his own trial clock.",
+          "image": "images/p2_11_gale_off_eastern_cape.jpg"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Chapter 9: Truth in the Harbor Forum",
+      "passages": [
+        {
+          "slug": "p2_12_truth_in_the_forum",
+          "title": "Wax Tested by Salt and Water",
+          "location": "Marnorum (#239), Cielumnian Confederation — waterfront forum & customs steps",
+          "summary": "Entering Marnorum soaked just before sunset with both the rescued fishermen and the genuine Hauheterswe-stamped duplicate log, Georg breaks Vane's forgery cleanly and signs a cautious bilateral oak-and-salt exchange.",
+          "image": "images/p2_12_truth_in_the_forum.jpg"
+        },
+        {
+          "slug": "p2_13_hauheterswe_return_parley",
+          "title": "Two Copies of One Honest Book",
+          "location": "Hauheterswe (#38), Sasburgia — frontier quay & boom gate (270.9° W, sea 64.3)",
+          "summary": "Returning west across the border gap with a Cielumnian customs clerk as witness, Georg sets matching signed manifests on Captain Albrecht's desk—replacing post-war silence with a verifiable port-to-port check.",
+          "image": "images/p2_13_hauheterswe_return_parley.jpg"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Chapter 10: The Marnorum Charter",
+      "passages": [
+        {
+          "slug": "p2_14_kodeck_and_pforzheim_reckoning",
+          "title": "Dividends Along the Rain Coast",
+          "location": "Kodeck (#125) & Pforzheim (#199), Sasburgia — southern coastal slipways",
+          "summary": "Stopping homeward along the southern coast, Georg pays Dietmar and Klara Brenner their promised share of Marnorum's honest margin in bronze fittings and stamped credit—spreading the charter's trust through working ports.",
+          "image": "images/p2_14_kodeck_and_pforzheim_reckoning.jpg"
+        },
+        {
+          "slug": "p2_15_opel_council_charter",
+          "title": "A Quiet Seal on the Southern Chart",
+          "location": "Opel (#12), Sasburgia — capital stone mole & Guildhall steps",
+          "summary": "Home at Opel, Georg presents matching wet-dock ledgers before the Guildhall; Konrad Vane's armed monopoly collapses without a shot fired, and the Stromberg house carries the first post-1641 bilateral charter open to every honest Sasburgian hull.",
+          "image": "images/p2_15_opel_council_charter.jpg"
+        }
+      ]
+    }
+  ]
+}

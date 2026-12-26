@@ -1,0 +1,95 @@
+{
+  "story_id": "the-patrician-ii",
+  "events": [
+    {
+      "order": 1,
+      "passage": "p2_01_opel_spring_quay",
+      "place": "opel",
+      "summary": "Spring refit six months after Book I; wax-sealed inquiry arrives from Marnorum."
+    },
+    {
+      "order": 2,
+      "passage": "p2_02_guildhall_tariff_debate",
+      "place": "opel",
+      "summary": "Guildhall rejects Vane's armed convoy monopoly; Georg receives single-vessel charter."
+    },
+    {
+      "order": 3,
+      "passage": "p2_03_pforzheim_wetland_wharves",
+      "place": "pforzheim",
+      "summary": "311.4 sea units south; grain and smoked eels traded with Klara Brenner."
+    },
+    {
+      "order": 4,
+      "passage": "p2_04_kodeck_rainforest_slips",
+      "place": "kodeck",
+      "summary": "198.8 sea units east; four-winter seasoned oak knees bought from Dietmar."
+    },
+    {
+      "order": 5,
+      "passage": "p2_05_hauheterswe_customs_boom",
+      "place": "hauheterswe",
+      "summary": "85.6 sea units SE; unarmed Silver Gull halts at timber boom under 2nd Regiment watch."
+    },
+    {
+      "order": 6,
+      "passage": "p2_06_open_hold_inspection",
+      "place": "hauheterswe",
+      "summary": "Captain Albrecht inspects every barrel and stamps open-hatch customs pass."
+    },
+    {
+      "order": 7,
+      "passage": "p2_07_border_strait_fog",
+      "place": "hauheterswe",
+      "summary": "Fog meeting with quiet Roman patrol bireme across the 64.3-unit strait."
+    },
+    {
+      "order": 8,
+      "passage": "p2_08_marnorum_harbor_court",
+      "place": "marnorum",
+      "summary": "Magistrate Livia receives cargo and opens harbor-court hearing."
+    },
+    {
+      "order": 9,
+      "passage": "p2_09_forged_tariff_claim",
+      "place": "marnorum",
+      "summary": "Vane's factor presents forged crimson seal without wet-dock notch; gull signet held as bond."
+    },
+    {
+      "order": 10,
+      "passage": "p2_10_drurinetia_quiet_cove",
+      "place": "drurinetia",
+      "summary": "133.1 sea units ENE; Elder Nicias shelters coastal coaster bearing authentic twin log copy."
+    },
+    {
+      "order": 11,
+      "passage": "p2_11_gale_off_eastern_cape",
+      "place": "drurinetia",
+      "summary": "Daytime gale rescue saves three fishermen before returning toward Marnorum."
+    },
+    {
+      "order": 12,
+      "passage": "p2_12_truth_in_the_forum",
+      "place": "marnorum",
+      "summary": "Twin seals compared on forum steps; forged claim overturned and gull signet returned."
+    },
+    {
+      "order": 13,
+      "passage": "p2_13_hauheterswe_return_parley",
+      "place": "hauheterswe",
+      "summary": "Albrecht and Cielumnian clerk sign matched twin-folio customs ledgers."
+    },
+    {
+      "order": 14,
+      "passage": "p2_14_kodeck_and_pforzheim_reckoning",
+      "place": "kodeck",
+      "summary": "Bronze fittings and dividends settled transparently at Kodeck and Pforzheim."
+    },
+    {
+      "order": 15,
+      "passage": "p2_15_opel_council_charter",
+      "place": "opel",
+      "summary": "Open-book charter sealed at Opel mole; no guild monopoly on the southern sea lane."
+    }
+  ]
+}

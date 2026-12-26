@@ -1,0 +1,141 @@
+{
+  "story_id": "the-patrician-ii",
+  "locked_numbers": {
+    "chapters": 10,
+    "passages": 15,
+    "prose_words": 5638,
+    "war_years": "1636-1641",
+    "opel_population": 27525,
+    "pforzheim_population": 11571,
+    "kodeck_population": 8188,
+    "hauheterswe_population": 20422,
+    "hauheterswe_regiment_troops": 707,
+    "marnorum_population": 22627,
+    "marnorum_soldiers": 1676,
+    "marnorum_craftsmen": 1676,
+    "drurinetia_population": 3200,
+    "drurinetia_soldiers": 0,
+    "canon_hotspots_verified": 16,
+    "canon_water_waypoints": 144,
+    "invented_place_names": 0,
+    "banned_term_hits": 0
+  },
+  "canon_routes_referenced": [
+    {
+      "from": "Rheingendorf (#318)",
+      "from_id": 318,
+      "from_name": "Rheingendorf",
+      "from_state": "Sasburgia",
+      "to": "Opel (#12)",
+      "to_id": 12,
+      "to_name": "Opel",
+      "to_state": "Sasburgia",
+      "commodity": "Net_Food",
+      "amount": 30,
+      "distance": 40.31
+    },
+    {
+      "from": "Opel (#12)",
+      "from_id": 12,
+      "from_name": "Opel",
+      "from_state": "Sasburgia",
+      "to": "Fredenmunsa (#36)",
+      "to_id": 36,
+      "to_name": "Fredenmunsa",
+      "to_state": "Sasburgia",
+      "commodity": "Net_Gold",
+      "amount": 5,
+      "distance": 93.27
+    },
+    {
+      "from": "Opel (#12)",
+      "from_id": 12,
+      "from_name": "Opel",
+      "from_state": "Sasburgia",
+      "to": "Hinzenburg (#123)",
+      "to_id": 123,
+      "to_name": "Hinzenburg",
+      "to_state": "Sasburgia",
+      "commodity": "Net_Gold",
+      "amount": 5,
+      "distance": 45.18
+    },
+    {
+      "from": "Marnorum (#239)",
+      "from_id": 239,
+      "from_name": "Marnorum",
+      "from_state": "Cielumnia",
+      "to": "Rodutum (#141)",
+      "to_id": 141,
+      "to_name": "Rodutum",
+      "to_state": "Cielumnia",
+      "commodity": "Net_Gold",
+      "amount": 5,
+      "distance": 54.68
+    },
+    {
+      "from": "Apinium (#179)",
+      "from_id": 179,
+      "from_name": "Apinium",
+      "from_state": "Cielumnia",
+      "to": "Supinorum (#172)",
+      "to_id": 172,
+      "to_name": "Supinorum",
+      "to_state": "Cielumnia",
+      "commodity": "Net_Gold",
+      "amount": 5,
+      "distance": 34.7
+    },
+    {
+      "from": "Opel (#12)",
+      "from_id": 12,
+      "from_name": "Opel",
+      "from_state": "Sasburgia",
+      "to": "Schutwan (#175)",
+      "to_id": 175,
+      "to_name": "Schutwan",
+      "to_state": "Sasburgia",
+      "commodity": "Net_Gold",
+      "amount": 5,
+      "distance": 66.89
+    },
+    {
+      "from": "Opel (#12)",
+      "from_id": 12,
+      "from_name": "Opel",
+      "from_state": "Sasburgia",
+      "to": "Adefidshahr (#237)",
+      "to_id": 237,
+      "to_name": "Adefidshahr",
+      "to_state": "Sasburgia",
+      "commodity": "Net_Gold",
+      "amount": 5,
+      "distance": 126.8
+    },
+    {
+      "from": "Pulbium (#22)",
+      "from_id": 22,
+      "from_name": "Pulbium",
+      "from_state": "Vebutegia",
+      "to": "Laylostan (#393)",
+      "to_id": 393,
+      "to_name": "Laylostan",
+      "to_state": "Cielumnia",
+      "commodity": "Net_Gold",
+      "amount": 5,
+      "distance": 94.31
+    }
+  ],
+  "cross_book_anchors": [
+    {
+      "book": "The Patrician (Book I, #51)",
+      "status": "pending-book-1-repo-integration",
+      "links": [
+        "Lofenheim winter-cured hull-oak",
+        "Tieben three-year salt pact",
+        "Asham pine pitch",
+        "Georg Stromberg's gull signet ring and Heinrich's recovery"
+      ]
+    }
+  ]
+}

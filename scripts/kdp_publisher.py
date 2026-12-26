@@ -307,20 +307,20 @@ def parse_book_source(book_dir: Path, repo_root: Path = REPO_ROOT) -> dict[str, 
     intro_paragraphs: list[str] = []
     chapters: list[dict[str, Any]] = []
     if source_kind == "markdown":
-        parsed = parse_passage_markdown(source_path)
+        parsed = parse_passage_markdown(source_path.read_text(encoding="utf-8"))
+        intro_paragraphs = list(parsed.intro_paragraphs)
         for ch in parsed.chapters:
             blocks: list[dict[str, Any]] = []
             for passage in ch.passages:
                 for para in passage.paragraphs:
                     blocks.append({"type": "p", "text": para})
-                if passage.image_src:
-                    norm_src = _normalize_img_src(book_dir, passage.image_src)
-                    blocks.append({
-                        "type": "img",
-                        "src": norm_src,
-                        "alt": passage.image_alt or passage.summary or passage.title,
-                        "caption": passage.title,
-                    })
+                norm_src = _normalize_img_src(book_dir, f"images/{passage.slug}.jpg")
+                blocks.append({
+                    "type": "img",
+                    "src": norm_src,
+                    "alt": passage.image_brief or passage.summary or passage.title,
+                    "caption": passage.title,
+                })
             chapters.append({"title": ch.title, "blocks": blocks})
     else:
         raw_html = source_path.read_text(encoding="utf-8", errors="replace")

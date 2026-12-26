@@ -1,0 +1,11 @@
+{
+  "id": "the-patrician",
+  "type": "series",
+  "universe_id": "montreia",
+  "name": "The Patrician",
+  "status": "accepted",
+  "story_ids": [
+    "the-patrician-ii"
+  ],
+  "notes": "Book I (The Patrician, #51) is approved privately and pending separate repository integration."
+}

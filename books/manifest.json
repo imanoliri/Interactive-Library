@@ -132,6 +132,28 @@
         "blurb": "The journey of young Magnus to learn all paths of magic and become the greatest wizard of all time. From the coastal Land of Water to the mysterious Mage Tower, Magnus must master the essence of the elements to face the threats of Elysia and beyond.",
         "children_order": []
       }
+    },
+    {
+      "type": "book",
+      "name": "The_Patrician_II",
+      "path": "The_Patrician_II",
+      "cover": "cover.jpg",
+      "meta": {
+        "title": "The Patrician II: The Marnorum Charter",
+        "author": "Interactive Library Studio",
+        "tags": [
+          "historical-fantasy",
+          "maritime",
+          "trade",
+          "diplomacy",
+          "montreia",
+          "sasburgia",
+          "cielumnia",
+          "sequel"
+        ],
+        "blurb": "Six months after earning the name Patrician of Opel, Georg Stromberg steers Silver Gull unarmed past Pforzheim, Kodeck, and the garrison boom at Hauheterswe toward Roman Marnorum\u2014and east to quiet Drurinetia\u2014to prove honest ledgers outlast post-war suspicion.",
+        "children_order": []
+      }
     }
   ]
 }
