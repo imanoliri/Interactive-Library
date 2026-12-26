@@ -1,0 +1,475 @@
+{
+    "schema": "interactive-library-story-beats/v1",
+    "book_slug": "Dead_City",
+    "title": "Dead City",
+    "plates": [
+        {
+            "asset_src": "images/dc2_01_cellar_arch.jpg",
+            "title": "Beneath the Cellar Arch",
+            "location": "Mason's Cellar beneath Tomas's family workshop, Guild-Alley Warrens, flat river-island Bramford",
+            "characters": [
+                "Tomas",
+                "Gareth",
+                "Marta",
+                "Ines"
+            ],
+            "summary": "In media res during the orc sack across South Breach Bridge, a burning crossbeam pins master mason Gareth inside the ground-floor workshop beneath overhanging timber eaves. Tomas braces the flat limestone cellar arch with Marta's leverage while Ines listens through a street vent-slit, pulling Gareth underground before raiders rattle the hatch.",
+            "beats": [
+                "Ram blows shake the narrow Guild-Alley Warrens after orcs smash South Breach Bridge, dropping a cracked oak beam across Gareth's left leg.",
+                "Tomas braces the Mason's Cellar limestone arch and levers the timber free while Marta rolls an oak axle-hub underneath.",
+                "Ines tracks heavy orc boots and fire-brands along the flat cobbles from the vent-slit, timing their retreat beneath the oak hatch.",
+                "Wet wool cloaks seal the cellar seams against resin smoke while an iron bar holds the hatch steady overhead."
+            ],
+            "image_brief": "Painterly RPG illustration in warm firelit tones and deep slate shadows; a ground-floor medieval workshop inside a dense flat-lane timber house where a broad-shouldered young mason braces a cracked limestone cellar arch and lifts a fallen oak rafter off his iron-gray-bearded father; a woman packs damp wool against an oak hatch while a nimble teenage girl listens at a high street vent slit. Child-safe heroic adventure framing, zero text, zero watermarks.",
+            "paragraph_range": "p1-p9"
+        },
+        {
+            "asset_src": "images/dc2_02_eaves_and_axes.jpg",
+            "title": "Eaves, Axes, and Pitch",
+            "location": "Guild-Alley Warrens overhanging eaves and attic plank-bridges, flat dawn",
+            "characters": [
+                "Tomas",
+                "Gareth",
+                "Marta",
+                "Ines"
+            ],
+            "summary": "At pale ash-white dawn, the family climbs out of the Mason's Cellar to find the main orc host gone and stragglers looting the level lanes below. Testing attic plank-bridges across the overhanging eaves, Tomas and Ines ambush two torch-bearing looters with wood-axes and burning pine-pitch from high above\u2014proving rooftops belong to the survivors in Act I.",
+            "beats": [
+                "The family emerges into flat, smoke-hazed Guild-Alley Warrens and confirms the main orc host marched back out past South Breach Bridge, leaving clumsy stragglers below.",
+                "Gareth approves Marta's willow-bark splint and flags leaning chimneys while Marta strains ash from the cistern barrel.",
+                "Tomas and Ines cross between neighboring attics using notched oak plank-bridges high above street sightlines.",
+                "In a sharp guerrilla ambush using hand-axes, falling pitch-soaked kindling, and narrow-lane confusion, they drive two stragglers off the block without risking open ground."
+            ],
+            "image_brief": "Painterly RPG illustration in pale morning ash-light across cramped flat medieval guild-alleys overshadowed by leaning three-story half-timbered overhanging eaves; a nimble teenage scout and young mason crouch along a notched attic plank-bridge linking opposite window shutters, dropping burning kindling and wielding short wood-axes above confused clumsy orc stragglers patrolling the narrow cobbled lane below. Completely flat street level, tall stone bell-tower rising far behind, zero text, zero watermarks, zero gore.",
+            "paragraph_range": "p10-p20"
+        },
+        {
+            "asset_src": "images/dc2_03_millwright_well.jpg",
+            "title": "Defense of the Millwright Well",
+            "location": "Millwright's Court \u2014 street-level closed stone patio and shared cistern well",
+            "characters": [
+                "Tomas",
+                "Gareth",
+                "Marta",
+                "Ines",
+                "Sera",
+                "Britta",
+                "Mira",
+                "Jon",
+                "Pell",
+                "Corvin"
+            ],
+            "summary": "Slipping across the level alleys into the walled patio quarter, the Mason family finds Sera, Britta with Mira and Jon, and smith's apprentice Pell defending the unbroken Millwright Well. Two orc stragglers and a deserter rush the flat archway gap until Tomas wedges a barrow across the throat, Pell swings an axe, Ines drops hearth-fire ash from the eave, and ex-sergeant Corvin clears the lane.",
+            "beats": [
+                "The family crosses into the Closed Patio Quarters through a narrow flat archway centering on the circular Millwright Well.",
+                "Orc stragglers and a desperate human deserter rush the open gate for filled oak water buckets.",
+                "Tomas jams a wheelbarrow sideways across the throat, Pell counters with a forge axe, and Ines tips burning ember-ash down from the overhanging patio roof.",
+                "Corvin arrives out of the North Bridge mist to sweep the lane clear and inspect the closed patio hinges."
+            ],
+            "image_brief": "Painterly RPG illustration in cool morning light inside a level walled medieval stone courtyard with a circular central cistern well and arched alley gates; a young carpenter wedges a heavy wooden wheelbarrow sideways across a tight gateway while a soot-smudged apprentice guards with an iron fire-hook, a healer shields a mother and two young children behind the well curb, and a grey-cloaked veteran levels an ash-pike. Child-safe heroic adventure framing, zero text, zero watermarks.",
+            "paragraph_range": "p1-p11"
+        },
+        {
+            "asset_src": "images/dc2_04_odos_bakery_patio.jpg",
+            "title": "Flour, Timber, and Truce",
+            "location": "Odo's Bakery Patio \u2014 walled street-level courtyard adjoining Millwright's Court",
+            "characters": [
+                "Odo",
+                "Marta",
+                "Gareth",
+                "Tomas",
+                "Pell",
+                "Britta",
+                "Mira",
+                "Jon"
+            ],
+            "summary": "Stubborn baker Odo keeps his walled patio bolted and refuses to open his cellar rye sacks. Without lecturing, Gareth spots a cracked brick flue threatening Odo's dome oven, Tomas and Pell brace the chimney cleanly with oak wedges, and Marta sets plain wooden bowls for Britta's children until Odo unlocks the grain himself.",
+            "beats": [
+                "Odo bars his street-level cellar door inside Odo's Bakery Patio, fearing open charity will empty Bramford's grain before frost.",
+                "Gareth ignores the quarrel and inspects Odo's cracked brick chimney flue overhanging the dome oven.",
+                "Tomas and Pell shore the masonry straight with angled oak props and hand-axed wedges without offering lectures or pity.",
+                "Marta spreads clean salt and linen beside Britta, Mira, and Jon; seeing real partnership, Odo unlocks eleven rye sacks for the patio quarter."
+            ],
+            "image_brief": "Painterly RPG illustration in crisp morning sunlight inside an enclosed flat stone patio bakery beside an adjoining courtyard wall; a stout flour-dusted baker watches thoughtfully as a carpenter and apprentice wedge angled oak shores against a cracked brick chimney while a mother and two calm children wait with wooden bowls beside linen cloths. Child-safe heroic adventure framing, zero text, zero watermarks.",
+            "paragraph_range": "p12-p22"
+        },
+        {
+            "asset_src": "images/dc2_05_north_bridge_houses.jpg",
+            "title": "Choke-Point of the Bridge-Houses",
+            "location": "North Bridge and packed timber-framed bridge-houses overhanging the River Bram",
+            "characters": [
+                "Corvin",
+                "Tomas",
+                "Pell",
+                "Odo",
+                "Ines"
+            ],
+            "summary": "When the last organized orc raider band pushes across North Bridge at dusk, defenders lure them straight into the tight tunnel between packed bridge-houses overhanging the river. Using a hinged double-wagon barrier, hand-axes, blazing pitch-brooms, and overhead fire-pots dropped by Ines from attic eaves, the survivors shatter the band and clear Act I's orc threat.",
+            "beats": [
+                "The final organized orc band marches out of the dark outer woods across North Bridge toward the flat island quarter.",
+                "Corvin, Tomas, Pell, and Odo build a hinged double-wagon choke-point inside the tight canyon formed by packed bridge-houses overhanging the north branch.",
+                "Ines relays exact counts from the bridge-house attic eaves with chalk and a shuttered lantern, preparing pitch-soaked straw and clay fire-pots above.",
+                "Springing the greased barrier together, defenders hammer the trapped vanguard with axes, blazing pitch-brooms, and rooftop fire drops until the last raiders flee off the island."
+            ],
+            "image_brief": "Painterly RPG illustration at moody twilight-blue dusk on a flat medieval stone river bridge densely packed on both sides with overhanging timber-framed bridge-houses hanging over dark swirling water; two heavy iron-rimmed wagons angled together form a hinged choke-point gate across the level bridge stones while a grey-cloaked veteran pulls the release rope, a young carpenter and stout baker wield hand-axes and blazing pine-pitch fire-brooms against retreating orc stragglers, and a nimble teenage girl drops glowing ash and shuttered lantern flashes from an upper attic window. Zero hills, zero cliffs, child-safe heroic adventure framing, zero text, zero watermarks, zero gore.",
+            "paragraph_range": "p1-p9"
+        },
+        {
+            "asset_src": "images/dc2_06_chalk_door_mill.jpg",
+            "title": "Chalk on the Mill Door",
+            "location": "Chalk-Door Mill beside the Cramped Market Square and winding Market Barge Basin",
+            "characters": [
+                "Tomas",
+                "Gareth",
+                "Marta",
+                "Odo",
+                "Sera",
+                "Corvin",
+                "Britta",
+                "Pell",
+                "Alden",
+                "Ines"
+            ],
+            "summary": "With orc stragglers driven off flat island Bramford, neighbors gather beside the Cramped Market Square and Mill-Race barge quay\u2014noting clean flat flagstones free of any hidden vault\u2014to write plain chalk rules on the Chalk-Door Mill: paired watches, shared grain tallies, removable canal footbridge planks, and rooftop tool-pegs.",
+            "beats": [
+                "Morning light crosses the Cramped Market Square and clean flat barge quay\u2014completely solid paving beside the winding Mill-Race basin, with no crypt or vault beneath the stalls.",
+                "Odo brings eleven measured rye sacks into dry storage inside Millwright's Court while Britta tallies shared timber tools on Gareth's wooden pegs.",
+                "Bridge scout Alden checks both West Quay Bridge and South Breach Bridge, reporting the last orc campfires gone cold beyond the woods.",
+                "Tomas inscribes plain chalk watch-shifts and canal footbridge rules straight onto the broad oak door of Chalk-Door Mill so every household reads them at a glance."
+            ],
+            "image_brief": "Painterly RPG illustration at warm dusk beside a weathered broad oak mill door opening onto a flat medieval market square and winding barge basin; neighbors gather peacefully around overturned flour barrels as an iron-gray-bearded mason holds chalk beside a ledger column while a baker checks grain sacks and lanterns warm the flat cobbles. Zero crypt, zero hills, child-safe heroic adventure framing, zero text, zero watermarks.",
+            "paragraph_range": "p10-p18"
+        },
+        {
+            "asset_src": "images/dc2_07_east_woods_bank.jpg",
+            "title": "Shapes Along the Treeline",
+            "location": "Flat eastern embankment overlooking East Woods Bridge and the dark outer woods",
+            "characters": [
+                "Tomas",
+                "Corvin",
+                "Ines",
+                "Alden"
+            ],
+            "summary": "Two peaceful mornings end when river mist parts beyond East Woods Bridge and Ines, Tomas, Corvin, and Alden visibly spot huge dark werewolves stepping out of the dark outer woods, prowling the far bank, and crossing East Woods Bridge toward the island at dusk.",
+            "beats": [
+                "Two calm days patching loose lane shutters and reinforcing East Woods Bridge chains lull the island until dusk mist drifts thin over the eastern channel.",
+                "Looking directly across the River Bram, Ines and Alden visibly spot massive dark shapes emerging straight out of the dark outer woods treeline.",
+                "Corvin tracks them stalking along the wet far bank and deliberately testing the approach to East Woods Bridge before full dark.",
+                "Recognizing the tracks are no stray forest dogs, the scouts race chalk warnings back along the flat embankment toward the Closed Patio Quarters."
+            ],
+            "image_brief": "Painterly RPG illustration in slate-blue twilight along a completely flat medieval stone river embankment facing a flat stone bridge leading straight into dense dark pine woods across a broad misty river; huge sleek shadowy werewolf silhouettes visibly emerge from the treeline onto the far embankment and begin slipping low across the bridge stones while four watchful human defenders peer silently from behind timber wharf posts and overhanging mill eaves. Flat river-island geography, zero hills, zero cliffs, child-safe heroic adventure framing, zero text, zero watermarks, zero gore.",
+            "paragraph_range": "p1-p8"
+        },
+        {
+            "asset_src": "images/dc2_08_rooftop_flip.jpg",
+            "title": "The Rooftops Are Not Safe",
+            "location": "Mill-Race footbridge, Guild-Alley eaves, and Pell's forge lane, dusk fog",
+            "characters": [
+                "Tomas",
+                "Corvin",
+                "Pell",
+                "Ines",
+                "Alden"
+            ],
+            "summary": "When two woodcutters are cornered near a winding Mill-Race footbridge in dense fog, defenders pull them clear with pole-lanterns and clanging iron\u2014only to witness a massive werewolf bound cleanly straight onto a low timber gable and race along the overhanging eaves, shattering Act I's rule that rooftops keep survivors safe.",
+            "beats": [
+                "Two tardy woodcutters shout out of dense canal fog along the narrow removable footbridge spanning the winding Mill-Race.",
+                "Corvin sweeps pole-lantern light downward while Pell bangs iron tongs and Alden draws a plain arrow to hold the prowlers off the cobbles.",
+                "Just as Tomas slams the patio bar behind both rescued neighbors, a werewolf crouches, springs straight onto a low overhanging gable, and races swiftly across the slate roof ridge.",
+                "The terrifying leap reveals Act II's rooftop flip: high eaves no longer protect survivors\u2014spotting from afar, silvered swords, safehouse archers, and sealed patios become mandatory."
+            ],
+            "image_brief": "Painterly RPG illustration in deep indigo twilight pierced by warm amber oil-lantern poles over a narrow fog-wrapped internal medieval canal crossed by a wooden footbridge; nimble human defenders haul two frightened woodcutters safely through a barred stone patio archway while high above in mist a sleek giant shadowy werewolf bounds effortlessly onto a low overhanging timber roof eave, silhouetted sharply against moonlit cloud. Completely flat medieval river-island canal layout, zero hills, zero cliffs, child-safe heroic adventure framing, zero text, zero watermarks, zero gore.",
+            "paragraph_range": "p9-p19"
+        },
+        {
+            "asset_src": "images/dc2_09_west_quay_baffle.jpg",
+            "title": "Baffle-Gate at West Quay",
+            "location": "West Quay Bridge approach, Millwright's Court archway, and Pell's silvering forge",
+            "characters": [
+                "Tomas",
+                "Gareth",
+                "Marta",
+                "Corvin",
+                "Pell",
+                "Alden",
+                "traveling ferry families"
+            ],
+            "summary": "Ferry refugees arriving across West Quay Bridge bring quiet grit and salvaged heirloom silver. Together with Gareth and Tomas, they lock down a double-walled timber baffle-gate sealing Millwright's Court's street-level archway and fortify safehouse shutter-lofts for archers, while Pell begins brazing thin silver edges onto straight swords and arrow-tips at the forge.",
+            "beats": [
+                "Weary river families cross flat West Quay Bridge at morning fog carrying bundles and salvaged household silver.",
+                "Gareth designs an offset street-level baffle-gate turning every closed patio archway into a tight zig-zag trap that stops charging packs flat.",
+                "Defenders cut neat archer firing-slits inside fortified upper safehouse shutters overlooking the lane kill-zones.",
+                "Inside Pell's forge, the apprentice braids and brazes salvaged silver candlesticks and spoons straight onto Corvin's, Tomas's, and Alden's swords and arrow-points."
+            ],
+            "image_brief": "Painterly RPG illustration inside a flat fortified medieval river-island courtyard adjacent to a flat arched stone river bridge; weary ferry travelers pass silver heirloom cups beside a glowing small courtyard forge where a young apprentice hammers bright silvered arrow-tips and straight sword blades while a carpenter and grey-bearded mason construct a sturdy staggered oak baffle-gate inside a narrow flat stone patio archway. Zero hills, zero cliffs, child-safe heroic adventure framing, zero text, zero watermarks, zero gore.",
+            "paragraph_range": "p1-p8"
+        },
+        {
+            "asset_src": "images/dc2_10_quarantine_loft.jpg",
+            "title": "Mercy Above the Arch",
+            "location": "Closed patio gatehouse and screened quarantine loft, flat Bramford evening",
+            "characters": [
+                "Tomas",
+                "Marta",
+                "Sera",
+                "Corvin",
+                "Odo",
+                "Hollis",
+                "Britta"
+            ],
+            "summary": "Watchman Hollis stumbles back across West Quay Bridge bearing shallow werewolf claw scratches along his forearm. When frightened neighbors shout to bar him outside the closed patios, Marta and Sera calm the circle and nurse Hollis safely inside a screened dry loft suspended above the gatehouse courtyard\u2014proving mercy and tight safety stand together.",
+            "beats": [
+                "Watchman Hollis returns across West Quay Bridge with three shallow claw scrapes marking his torn coat sleeve after patrolling the fogged western approach.",
+                "Fear ripples quickly through the crowded walled patio; Odo and weary neighbors argue whether risking hidden fever threatens sleeping children.",
+                "Marta steps between fear and panic while Sera cleans the wound calmly with boiled thyme-water and linen inside a dry timber-screened loft above the lane.",
+                "Chalk two-hour watch-marks hung below the loft trapdoor keep Hollis isolated safely yet warmed, fed, and genuinely cared for."
+            ],
+            "image_brief": "Painterly RPG illustration at cold misty evening inside an arched stone courtyard gatehouse beneath walled medieval flats; a compassionate healer and woman with a lantern gently tend a single weary watchman holding a scratched forearm on a milk-stool while neighbors build a timber-screened recovery loft overhead. Zero hills, zero cliffs, child-safe heroic adventure framing, zero text, zero watermarks, zero gore.",
+            "paragraph_range": "p9-p17"
+        },
+        {
+            "asset_src": "images/dc2_11_bell_tower_spotting.jpg",
+            "title": "Eyes High, Clasp Bright",
+            "location": "Tall stone Bell-Tower above flat rooflines and Millwright's Court cistern room",
+            "characters": [
+                "Tomas",
+                "Gareth",
+                "Marta",
+                "Corvin",
+                "Sera",
+                "Hollis",
+                "Pell",
+                "Alden",
+                "Ines"
+            ],
+            "summary": "High atop the tall stone Bell-Tower, Ines spots distant wolf shapes prowling west along the far rooflines early enough for every family to douse fires, pull ladders, and seal closed patios in silence. Once Hollis's fever breaks cleanly below, Corvin draws a tarnished Silver Wing clasp from his coat\u2014planting the slow-burn reveal of the Dragon Rider Order beyond the eastern woods.",
+            "beats": [
+                "From the tall stone Bell-Tower rising straight above Bramford's flat rooflines, Ines spots distant dark silhouettes moving slowly across the Guild-Alley gables before dusk fully settles.",
+                "One soft rope-pulley chime sends families silently pulling roof-ladders, dousing hearth-sparks, and latching closed patio archways well ahead of danger.",
+                "Down in the warm cistern room, Sera confirms Hollis's fever broke clean\u2014no beast-fever, just clean healing\u2014restoring calm courage to the quarter.",
+                "Corvin unwraps a tarnished Silver Wing clasp from oiled leather, revealing his old caravan service near the eastern passes and the distant Dragon Rider Order."
+            ],
+            "image_brief": "Painterly RPG illustration inside a warm candlelit stone workshop opening onto a quiet night courtyard; neighbors lean thoughtfully around an oak plan table as a weathered traveler lays a small tarnished silver dragon-wing clasp beside a flat town map inked on vellum, while a mason draws bridge-gate choke marks with charcoal. Child-safe heroic adventure framing, zero text, zero watermarks.",
+            "paragraph_range": "p1-p9"
+        },
+        {
+            "asset_src": "images/dc2_12_eastern_scouts.jpg",
+            "title": "Beyond East Woods Bridge",
+            "location": "East Woods Bridge postern and flat misty road entering the dark outer woods",
+            "characters": [
+                "Corvin",
+                "Alden",
+                "Pell",
+                "Tomas",
+                "Marta",
+                "Gareth",
+                "Ines"
+            ],
+            "summary": "At pearly grey dawn, Corvin, Alden, and Pell ride silently across East Woods Bridge toward the distant eastern passes carrying the tarnished Silver Wing clasp and chalk island map. Gareth passes his brass plumb-bob to Tomas, leaving the mason's son holding Bramford's closed patios, Bell-Tower watch, and silvered defenses until help\u2014if any\u2014answers.",
+            "beats": [
+                "Before first sunrise, saddle buckles and bridle rings are wrapped cleanly in damp wool rags to muffle every metallic clink crossing East Woods Bridge.",
+                "Gareth hands Tomas his brass-bound oak measuring rule and brass plumb-bob\u2014marking the silent passing of rebuilding stewardship while the scouts ride east.",
+                "Corvin, Alden, and Pell slip quietly across the bridge toward the dark outer woods road carrying the Silver Wing clasp and flat island sketch.",
+                "Mist swallows the three ponies into the trees, leaving Bramford's families resolute to defend their island with silver, walls, and discipline."
+            ],
+            "image_brief": "Painterly RPG illustration at pale pearly dawn beside a narrow timber postern gate opening onto a flat misty river towpath outside a dense low-lying medieval town; a grey-cloaked veteran mounts a sturdy pack-horse beside two hooded scouts holding a brass lantern as a young carpenter stands firm waving beside the oak gate bar. Child-safe heroic adventure framing, zero text, zero watermarks.",
+            "paragraph_range": "p10-p16"
+        },
+        {
+            "asset_src": "images/dc2_13_silver_on_the_eaves.jpg",
+            "title": "Silver Across the Slate",
+            "location": "Guild-Alley overhanging eaves and fortified safehouse shutters, full pale moon",
+            "characters": [
+                "Tomas",
+                "Ines",
+                "Gareth",
+                "Hollis",
+                "Odo"
+            ],
+            "summary": "Under a pale full moon, a full werewolf pack pours visibly out of the dark outer woods across East Woods Bridge and West Quay Bridge and surges onto the flat island's overhanging rooftops. Warned far in advance by Ines from the Bell-Tower, families seal inside the closed patios while Tomas meets two leaping beasts in a sharp rooftop duel with a silvered sword\u2014backed by safehouse archers firing silver-tipped arrows straight from locked shutter-lofts.",
+            "beats": [
+                "Pale moonlight exposes dark shapes pouring out of the outer woods across both East Woods Bridge and West Quay Bridge straight toward Bramford's roofs.",
+                "Ines spots the pack far off from the tall Bell-Tower and strikes the double muffled alert\u2014sending families silently down off the eaves into barred patios and cellars.",
+                "Two agile werewolves bound straight across the overhanging Guild-Alley roofs; Tomas stands the narrow ridge in a tight rooftop duel using his brazed silvered sword.",
+                "From locked double-oak shutter slits inside the fortified granary safehouse, Hollis and ferry archers loose steady silver-tipped arrows covering both eaves and narrow lanes below."
+            ],
+            "image_brief": "Painterly RPG illustration under crisp luminous full moonlight over a tight flat medieval river-island town wrapped in low drifting fog; a determined young carpenter balances atop overhanging slate roof eaves clashing cleanly with a gleaming silvered straight sword against a sleek bounding werewolf silhouetted against clouds, while from barred timber second-story safehouse windows nearby human archers draw taut bows loosing glowing silver-tipped arrows down into the alley kill-zone. Tall stone bell-tower rising far behind, completely flat river-island ground, zero hills, zero cliffs, child-safe heroic adventure framing, zero text, zero watermarks, zero gore.",
+            "paragraph_range": "p1-p9"
+        },
+        {
+            "asset_src": "images/dc2_14_patio_killbox.jpg",
+            "title": "Drop-Beam at the Baffle-Gate",
+            "location": "Millwright's Court closed stone patio, baffle-gate kill-box, and Bell-Tower signal line",
+            "characters": [
+                "Tomas",
+                "Gareth",
+                "Marta",
+                "Odo",
+                "Sera",
+                "Britta",
+                "Mira",
+                "Jon",
+                "Hollis",
+                "Ines"
+            ],
+            "summary": "Cornered inside the tight flat lane throat once the pack abandons the roofs to rush the patio ground, defenders lure the vanguard straight into Gareth's angled baffle-gate kill-box. Guided by Ines's distant Bell-Tower watch, silver-tipped safehouse arrows, blazing oil pans, and a weighted oak drop-beam break the pack cleanly\u2014just before cold dawn mist stirs uneasily behind the quiet Abbey Backwater.",
+            "beats": [
+                "Failing to hold the exposed eaves under silver-tipped arrow fire, the wolf pack drops to street level to test Millwright's Court's staggered baffle-gate.",
+                "Inside the locked courtyard, families stay safe behind stone lintels while Odo, Marta, and Tomas hold the tight inner threshold with silvered steel and burning oil pans.",
+                "Guided by Ines's warning bell from the tall tower, Gareth cuts the hemp counter-line holding his weighted oak drop-beam directly above the narrow throat.",
+                "The heavy beam crashes across the vanguard while Hollis looses silver-tipped shafts from the shuttered loft, driving the shattered pack permanently back across the outer bridges\u2014just as an eerie cold shiver brushes the distant Abbey Backwater."
+            ],
+            "image_brief": "Painterly RPG illustration in dramatic warm amber torchlight piercing cool blue moonlit fog inside a narrow flat stone patio archway leading into a fortified walled courtyard; a determined young carpenter holding a gleaming silvered sword stands beside a stout baker wielding an iron peel behind heavy staggered oak baffle-timbers as a heavy weighted oak drop-beam slams downward between stone brackets, while archers loose silver-tipped arrows from barred second-story shutters above. Zero hills, zero cliffs, child-safe heroic adventure framing, zero text, zero watermarks, zero gore.",
+            "paragraph_range": "p10-p19"
+        },
+        {
+            "asset_src": "images/dc2_15_abbey_backwater_crypt.jpg",
+            "title": "Across the Abbey Backwater",
+            "location": "Quiet Abbey Backwater, Ruined Abbey & Old Churchyard Crypt (isolated from Market Square)",
+            "characters": [
+                "Tomas",
+                "Gareth",
+                "Hollis",
+                "Odo",
+                "Sera",
+                "Marta",
+                "Ines"
+            ],
+            "summary": "Morning reveals damage along South Breach Bridge needing dressed stone, so Tomas and Hollis cross the quiet Abbey Backwater footbridge to salvage fallen masonry at the Ruined Abbey & Old Churchyard\u2014well away from the clean flat Market Square. Prying a collapsed cloister arch uncovers the ancient Abbey Crypt beneath the altar, where an orcish shadow-brazier smolders beside the chapel's unbroken consecrated stone font.",
+            "beats": [
+                "Leaving the clean flat Market Square untouched behind them, Tomas, Gareth, Hollis, and Odo cross the calm Abbey Backwater footbridge to salvage dressed ashlar for South Breach Bridge.",
+                "Clearing mossy collapsed cloister blocks beside the Ruined Abbey altar exposes a siege-cracked slab opening straight down into the ancient Abbey Crypt.",
+                "Cold blue-green mist curls upward off a horned orcish shadow-brazier deep inside the burial vault\u2014left behind to wake the dead.",
+                "Inside the unbroken chapel porch nearby, Sera and Marta locate an intact consecrated stone water font, filling stoppered clay jugs of holy water for Act III."
+            ],
+            "image_brief": "Painterly RPG illustration inside the sunlit ruins of a medieval stone abbey, mossy broken arches opening to crisp morning sky. In the foreground, a young mason and a recovering watchman crouch beside iron crowbars around a newly exposed crooked stairwell dropping beneath cracked flagstones. Strange cold blue-green mist coils gently upward from the dark opening, glowing faintly against rough stone and climbing ivy. Child-safe heroic adventure framing, mysterious atmospheric lighting, zero gore, zero text, zero watermarks.",
+            "paragraph_range": "p1-p9"
+        },
+        {
+            "asset_src": "images/dc2_16_undead_archers.jpg",
+            "title": "Cold Arrows at the Backwater",
+            "location": "Ruined Abbey churchyard wall and quiet Abbey Backwater footbridge, twilight",
+            "characters": [
+                "Tomas",
+                "Odo",
+                "Hollis",
+                "Ines",
+                "Gareth",
+                "Marta",
+                "Sera"
+            ],
+            "summary": "At twilight, cold lantern-eyed undead warriors and skeleton-armed undead archers rise silently out of the Abbey Crypt across the mossy churchyard, loosing pale barbed arrows that drive off loose skirmishers. Pulling back across the Abbey Backwater footbridge and stripping its planks, the survivors realize Act III demands a complete tactical shift: heavy barricades, rolling shields, mason's hammers, and holy water.",
+            "beats": [
+                "Frost stiffens mossy churchyard grass around the Ruined Abbey as pale blue-green lantern eyes glow awake inside the cracked crypt steps.",
+                "Undead spear-ranks and undead archers march in eerie silent lockstep out of the churchyard arches\u2014loosing cold barbed volleys straight across the low walls.",
+                "Guerrilla rushing fails cleanly as arrows splinter thin boards; Tomas pulls every defender back across the Abbey Backwater footbridge and strips the timber planks cleanly behind them.",
+                "Watching from behind dry stone, the island council shifts cleanly away from skirmishing to Act III doctrine: heavy timber-and-stone barricades, hammers (mason's mauls), and consecrated holy water."
+            ],
+            "image_brief": "Painterly RPG illustration at cool lavender twilight along a narrow ruined cobblestone lane leading from a Gothic broken stone archway. Solemn, eerie hollow spectral knights in mist-shrouded ancient chainmail and rusted iron helms with pale blue glowing eyes beneath visors march silently in steady formation holding upright dull swords. In the foreground corner, a young mason raises a glowing amber storm-lantern beside a wooden wheel-barrow to warn a silhouette perched on distant village gables. Child-safe heroic adventure framing, ghostly blue-and-amber contrast, zero gore, zero blood, zero text.",
+            "paragraph_range": "p10-p17"
+        },
+        {
+            "asset_src": "images/dc2_17_barricade_and_maul.jpg",
+            "title": "Heavy Pavises and Mason's Mauls",
+            "location": "Abbey Backwater crossing and Ruined Abbey churchyard outer wall, dawn",
+            "characters": [
+                "Tomas",
+                "Gareth",
+                "Marta",
+                "Odo",
+                "Sera",
+                "Britta",
+                "Hollis",
+                "Ines"
+            ],
+            "summary": "Shifting completely away from guerrilla skirmishing, Bramford marches out behind heavy rolling oak-and-stone barricades shielded against undead archers. Using mason's mauls, heavy warhammers, and stoppered clay jugs of consecrated holy water from the chapel font, the defenders force a disciplined crossing over the Abbey Backwater and push block-by-block through the mossy churchyard.",
+            "beats": [
+                "Every able hand on the island crafts thick oak-and-stone rolling barricades (pavises) braced on wheelbarrow axles to stop undead archer volleys cleanly.",
+                "Reloading clean Abbey Backwater planks under arrow cover, defenders advance in strict shield-wall cadence\u2014never chasing solo past their line.",
+                "Mason's mauls and iron warhammers crush advancing undead guard-ranks cleanly while Marta, Sera, and Britta dash clear consecrated holy water forward to quench blue-green mist.",
+                "Winning yard by disciplined yard, the block-by-block push claims the churchyard gate and opens the path straight toward the cracked Abbey Crypt entrance."
+            ],
+            "image_brief": "Painterly RPG illustration of a disciplined medieval shield-and-barricade advance along a flat stone bridge crossing a calm misty narrow canal toward a ruined mossy abbey wall; sturdy townsfolk wearing leather aprons push heavy braced oak rolling barricades studded with iron plates blocking pale incoming arrows from shadowy skeleton archers inside broken stone arches, while a young carpenter swings a heavy iron mason's maul and a stout baker hurls shimmering flasks of clear consecrated water in crisp golden morning light. Completely flat river-island ground, zero hills, zero cliffs, child-safe heroic adventure framing, zero text, zero watermarks, zero gore.",
+            "paragraph_range": "p1-p7"
+        },
+        {
+            "asset_src": "images/dc2_18_block_by_block_crypt.jpg",
+            "title": "Shatter the Brazier",
+            "location": "Vaulted Abbey Crypt directly beneath the Ruined Abbey altar",
+            "characters": [
+                "Tomas",
+                "Odo",
+                "Hollis",
+                "Marta",
+                "Gareth",
+                "Ines"
+            ],
+            "summary": "Securing the churchyard arch behind locked barricades so no undead archer strikes their backs, Tomas, Odo, and Hollis advance methodically down the Abbey Crypt stairs behind oak shields, mason's mauls, and flasks of holy water. Cracking the tilted vault pillar across the horned orcish shadow-brazier, Tomas and Odo destroy the source of the undead for good.",
+            "beats": [
+                "Britta, Sera, and Marta lock heavy timber barricades squarely across the churchyard chancel doorway\u2014sealing the surface flank cleanly against remaining arrows while keeping dry rope lines clear.",
+                "Descending the worn stone crypt stairs in tight disciplined formation, Tomas, Odo, and Hollis clear the final burial-vault guards using iron mauls and holy water splashes.",
+                "Reading the stress crack inside the leaning octagonal pillar beside the glowing horned shadow-brazier, Tomas wedges his crowbar beneath the base plinth with mason's skill.",
+                "Heavy maul blows and leveraged stone topple the pillar squarely over the shadow-brazier\u2014shattering the cursed vessel to harmless ash and freeing Bramford from the undead permanently."
+            ],
+            "image_brief": "Painterly RPG illustration inside a vaulted stone medieval abbey crypt lit by dramatic warm gold brass lanterns clashing with fading pale teal fire; a determined young mason wedges an iron crowbar beneath a cracked octagonal limestone pillar beside a stout baker and watchman to topple the stone shaft down onto a crooked horned iron brazier emitting ghostly fire. Child-safe heroic adventure framing, zero text, zero watermarks, zero gore.",
+            "paragraph_range": "p8-p16"
+        },
+        {
+            "asset_src": "images/dc2_19_four_bridges_dawn.jpg",
+            "title": "Wings Over the Four Bridges",
+            "location": "Flat Bramford panorama \u2014 North Bridge, East Woods Bridge, South Breach Bridge, West Quay Bridge, and the tall stone Bell-Tower",
+            "characters": [
+                "Tomas",
+                "Gareth",
+                "Marta",
+                "Ines",
+                "Odo",
+                "Sera",
+                "Corvin",
+                "Alden",
+                "Pell",
+                "Hollis",
+                "Dragon Rider Knights"
+            ],
+            "summary": "At crisp golden dawn while families patch South Breach Bridge and seal the Abbey Crypt permanently with fresh stone, silver hunting horns ring out from beyond the dark outer woods. Corvin, Alden, and Pell gallop home across East Woods Bridge accompanied by two younger patrol dragons of the Dragon Rider Order\u2014sapphire and silver\u2014wheeling gracefully across the flat island sky directly above all four bridges.",
+            "beats": [
+                "Dawn shines clear across flat river-island Bramford as neighbors stack clean masonry sealing the Abbey Crypt hatch tight forever.",
+                "Bright silver hunting horns echo twice beyond the dark outer woods as amber sun breaks flat over the River Bram.",
+                "Two sleek younger patrol dragons\u2014sapphire and silver, bearing silver-wing shoulder crests\u2014bank majestically high over all four bridges: North, East Woods, South Breach, and West Quay.",
+                "Corvin, Alden, and Pell gallop joyously home across East Woods Bridge wearing their earned silver-wing post badges beside a respectful Order escort."
+            ],
+            "image_brief": "Painterly RPG illustration at dazzling golden sunrise over a completely flat medieval river-island town linked to dark outer woods by four stone bridges and crossed by winding canals; two majestic sleek younger patrol dragons\u2014one gleaming sapphire-blue and one luminous silver, wearing silver-wing shoulder crests\u2014bank peacefully high above all four bridges as three mounted scouts gallop joyfully across East Woods Bridge below. Zero hills, zero cliffs, child-safe heroic adventure framing, epic joyous atmosphere, zero gore, zero text, zero watermarks.",
+            "paragraph_range": "p1-p6"
+        },
+        {
+            "asset_src": "images/dc2_20_new_oak_lintel.jpg",
+            "title": "The New Oak Lintel",
+            "location": "Rebuilt Millwright's Court & Guild-Alley workshop doorway, flat river-island Bramford",
+            "characters": [
+                "Tomas",
+                "Gareth",
+                "Marta",
+                "Ines",
+                "Corvin",
+                "Pell",
+                "Alden",
+                "Odo",
+                "Britta",
+                "Mira",
+                "Jon",
+                "Sera",
+                "Hollis",
+                "Dragon Rider Knights"
+            ],
+            "summary": "Landing calmly beside the flat Market Barge Quay, elven and human Dragon Rider patrol knights expect helpless refugees\u2014and find a proud island already mixing fresh mortar, guarding clean wells, and baking warm rye loaves. After pledging post-road timber convoys and periodic patrols without taking over local rule, neighbors hoist a newly adzed golden oak lintel together over the workshop arch as dragon silhouettes fade calmly east.",
+            "beats": [
+                "The sapphire and silver patrol dragons fold bright wings cleanly onto the dry flat flagstones beside Market Barge Quay; one elven knight and one human companion dismount expecting scattered survivors.",
+                "Instead they find chalk rules gleaming on Chalk-Door Mill, clean Millwright Well stones, sealed Abbey Crypt mortar, South Breach Bridge repairs underway, and warm rye smoke drifting off Odo's chimney.",
+                "Respecting Bramford's self-rule, the Order pledges a post-road beacon, salt and oak timber wagons, and routine sky-sweeps over the island without displacing local leadership.",
+                "Neighbors lift a newly adzed golden oak lintel cleanly onto Tomas's workshop doorway on Guild-Alley Lane\u2014celebrating family, rebuilding, and an enduring flat island home."
+            ],
+            "image_brief": "Painterly RPG illustration of a luminous hopeful morning inside a partially rebuilt medieval riverside courtyard. Two noble dragons\u2014sapphire and silver\u2014rest folded proudly on dusty flagstones in the sunlit background while two graceful armored riders (one elven, one human) converse respectfully with a former gate-sergeant. In the bright foreground, a young mason's son, a proud gray-bearded father leaning on one wooden crutch with hand on the timber, a smiling braided mother, and a cheerful teenage scout hoist a freshly adzed golden oak lintel beam together into place above a newly mortared stone doorway. Warm bread smoke drifting from a brick oven, children peeking happily from a clean shutter. Child-safe heroic adventure framing, rich golden light, zero text, zero watermarks.",
+            "paragraph_range": "p7-p14"
+        }
+    ]
+}

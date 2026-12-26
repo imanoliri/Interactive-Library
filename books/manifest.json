@@ -108,6 +108,30 @@
     },
     {
       "type": "book",
+      "name": "Dead_City",
+      "path": "Dead_City",
+      "cover": "cover.jpg",
+      "meta": {
+        "title": "Dead City",
+        "author": "Imanol Irizar",
+        "tags": [
+          "fantasy",
+          "survival",
+          "rebuilding",
+          "family",
+          "medieval",
+          "river-island",
+          "orcs",
+          "werewolves",
+          "undead",
+          "dragons"
+        ],
+        "blurb": "On the flat river-surrounded island of Bramford\u2014linked to dark outer woods by four bridges and woven with organic canals\u2014a mason's family and stubborn neighbors defend closed patios, overhanging eaves, and a ruined abbey crypt across three escalating acts until wings answer from the eastern passes.",
+        "children_order": []
+      }
+    },
+    {
+      "type": "book",
       "name": "Paths_of_Magic",
       "path": "Paths_of_Magic",
       "cover": "cover.jpg",
