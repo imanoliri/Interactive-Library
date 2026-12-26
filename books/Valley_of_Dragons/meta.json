@@ -1,12 +1,20 @@
 {
     "title": "Valley of Dragons",
     "author": "Imanol Irizar",
-    "tags": ["fantasy", "adventure", "dragons", "magic", "good vs evil", "heroic"],
+    "tags": [
+        "fantasy",
+        "adventure",
+        "dragons",
+        "magic",
+        "good vs evil",
+        "heroic"
+    ],
     "blurb": "A series of thrilling adventures in the Valley of Dragons!",
     "children_order": [
         "Attack_of_the_Dark_God",
         "Winter_of_Wolves",
         "Clash_Under_the_Mountain",
-        "Land_of_Chivalry"
+        "Land_of_Chivalry",
+        "Sons_of_the_Fjord"
     ]
 }

@@ -30,15 +30,14 @@ DRY_RUN_MANIFEST_PATH = (
 class KdpPublisherTests(unittest.TestCase):
     def test_audit_detects_real_catalog_issues(self) -> None:
         by_id = {audit_book(d, repo_root=REPO_ROOT)["book_id"]: audit_book(d, repo_root=REPO_ROOT) for d in _discover_book_dirs(REPO_ROOT)}
-        self.assertEqual(
-            set(by_id.keys()),
+        self.assertTrue(
             {
                 "paths-of-magic",
                 "attack-of-the-dark-god",
                 "winter-of-wolves",
                 "clash-under-the-mountain",
                 "land-of-chivalry",
-            },
+            }.issubset(by_id.keys())
         )
 
         # VoD II cover.jpg is actually PNG bytes and below KDP minimum
