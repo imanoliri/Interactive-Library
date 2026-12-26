@@ -5,8 +5,9 @@
   "approved_manuscript_artifact": "art-aef1db76",
   "source_run": "run-641142f3",
   "integration_run": "run-f48525be",
+  "art_replacement_run": "run-aa181781",
   "art_pass": {
-    "mode": "svg-raster-fallback",
+    "mode": "ai-painterly-raster",
     "cover": {
       "file": "cover.jpg",
       "width": 832,
@@ -14,7 +15,7 @@
     },
     "interior_plates": 15,
     "interior_dimensions": "1248x832",
-    "note": "Drop-in painterly AI upgrade blocked during run by image-generator HTTP 503 UNAVAILABLE (gemini-nano-banana-3); cohesive text-free rasterizations generated from owner-approved run-641142f3 SVG plates."
+    "note": "All 16 cohesive text-free painterly oil-and-gouache raster plates (832x1248 cover + 15x 1248x832 interior plates) generated via image-generator and visually inspected in run-aa181781, replacing the rejected run-f48525be placeholders."
   },
   "status": "draft-pr-pending-owner-review"
 }
