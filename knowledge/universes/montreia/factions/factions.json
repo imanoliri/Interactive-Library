@@ -1,0 +1,64 @@
+{
+  "universe_id": "montreia",
+  "factions": [
+    {
+      "id": "sasburgian-empire",
+      "type": "empire",
+      "name": "Sasburgian Empire",
+      "capital": "opel",
+      "form": "Empire",
+      "culture": "Germanic / Naval",
+      "burgs": 70,
+      "area": 69405,
+      "diplomacy_to_fasasania": "Neutral",
+      "diplomacy_to_cielumnia": "Suspicion",
+      "recent_conflicts": [
+        "Alindorf Campaign (1502-1505)",
+        "Schliburg Campaign (1544-1551)",
+        "Cielumnian War (1636-1641)"
+      ]
+    },
+    {
+      "id": "fasasanian-empire",
+      "type": "empire",
+      "name": "Fasasanian Empire",
+      "capital": "fasasan",
+      "form": "Empire",
+      "culture": "Scythian / Nomadic",
+      "burgs": 24,
+      "area": 100778,
+      "diplomacy_to_sasburgia": "Neutral",
+      "recent_conflicts": [
+        "Khanese Conquest (1254-1259)",
+        "Cielumnian Invasion (1438-1444)",
+        "Sasburgian Rebellion (1493-1494)",
+        "Tapocian Conquest (1636-1641)"
+      ]
+    },
+    {
+      "id": "cielumnian-confederation",
+      "type": "confederation",
+      "name": "Cielumnian Confederation",
+      "capital": "marnorum",
+      "form": "Confederation",
+      "culture": "Roman / Naval",
+      "burgs": 30,
+      "area": 39609,
+      "diplomacy_to_sasburgia": "Suspicion",
+      "recent_conflicts": [
+        "Sasburgian Campaign (1420-1421)",
+        "Ulum Crusade (1591-1598)",
+        "Vetian Invasion (1617-1618)",
+        "Vebutegian War (1636-1641)"
+      ],
+      "notes": "Referenced in Book I Ch.6 as a tense post-war southeastern trade lane; political capital Besoscri is outside Book I's active map hotspots."
+    },
+    {
+      "id": "opel-guildhall",
+      "type": "guild",
+      "name": "Opel Guildhall",
+      "seat": "opel",
+      "summary": "Imperial capital merchant council governing harbor tariffs, berthage charters, and sealed trade tenders."
+    }
+  ]
+}

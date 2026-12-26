@@ -155,6 +155,31 @@
         "blurb": "Forty years after landing on Planet Five-X, second-generation explorer and repairman Cadox uncovers a singing crystalline lattice beneath the mine\u2014moments before an Earth reclamation cruiser eclipses the sun and triggers an eighteen-hour fight for survival, sovereignty, and first contact.",
         "children_order": []
       }
+    },
+    {
+      "type": "book",
+      "name": "The_Patrician",
+      "path": "The_Patrician",
+      "cover": "cover.jpg",
+      "meta": {
+        "title": "The Patrician",
+        "author": "Storybook Studio",
+        "tags": [
+          "Historical Fantasy",
+          "Maritime Trade",
+          "Coming of Age",
+          "Montreia Canon",
+          "Sasburgia"
+        ],
+        "blurb": "In Opel, capital port of the Sasburgian Empire on Montreia's central sound, eighteen-year-old Georg Stromberg must learn what every brass penny costs\u2014from Rheingendorf grain wagons and night-loft tallies to a solo voyage north to Fasasanian Asham, storm shelter at Lofenheim, and a three-year salt pact at Tieben.",
+        "children_order": [],
+        "issue": 51,
+        "world": "Montreia",
+        "state": "Sasburgia (Sasburgian Empire)",
+        "capital_port": "Opel (#12)",
+        "canon_source": "imanoliri/fantasy-worlds/fantasy_worlds/Montreia/",
+        "status": "review_only"
+      }
     }
   ]
 }

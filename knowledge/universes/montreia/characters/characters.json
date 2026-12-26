@@ -1,0 +1,99 @@
+{
+  "universe_id": "montreia",
+  "characters": [
+    {
+      "id": "georg-stromberg",
+      "type": "human",
+      "name": "Georg Stromberg",
+      "role": "Protagonist; eldest son of Stromberg House who earns the name Patrician of Opel",
+      "faction_id": "opel-guildhall",
+      "age_book_1_start": 18,
+      "age_book_1_end": 20
+    },
+    {
+      "id": "heinrich-stromberg",
+      "type": "human",
+      "name": "Heinrich Stromberg",
+      "role": "Georg's father and senior Opel merchant; sidelined by a chest chill for the autumn voyage and recovered by homecoming",
+      "faction_id": "opel-guildhall"
+    },
+    {
+      "id": "clara-stromberg",
+      "type": "human",
+      "name": "Clara Stromberg",
+      "role": "Georg's mother at the Stromberg townhouse in Opel",
+      "faction_id": "sasburgian-empire"
+    },
+    {
+      "id": "toby",
+      "type": "human",
+      "name": "Toby",
+      "role": "Apprentice cooper under Master Hessel in Cooper's Lane and loyal crewmate aboard Silver Gull",
+      "faction_id": "opel-guildhall",
+      "age_book_1_start": 19
+    },
+    {
+      "id": "bram",
+      "type": "human",
+      "name": "Bram",
+      "role": "Broad-shouldered dock foreman on the Stromberg quay in Opel",
+      "faction_id": "opel-guildhall"
+    },
+    {
+      "id": "lukas",
+      "type": "human",
+      "name": "Lukas",
+      "role": "Former senior clerk of Stromberg House dismissed cleanly after falsifying a herring tally and leaking a sealed bid to Konrad Vane",
+      "faction_id": "opel-guildhall"
+    },
+    {
+      "id": "konrad-vane",
+      "type": "human",
+      "name": "Konrad Vane",
+      "role": "Ostentatious rival Opel merchant pursuing flash bids and inland timber tenders",
+      "faction_id": "opel-guildhall"
+    },
+    {
+      "id": "captain-hendrik",
+      "type": "human",
+      "name": "Captain Hendrik",
+      "role": "Veteran shipmaster commanding Silver Gull",
+      "faction_id": "opel-guildhall"
+    },
+    {
+      "id": "marta",
+      "type": "human",
+      "name": "Marta",
+      "role": "Port elder at Lofenheim who grants Stromberg House winter hull-oak curing rights after fair barley and pitch trade",
+      "faction_id": "sasburgian-empire"
+    },
+    {
+      "id": "oren",
+      "type": "human",
+      "name": "Oren",
+      "role": "Independent salt-master at Tieben who seals a three-year salt covenant with Stromberg House",
+      "faction_id": "sasburgian-empire"
+    },
+    {
+      "id": "master-otto",
+      "type": "human",
+      "name": "Master Otto",
+      "role": "Baker on Baker's Lane in lower Opel who weighs dark rye loaves fairly",
+      "faction_id": "sasburgian-empire"
+    },
+    {
+      "id": "master-hessel",
+      "type": "human",
+      "name": "Master Hessel",
+      "role": "Master cooper in Cooper's Lane, lower Opel, who trains Toby",
+      "faction_id": "opel-guildhall"
+    },
+    {
+      "id": "alderman-brandt",
+      "type": "human",
+      "name": "Alderman Brandt",
+      "role": "Opel council alderman referenced during the leaked Guildhall tender dispute",
+      "faction_id": "opel-guildhall"
+    }
+  ]
+}

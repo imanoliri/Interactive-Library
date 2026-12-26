@@ -39,6 +39,7 @@ class KdpPublisherTests(unittest.TestCase):
                 "clash-under-the-mountain",
                 "land-of-chivalry",
                 "settlers-of-planet-xxxxx",
+                "the-patrician",
             },
         )
 
@@ -74,6 +75,15 @@ class KdpPublisherTests(unittest.TestCase):
         self.assertEqual(spx["chapters"], 10)
         self.assertEqual(spx["images"]["total_images"], 20)
         self.assertEqual(spx["images"]["images_with_alt"], 20)
+
+        # The Patrician (Book I) passes all technical KDP checks (10 chapters, 15 alt-tagged plates, portrait cover)
+        tp = by_id["the-patrician"]
+        self.assertEqual(tp["readiness"], "dry_run_ready_owner_gates_pending")
+        self.assertEqual(tp["chapters"], 10)
+        self.assertEqual(tp["images"]["total_images"], 15)
+        self.assertEqual(tp["images"]["images_with_alt"], 15)
+        self.assertEqual(tp["cover"]["format"], "JPEG")
+        self.assertEqual((tp["cover"]["width"], tp["cover"]["height"]), (832, 1248))
 
     def test_deterministic_epub_packaging_matches_committed_manifest(self) -> None:
         committed = json.loads(DRY_RUN_MANIFEST_PATH.read_text(encoding="utf-8"))

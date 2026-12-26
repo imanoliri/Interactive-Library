@@ -1,0 +1,172 @@
+{
+  "story_id": "the-patrician",
+  "chapter_count": 10,
+  "passage_count": 15,
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Chapter 1: Ledger and Lace",
+      "passages": [
+        {
+          "slug": "pa_01_warm_counting_house",
+          "title": "Warmth Above the Masts",
+          "location": "Upper-floor counting house of the Stromberg townhouse, Opel (capital of Sasburgia)",
+          "summary": "Eighteen-year-old Georg closes a complex grain account from Rheingendorf cleanly under his father's praise, while his mother notices his attention drifting past the leaded glass toward Opel's working sound below.",
+          "image": "images/pa_01_warm_counting_house.jpg"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Chapter 2: Beyond the Courtyard Gate",
+      "passages": [
+        {
+          "slug": "pa_02_coopers_lane",
+          "title": "Steam and Oak Staves",
+          "location": "Back courtyard gate and Cooper's Lane, lower Opel (Sasburgia)",
+          "summary": "Slipping out through the service arch into Opel's working waterfront, Georg meets cheerful apprentice cooper Toby and learns firsthand how a single split oak stave can ruin an entire fishing crew's winter wages.",
+          "image": "images/pa_02_coopers_lane.jpg"
+        },
+        {
+          "slug": "pa_03_bakers_scale",
+          "title": "Half-Groats in the Mud",
+          "location": "Baker's Lane, just uphill from Opel's tidal grain landings",
+          "summary": "Watching early morning trade on Baker's Lane before sunrise, Georg sees widows counting thin brass coins and a damp Rheingendorf rye cart bogged down in mud, realizing that ledger margins become meals on real tables.",
+          "image": "images/pa_03_bakers_scale.jpg"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Chapter 3: The Wet Quay",
+      "passages": [
+        {
+          "slug": "pa_04_storm_surge_wharf",
+          "title": "Salt on the Low Pallets",
+          "location": "Low stone quay and timber freight wharf, Opel harbor (Sasburgia)",
+          "summary": "A sudden late-spring storm surge washes over Opel's low quay toward dry grain sacks; when Georg hesitates beside dock foreman Bram, he sheds his fine cloak, joins Toby on a hand-barrow, and helps save the cargo before the crest hits.",
+          "image": "images/pa_04_storm_surge_wharf.jpg"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Chapter 4: First Ledger Under Father's Eye",
+      "passages": [
+        {
+          "slug": "pa_05_shy_morning_call",
+          "title": "Thirty Quiet Pairs of Eyes",
+          "location": "Stromberg wharf yard beneath the dawn hiring bell, Opel",
+          "summary": "Placed beside his father at the dawn hiring bell for the first time, Georg battles fierce shyness as thirty weathered stevedores wait on his word, while envious senior clerk Lukas passes him a deliberately muddled dockage tally sheet.",
+          "image": "images/pa_05_shy_morning_call.jpg"
+        },
+        {
+          "slug": "pa_06_fair_tally",
+          "title": "True Marks by Lamplight",
+          "location": "Warehouse salt loft by night, then Opel's hiring yard at dawn",
+          "summary": "Spending the evening checking barrel-marks crate by crate in lamplight beside Bram, Georg uncovers fourteen under-counted herring casks owed to Toby's cask crew and reads the corrected tally openly at dawn—earning the workers' genuine respect.",
+          "image": "images/pa_06_fair_tally.jpg"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Chapter 5: The Quiet Leak",
+      "passages": [
+        {
+          "slug": "pa_07_rival_underbid",
+          "title": "Two Brass Pennies Short",
+          "location": "Stromberg townhouse counting house and Guildhall arches, Opel",
+          "summary": "Ostentatious rival merchant Konrad Vane underbids Stromberg House on a prized timber-and-pitch contract bound for Schutwan and Fredenmunsa by an impossibly exact two brass pennies per load; Heinrich refuses to step in, inviting Georg to uncover how Vane knew their sealed number.",
+          "image": "images/pa_07_rival_underbid.jpg"
+        },
+        {
+          "slug": "pa_08_ink_and_sealing_wax",
+          "title": "Wax, Keys, and Quiet Honor",
+          "location": "Clerk's inner rail and upper counting house, Stromberg townhouse, Opel",
+          "summary": "Tracing specks of green sealing wax, trimmed scrap copy-lines, and extra lantern-oil hours to envious senior clerk Lukas, Georg confronts him squarely beside Heinrich without vindictiveness, revokes his keys cleanly, and earns his father's quiet trust to lead the autumn sail north to Asham.",
+          "image": "images/pa_08_ink_and_sealing_wax.jpg"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Chapter 6: Alone at the Gangplank",
+      "passages": [
+        {
+          "slug": "pa_09_silver_gull_departure",
+          "title": "The Seal-Ring on the Quay",
+          "location": "Opel stone mole and the timber gangplank of *Silver Gull* (Sasburgia)",
+          "summary": "With Heinrich kept ashore by a recovering chest chill and the southeastern Cielumnian run shadowed by post-war suspicion, Georg receives the Stromberg seal-ring and assumes sole command of his first voyage north to Asham aboard *Silver Gull*.",
+          "image": "images/pa_09_silver_gull_departure.jpg"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Chapter 7: The Buying Table at Asham",
+      "passages": [
+        {
+          "slug": "pa_10_asham_market",
+          "title": "Brine, Pitch, and Quiet Buying",
+          "location": "Asham's sun-washed timber wharves and back-lane storehouses (Fasasanian Empire)",
+          "summary": "Finding rival merchant Konrad Vane dominating Asham's front pier with loud silver and Fasasan broadcloth bids, Georg inspects the overlooked back-lane storehouses personally and assembles a balanced, sturdy cargo.",
+          "image": "images/pa_10_asham_market.jpg"
+        },
+        {
+          "slug": "pa_11_rejected_bargain",
+          "title": "Damp Flax Beneath the Arcade",
+          "location": "Covered timber market arcade along Asham's inner quay (Fasasania)",
+          "summary": "When Konrad Vane tries to tease Georg into buying a flashy lot of corded steppe flax from a Fasasan caravan for a quick flip, Georg discovers hidden mildew dampness at the bale's core and politely refuses, protecting the ship's credit and his crew's respect.",
+          "image": "images/pa_11_rejected_bargain.jpg"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Chapter 8: Grey Water and Outer Shoals",
+      "passages": [
+        {
+          "slug": "pa_12_autumn_squall",
+          "title": "Halyards and Shifting Pitch",
+          "location": "Storm-tossed mouth of the northern strait off Sasburgia's western headland shoals aboard *Silver Gull*",
+          "summary": "Sailing south-southwest from Asham, an east-northeasterly autumn squall drives *Silver Gull* off course past dark basalt shoals lining Sasburgia's outer headland; Georg works the halyard beside Toby and helps lash shifting pitch casks below deck until dawn brings calm.",
+          "image": "images/pa_12_autumn_squall.jpg"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Chapter 9: Lanterns in Lofenheim",
+      "passages": [
+        {
+          "slug": "pa_13_lofenheim_shelter",
+          "title": "Fair Grain and a Bound Spar",
+          "location": "Lantern-lit shingle beach and timber curing racks of Lofenheim, outer western Sasburgia",
+          "summary": "Seeking shelter in outer Sasburgian port Lofenheim with a split yard-spar after the squall, Georg refuses to gouge storm-stranded townsfolk for double coin, earning loyal friendship, winter oak-curing rights, and a mended spar by dusk.",
+          "image": "images/pa_13_lofenheim_shelter.jpg"
+        },
+        {
+          "slug": "pa_14_tieben_salt_trade",
+          "title": "The Salt-Master's Covenant",
+          "location": "Tieben's outer salt-house jetty on Sasburgia's central sound",
+          "summary": "Turning east into the sheltered sound toward Tieben, word of Stromberg House's honest grain and bound spar reaches salt-master Oren ahead of Konrad Vane arriving south-southwest from Asham, securing a lasting multi-year route that benefits crew, ship, and port alike.",
+          "image": "images/pa_14_tieben_salt_trade.jpg"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Chapter 10: The Name on the Harbor",
+      "passages": [
+        {
+          "slug": "pa_15_opel_homecoming",
+          "title": "The Name on the Harbor",
+          "location": "Opel stone mole and Stromberg quay in golden morning light (capital of Sasburgia)",
+          "summary": "Returning south-southeast across the sound to Opel beneath golden morning light, Georg receives Bram's joyful line-catch, his parents' unconditional embrace before checking any manifest, and the quiet respect of harbor folk who know he has truly earned the name Patrician.",
+          "image": "images/pa_15_opel_homecoming.jpg"
+        }
+      ]
+    }
+  ]
+}

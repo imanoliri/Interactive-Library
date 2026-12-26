@@ -1,0 +1,47 @@
+{
+  "id": "the-patrician",
+  "type": "story",
+  "universe_id": "montreia",
+  "series_id": "the-patrician",
+  "name": "The Patrician",
+  "status": "accepted",
+  "protagonist": "georg-stromberg",
+  "chapter_count": 10,
+  "passage_count": 15,
+  "reader_source": "books/The_Patrician/story_by_chapters.json",
+  "normalized_data": [
+    "chapters.json",
+    "summary.json",
+    "timeline.json",
+    "continuity.json",
+    "production.json"
+  ],
+  "major_entities": [
+    "georg-stromberg",
+    "heinrich-stromberg",
+    "clara-stromberg",
+    "toby",
+    "bram",
+    "lukas",
+    "konrad-vane",
+    "captain-hendrik",
+    "marta",
+    "oren",
+    "master-otto",
+    "master-hessel",
+    "alderman-brandt"
+  ],
+  "major_locations": [
+    "opel",
+    "rheingendorf",
+    "asham",
+    "fasasan",
+    "lofenheim",
+    "tieben",
+    "enzheim",
+    "hinzenburg",
+    "schutwan",
+    "fredenmunsa"
+  ],
+  "core_arc": "Raised above Opel's harbor in sheltered counting-house comfort, eighteen-year-old Georg Stromberg learns the human cost of every brass penny, earns the quay workers' respect through fair tallies and calm integrity, and commands Silver Gull solo north to Fasasanian Asham, west into storm-hit Lofenheim, and home via Tieben—turning an inherited surname into earned stewardship."
+}

@@ -1,0 +1,18 @@
+{
+  "title": "The Patrician",
+  "author": "Storybook Studio",
+  "issue": 51,
+  "world": "Montreia",
+  "state": "Sasburgia (Sasburgian Empire)",
+  "capital_port": "Opel (#12)",
+  "tags": [
+    "Historical Fantasy",
+    "Maritime Trade",
+    "Coming of Age",
+    "Montreia Canon",
+    "Sasburgia"
+  ],
+  "blurb": "In Opel, capital port of the Sasburgian Empire on Montreia's central sound, eighteen-year-old Georg Stromberg must learn what every brass penny costs—from Rheingendorf grain wagons and night-loft tallies to a solo voyage north to Fasasanian Asham, storm shelter at Lofenheim, and a three-year salt pact at Tieben.",
+  "canon_source": "imanoliri/fantasy-worlds/fantasy_worlds/Montreia/",
+  "status": "review_only"
+}

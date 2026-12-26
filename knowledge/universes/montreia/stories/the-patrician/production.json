@@ -1,0 +1,20 @@
+{
+  "story_id": "the-patrician",
+  "issue": 51,
+  "approval_decision": "dec-e4b34452",
+  "approved_manuscript_artifact": "art-752e61f9",
+  "source_run": "run-6ae4af9b",
+  "integration_run": "run-2c5e990b",
+  "art_pass": {
+    "mode": "painterly-oil-raster",
+    "cover": {
+      "file": "cover.jpg",
+      "width": 832,
+      "height": 1248
+    },
+    "interior_plates": 15,
+    "interior_dimensions": "1248x832",
+    "note": "Sixteen cohesive painterly maritime oil-on-canvas raster plates (cover.jpg + pa_01..pa_15.jpg) locked verbatim from run-6ae4af9b."
+  },
+  "status": "draft-pr-pending-owner-review"
+}
