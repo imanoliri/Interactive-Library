@@ -39,6 +39,7 @@ class KdpPublisherTests(unittest.TestCase):
                 "clash-under-the-mountain",
                 "land-of-chivalry",
                 "settlers-of-planet-xxxxx",
+                "sons-of-the-fjord",
             },
         )
 
@@ -74,6 +75,14 @@ class KdpPublisherTests(unittest.TestCase):
         self.assertEqual(spx["chapters"], 10)
         self.assertEqual(spx["images"]["total_images"], 20)
         self.assertEqual(spx["images"]["images_with_alt"], 20)
+
+        # Valley of Dragons V: Sons of the Fjord passes technical KDP checks (9 chapters, 36 alt-tagged plates)
+        sotf = by_id["sons-of-the-fjord"]
+        self.assertEqual(sotf["readiness"], "dry_run_ready_owner_gates_pending")
+        self.assertEqual(sotf["chapters"], 9)
+        self.assertEqual(sotf["series_order"], 5)
+        self.assertEqual(sotf["images"]["total_images"], 36)
+        self.assertEqual(sotf["images"]["images_with_alt"], 36)
 
     def test_deterministic_epub_packaging_matches_committed_manifest(self) -> None:
         committed = json.loads(DRY_RUN_MANIFEST_PATH.read_text(encoding="utf-8"))
