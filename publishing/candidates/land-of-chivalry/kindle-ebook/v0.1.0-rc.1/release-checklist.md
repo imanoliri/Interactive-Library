@@ -1,4 +1,4 @@
-# KDP Release Readiness Checklist — Valley of Dragons IV: Land of Chivalry
+# KDP Release Readiness Checklist — Valley of Dragons V: Land of Chivalry
 
 - **Book ID:** `land-of-chivalry`
 - **Edition:** `kindle-ebook`
@@ -6,7 +6,7 @@
 - **Independent Web Edition:** `web-1.0.0` (unchanged by KDP revisions)
 - **Lifecycle Status:** `candidate` (dry run only — NO KDP upload or live publication)
 - **Deterministic Build Timestamp:** `2026-12-25T00:00:00Z`
-- **EPUB SHA-256:** `ff28433a61122af702c2380abefbd290dc1f8bf28de687ed36b53e911f620bc2` (16367076 bytes)
+- **EPUB SHA-256:** `06c186fe604974e79804e2798c03723967c229916752e74be5fde72b6f6ffbcc` (16367253 bytes)
 - **Verification:** `PASSED` (11 chapters, 49/49 alt-text images, ballad=yes, web-note=yes)
 
 ## 1. Automated Package Verification
@@ -17,7 +17,7 @@
 - [ ] Cover meets ideal KDP portrait size (1600x2560 px) & includes title/author typography (current: `JPEG 1024x1536`)
 
 ## 2. Identified Blockers
-- [ ] **[owner] `series_sequencing`:** Book 4 of 'Valley of Dragons'; commercial KDP launch should release books in order starting with Book 1.
+- [ ] **[owner] `series_sequencing`:** Book 5 of 'Valley of Dragons'; commercial KDP launch should release books in order starting with Book 1.
 - [ ] **[owner] `owner_ai_disclosure`:** Confirm KDP AI-generated content disclosure (text, cover art, interior illustrations).
 - [ ] **[owner] `owner_rights_isbn_exclusivity`:** Confirm rights, imprint, ISBN choice, and non-exclusivity (do NOT enroll in KDP Select while hosted publicly on web).
 - [ ] **[owner] `owner_previewer_signoff`:** Verify rendered package in Amazon Kindle Previewer / KDP Online Previewer before authorizing upload.

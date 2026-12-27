@@ -1,7 +1,7 @@
 {
   "schema": "interactive-library-kdp-package/v1",
   "book_id": "land-of-chivalry",
-  "title": "Valley of Dragons IV: Land of Chivalry",
+  "title": "Valley of Dragons V: Land of Chivalry",
   "book_path": "books/Valley_of_Dragons/Land_of_Chivalry",
   "source_file": "Land_of_Chivalry.html",
   "edition": "kindle-ebook",
@@ -12,8 +12,8 @@
   "identifier": "urn:interactive-library:land-of-chivalry:kindle-ebook:v0.1.0-rc.1",
   "artifact_filename": "land-of-chivalry-kindle-ebook-v0.1.0-rc.1.epub",
   "artifact_path": "dist/kdp/land-of-chivalry/kindle-ebook/v0.1.0-rc.1/land-of-chivalry-kindle-ebook-v0.1.0-rc.1.epub",
-  "epub_sha256": "ff28433a61122af702c2380abefbd290dc1f8bf28de687ed36b53e911f620bc2",
-  "epub_bytes": 16367076,
+  "epub_sha256": "06c186fe604974e79804e2798c03723967c229916752e74be5fde72b6f6ffbcc",
+  "epub_bytes": 16367253,
   "cover_filename": "cover.jpg",
   "cover": {
     "exists": true,
@@ -23,7 +23,7 @@
     "size_bytes": 428577,
     "ext_mismatch": false
   },
-  "word_count": 10666,
+  "word_count": 10726,
   "verification": {
     "ok": true,
     "errors": [],
@@ -38,7 +38,7 @@
     {
       "code": "series_sequencing",
       "owner": "owner",
-      "message": "Book 4 of 'Valley of Dragons'; commercial KDP launch should release books in order starting with Book 1."
+      "message": "Book 5 of 'Valley of Dragons'; commercial KDP launch should release books in order starting with Book 1."
     },
     {
       "code": "owner_ai_disclosure",

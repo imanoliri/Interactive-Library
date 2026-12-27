@@ -1,4 +1,4 @@
-# Title: Valley of Dragons V: Sons of the Fjord
+# Title: Valley of Dragons IV: Sons of the Fjord
 
 After the thaw that ended Freyja's long winter, a northern seeress brings word that the fjordlands are splintering under an ambitious war-jarl hunting three sacred Sea-Oath Relics. Sailing aboard the oak drakkar *Vindskjold* with dragon wings overhead and dwarven iron below, Alaric must earn trust across wary harbors, ruined mines, and windswept groves before the storm-fjord closes around them.
 
@@ -13,11 +13,11 @@ After the thaw that ended Freyja's long winter, a northern seeress brings word t
 - **Summary:** Northern seeress Astrid arrives at Castle Tarn with word that war-jarl Hakon is seizing ancient Sea-Oath Relics across the thawed fjordlands.
 - **Image:** Painterly high-fantasy RPG oil illustration of Alaric in worn silver plate with red dragon badge, elven paladins Gawain and Percival, and northern seeress Astrid in a sea-green hooded wool cloak holding an ash staff beside a candlelit stone map table, no text.
 - **Beats:**
-  - The Valley rests in steady peace after Khazad-Throm and Bretonnia.
+  - The Valley rests in steady peace after Freyja's winter and the Khazad-Throm alliance.
   - Astrid warns that Hakon exploits the post-thaw vacuum left after Freyja's winter dispersed.
-  - Gawain and Percival remain to guard the Valley and the Bretonnian manor while Alaric answers the sea-summons.
+  - Gawain and Percival remain to guard Castle Tarn, the Valley Council, and the dwarven alliance while Alaric answers the sea-summons.
 
-Peace had settled thickly across the Valley of Dragons, though Alaric knew better than to mistake quiet roads for an easy world. Below Castle Tarn's gray battlements, wagons heaped with dwarven iron bars and valley timber creaked past the mill bridge toward the river trade docks. The red dragon badge on Alaric's worn silver breastplate felt heavier than it had a year ago, carrying the memory of Khazad-Throm's deep tunnels and King Charles's riverside charter in Bretonnia.
+Peace had settled thickly across the Valley of Dragons, though Alaric knew better than to mistake quiet roads for an easy world. Below Castle Tarn's gray battlements, wagons heaped with dwarven iron bars and valley timber creaked past the mill bridge toward the river trade docks. The red dragon badge on Alaric's worn silver breastplate felt heavier than it had a year ago, carrying the memory of Freyja's frozen wastes and Khazad-Throm's deep tunnels.
 
 Inside the candlelit stone hall, a tall woman stepped forward beside Gawain and Percival. Her sea-green wool cloak still held the damp chill of high mountain passes, and small carved bone runes clicked gently along her ash staff as she set its butt against the floor. "I am Astrid, keeper of the Sea-Oaths along the northern sound," she said, unrolling a salt-stained parchment chart across the oak map table. "Since the unnatural winter melted away and Freyja's forces broke, the fjords have had no single voice to bind the jarls together."
 
@@ -29,7 +29,7 @@ Percival glanced down at the eastern margin of the chart, remembering green Myth
 
 "No, lord paladin—he serves only his own ambition," Astrid answered. "We do not ask the Valley to conquer our shores. We ask for one witness strong enough to walk through our storms without turning them into a conquest."
 
-Alaric rested his hand upon his crossguard sword, thinking of Archbishop Anselm's prayer beside the Bretonnian charter: *May those who hold authority remember why authority is given.* He reminded his fellow paladins that Caradoc already tended their fortified manor along King Charles's river while the dwarven embassy kept watch with General Bhor's couriers. "Will you two hold the Valley Council and Tarn's walls if I go north?"
+Alaric rested his hand upon his crossguard sword, thinking of the Valley's hard-won vow from the frost war and the mountain tunnels: *Strength is given to shelter free peoples, never to rule over them.* He reminded his fellow paladins that Caradoc already patrolled the River City approaches while Ambassador Borin's dwarven embassy kept watch with General Bhor's couriers. "Will you two hold the Valley Council and Tarn's walls if I go north?"
 
 Gawain folded his arms across silver plate with a faint smile, agreeing to answer letters while Alaric chased salt spray. "Take Vaelor and travel lightly," Percival added warmly, reminding him that northern jarls measured guests by kept promises long before they measured sword steel.
 
@@ -135,14 +135,14 @@ Along the quay, fishermen paused with net needles poised in midair while childre
 - **Image:** Painterly high-fantasy RPG oil illustration inside a warm timber Nordic longhall lit by amber hearth-fire and hanging bronze lamps, gray-bearded Jarl Eirik in a dark blue fur-trimmed cloak speaking calmly across a carved oak table to Alaric, Astrid, and Bram, no text.
 - **Beats:**
   - Eirik recalls how Freyja's warriors used northern fjords only a season past.
-  - Alaric speaks plainly of Bretonnia's lesson: no outsider comes to rule Hafnvik.
+  - Alaric speaks plainly of the Valley's oath: no outsider comes to rule Hafnvik.
   - Eirik agrees to open the storehouses, provided the crew respects village law.
 
 Inside Eirik's timber longhall, a long strip of amber hearth-fire warmed woven wool tapestries and iron cooking-pots hanging from soot-darkened rafters. Bronze bowls of clear spring water and flat barley cakes stood neatly on a scarred oak table. Eirik sat squarely at the center bench, folding both weathered hands while listening to Astrid lay out Hakon's raids across the outer sound.
 
 "We bled enough during the winter storm last year," Eirik said evenly when Astrid fell silent. "Men who claimed they spoke for Freyja took our dried fish, stole our sons for oar-benches, and broke every harbor promise when the blizzards came. Now you sail in with a southern knight and a mountain dwarf asking my storehouses to empty themselves for another war."
 
-Alaric met the jarl's hard gaze without shifting backward on his bench. "No one here asks you to kneel or pay tribute, Jarl Eirik. A season past, I stood in a western kingdom where proud lords forgot that walls exist to shelter farmers and craft-guilds, not to squeeze them dry. We did not come to build a fort over Hafnvik. If Hakon takes the three Sea-Oath Relics, he will claim every fishing lane by right of iron—and your quay will be next."
+Alaric met the jarl's hard gaze without shifting backward on his bench. "No one here asks you to kneel or pay tribute, Jarl Eirik. We fought a winter goddess and marched beneath the mountains so free peoples could keep their own hearths, not trade one master for another. We did not come to build a fort over Hafnvik. If Hakon takes the three Sea-Oath Relics, he will claim every fishing lane by right of iron—and your quay will be next."
 
 Bram cleared his throat lightly and slid a small bar of clean Khazad-Throm trade iron onto the oak planks between them. "Nor do southern folk expect favors wrapped in thin air," the dwarf said briskly. "My guild trades square measure for square measure. Good wool, straight oak, sound rope—paid in honest metal and honest arms if trouble comes near your sheepfolds."
 
@@ -401,7 +401,7 @@ Astrid folded her hands calmly around her staff, letting Alaric feel the full we
 - **Summary:** Two carved limestone mine-wardens stand quietly flanking the Runic Anchor-Stone pedestal, awakening only to test intruders' resolve.
 - **Image:** Painterly high-fantasy RPG oil illustration of a noble carved dwarven vault chamber with two broad stone guardian statues illuminated by warm lantern-light standing calmly flanking a dark basalt anchor-stone etched with faint silver sea-runes as Alaric raises his deep-blue shield beside Bram holding his hammer defensively, zero gore, no text.
 - **Beats:**
-  - Alaric recognizes echoes of the weathered guardians from the Bretonnian abbey.
+  - Alaric recognizes ancient craft-wardens shaped to test intent rather than slaughter intruders.
   - Rather than smashing the hall apart, Bram reads the mason's balance-mark beneath the plinth.
   - Careful leverage and calm steel let the companions reach the pedestal safely.
 
@@ -409,7 +409,7 @@ Past the arched drain-corridor stood a quiet circular vault carved clean from so
 
 Flanking the plinth stood two broad limestone guardian figures carved in ancient dwarven mail, shields locked tightly across their chests. As Alaric's boot crossed the outer threshold ring, stone scraped softly against stone and both wardens shifted smoothly inward half a pace—blocking the dais without raising cruel blows.
 
-Alaric stood firm behind his deep-blue shield, remembering the silent limestone guardians inside the Bretonnian abbey cloister. "Wait, Bram—don't swing to break them," he called evenly. "Old craft guardians answer balance and intent, not reckless smashing."
+Alaric stood firm behind his deep-blue shield, studying the poised stone figures with the calm discipline he had learned beneath Khazad-Throm's deep vaults. "Wait, Bram—don't swing to break them," he called evenly. "Old craft guardians answer balance and intent, not reckless smashing."
 
 Bram paused mid-step, squinting past the raised stone shields toward faint inlaid markings running straight beneath the guardian plinths. A delighted whistle escaped his copper beard. "Of course! Pressure-counterweight! Dwarven builders always leave a key-stone for guildmasters who bother to look down!" Taking a clean iron pry-bar from his satchel, Bram slid it carefully beneath the twin lock-stones beside Alaric's steady braced boot and leaned smoothly until a deep satisfying click rang through the vaulted ceiling.
 
@@ -491,7 +491,7 @@ The envoy lifted a heavy blackened-iron model oar overhead so late-afternoon lig
 
 Quiet fell heavy as sea-fog across the meadow. Even stout shipwrights shifted uncomfortably on their turf benches, glancing sideways toward the harbor booms where Hakon's fast scouts watched the headlands.
 
-Alaric did not shout back across the grass. He stepped calmly beside Astrid, letting his worn armor and plain deep-blue shield speak without boast. "I know how tempting it feels to buy one quiet season with fear," he said in a voice that carried smoothly across the slope. "At home in the Valley, and in Khazad-Throm, and in Bretonnia, we learned that chains do not shrink when you pay them early—they only grow heavier next winter. Law belongs to the people who keep the harbor lit, never to whoever holds the biggest oar."
+Alaric did not shout back across the grass. He stepped calmly beside Astrid, letting his worn armor and plain deep-blue shield speak without boast. "I know how tempting it feels to buy one quiet season with fear," he said in a voice that carried smoothly across the slope. "At home in the Valley, across Freyja's frozen wastes, and beneath the halls of Khazad-Throm, we learned that chains do not shrink when you pay them early—they only grow heavier next winter. Law belongs to the people who keep the harbor lit, never to whoever holds the biggest oar."
 
 Beside the front bench, Jarl Eirik leaned slowly forward, watching Alaric measure the crowd. "Brave words," the harbor jarl muttered quietly when the envoy stalked back toward the road. "Yet Hakon's longships are fast. Will you stay through evening oath-taking to bind Kaldholm's captains openly with you—or slip past the harbor boom before dawn while the path to the Whispering Grove still stands quiet?"
 
@@ -742,15 +742,15 @@ Astrid placed her ash staff gently beside her chest, watching *Vindskjold*'s red
 Stepping smoothly near the carved prow, Alaric raised the bronze-bound Storm-Horn once cleanly toward sunlit sky. A deep warm resonant note rolled far over Hafnvik's turf roofs, lifting calm steady breeze squarely into the woollen sail and sending *Vindskjold* sweeping smoothly down the open fjord toward the wide blue sea.
 
 ## Passage: ch09_southern_plea
-- **Title:** A Sail from the Free Coast
+- **Title:** Tidings from Distant Seas
 - **Location:** Southern Sea-Lanes · Open Horizon
 - **Characters:** Alaric, Sigurd, Bram, Vaelor
-- **Summary:** Sailing homeward on steady blessed winds, *Vindskjold* sights a storm-battered southern merchant caravel carrying a desperate plea from the Free Coast.
+- **Summary:** Sailing homeward on steady blessed winds, *Vindskjold* aids a storm-battered merchant caravel whose captain brings word that distant kingdoms—from western Bretonnia to the southern Free Coast—have begun hearing of the Dragon Riders.
 - **Image:** Painterly high-fantasy RPG oil illustration of warm golden-turquoise southern seas where the oak drakkar Vindskjold approaches a smaller patched merchant ship with faded terracotta sails waving a bright distress pennant, sapphire dragon Vaelor soaring wide across sunny cumulus clouds while Alaric leans calmly over the carved dragon prow, no text.
 - **Beats:**
-  - Warm southern currents replace the cold slate waters of the fjords.
-  - A weary merchant captain cries that corsairs have seized a governor's daughter along the warm archipelagos of the Free Coast.
-  - Holding the Storm-Horn steady, Alaric turns his gaze toward a horizon where law and outlaw are harder to tell apart.
+  - Warm southern currents replace the cold slate waters of the fjords as Astrid remains north and Bram rides home with his Deep-Vein charts.
+  - A storm-battered merchant captain hails *Vindskjold* for fresh water and timber repair, sharing news from Bretonnia and the far southern Free Coast.
+  - Holding the Storm-Horn steady, Alaric steers homeward toward Castle Tarn knowing the wider world is beginning to notice the Order.
 
 Days slipped swiftly astern beneath the steady hum of blessed canvas. Cold slate fjords and spruce-topped cliffs faded peacefully into warm golden-turquoise waters sparkling beneath towering sunlit cumulus clouds. Salt air grew softer across deck boards while Sigurd hummed happily beside the steering oar, marveling how steadily *Vindskjold* held course without fighting sudden squalls.
 
@@ -758,8 +758,8 @@ Late on the fourth afternoon, Vaelor swept low across the bowsprit pointing stra
 
 Sigurd swung *Vindskjold* neatly alongside in smooth harbor poise while Alaric leaned attentively over the carved dragon prow. Across the narrow blue gap, a sun-browned merchant captain gripped his broken railing desperately, face drawn with sea-fatigue.
 
-"Mercy to any keel bound for civilized shores!" the captain cried hoarsely, waving a folded wax-sealed writ high above the rail. "Corsairs swept out of the warm islands off the Free Coast three nights past! They struck our convoy, robbed the Governor's coffers—and carried off his daughter right past the harbor watch! If you hold dragon wings and iron shields, follow the red reef south before they vanish behind the outer cays!"
+"Mercy to any keel with dry casks to spare!" the captain cried hoarsely, holding up a cracked wooden water-dipper. "A squall drove us off the trade lane three nights past and split our reserve barrel. Tell me—are those real dragon wings overhead? I have heard tales from Bretonnian harbors in the west, and as far south as the Free Coast, where governors and corsairs fight over every sealed charter! Word travels far about riders from the Valley who fought the long frost and marched beneath Khazad-Throm!"
 
-Alaric stood very quiet for several heartbeats, glancing down at the warm bronze curve of the Storm-Horn tucked squarely at his belt, then back at Sigurd and Bram watching calmly along the wet deck. Up above the sunlit masts, Vaelor circled wide toward shimmering southern islands where sea-spray sparkled gold.
+Alaric passed two clean water casks and a bundle of spare Hafnvik oak pegs across the lowered gang-plank before pausing beside Sigurd and Bram. Far astern, Astrid remained in the northern fjords keeping watch over the Sea-Oath Relics, while Bram guarded his finished Deep-Vein survey ledger meant for General Bhor's table beneath the mountain.
 
-"We did not earn a blessed keel just to leave strangers calling behind us," Alaric said quietly. "Yet remember what the north reminded us—never trust a sealed letter until we hear the whole truth from those inside the storm. Bring her about, Sigurd. Let's see what waits along the Free Coast."
+"Never trust a distant tale or a sealed writ until you hear the whole truth from those inside the storm," Alaric said quietly, resting one hand upon the warm bronze curve of the Storm-Horn at his belt. "For now, fair wind calls us home to Castle Tarn and our halls in the Valley. Set our bearing for the river mouth, Sigurd—something tells me heralds from wider realms will come knocking soon enough."

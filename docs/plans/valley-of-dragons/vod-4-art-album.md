@@ -1,4 +1,4 @@
-# Art Album & Visual Lock — Valley of Dragons IV: Land of Chivalry
+# Art Album & Visual Lock — Valley of Dragons V: Land of Chivalry
 
 Owner: Illustrator · Preset: heroic-saga · Rendering: built-in ImageGen
 

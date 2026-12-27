@@ -1,6 +1,6 @@
 {
   "schema": "interactive-library-release-log/v1",
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-27",
   "policy": {
     "kdp_select_allowed_while_web_live": false,
     "live_publish_requires_owner_authorization": true,
@@ -133,10 +133,10 @@
     },
     {
       "book_id": "land-of-chivalry",
-      "title": "Valley of Dragons IV: Land of Chivalry",
+      "title": "Valley of Dragons V: Land of Chivalry",
       "book_path": "books/Valley_of_Dragons/Land_of_Chivalry",
       "series": "Valley of Dragons",
-      "series_order": 4,
+      "series_order": 5,
       "web_edition": {
         "version": "web-1.0.0",
         "status": "live_static",
@@ -147,7 +147,7 @@
           "status": "candidate",
           "current_version": "0.1.0-rc.1",
           "manifest_path": "publishing/candidates/land-of-chivalry/kindle-ebook/v0.1.0-rc.1/package-manifest.json",
-          "epub_sha256": "ff28433a61122af702c2380abefbd290dc1f8bf28de687ed36b53e911f620bc2",
+          "epub_sha256": "06c186fe604974e79804e2798c03723967c229916752e74be5fde72b6f6ffbcc",
           "blockers": [
             "series_sequencing",
             "owner_ai_disclosure",
@@ -166,8 +166,8 @@
               "date": "2026-12-25",
               "note": "Initial #42 dry-run EPUB 3.0 package (no KDP upload, no pricing, no live publication).",
               "manifest_path": "publishing/candidates/land-of-chivalry/kindle-ebook/v0.1.0-rc.1/package-manifest.json",
-              "manifest_sha256": "a9587e1bc83ec4f959c8693231254d54c4b4123c85837894d8280c9562c51465",
-              "epub_sha256": "ff28433a61122af702c2380abefbd290dc1f8bf28de687ed36b53e911f620bc2",
+              "manifest_sha256": "989174eb5f8d62290647eb6fcee4751878b8af90d0dcd8daec2544b546e482e5",
+              "epub_sha256": "06c186fe604974e79804e2798c03723967c229916752e74be5fde72b6f6ffbcc",
               "supersedes": null,
               "superseded_by": null
             }

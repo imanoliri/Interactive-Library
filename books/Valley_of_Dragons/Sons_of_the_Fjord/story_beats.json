@@ -1,7 +1,7 @@
 {
     "schema": "interactive-library-story-beats/v1",
     "book_slug": "Valley_of_Dragons/Sons_of_the_Fjord",
-    "title": "Valley of Dragons V: Sons of the Fjord",
+    "title": "Valley of Dragons IV: Sons of the Fjord",
     "plates": [
         {
             "asset_src": "images/ch01_tarn_council.jpg",
@@ -15,9 +15,9 @@
             ],
             "summary": "Northern seeress Astrid arrives at Castle Tarn with word that war-jarl Hakon is seizing ancient Sea-Oath Relics across the thawed fjordlands.",
             "beats": [
-                "The Valley rests in steady peace after Khazad-Throm and Bretonnia.",
+                "The Valley rests in steady peace after Freyja's winter and the Khazad-Throm alliance.",
                 "Astrid warns that Hakon exploits the post-thaw vacuum left after Freyja's winter dispersed.",
-                "Gawain and Percival remain to guard the Valley and the Bretonnian manor while Alaric answers the sea-summons."
+                "Gawain and Percival remain to guard Castle Tarn, the Valley Council, and the dwarven alliance while Alaric answers the sea-summons."
             ],
             "image_brief": "Painterly high-fantasy RPG oil illustration of Alaric in worn silver plate with red dragon badge, elven paladins Gawain and Percival, and northern seeress Astrid in a sea-green hooded wool cloak holding an ash staff beside a candlelit stone map table, no text.",
             "paragraph_range": "p1-p8"
@@ -112,7 +112,7 @@
             "summary": "Jarl Eirik weighs memories of the frost war against Astrid's oath before granting the Order a hearing.",
             "beats": [
                 "Eirik recalls how Freyja's warriors used northern fjords only a season past.",
-                "Alaric speaks plainly of Bretonnia's lesson: no outsider comes to rule Hafnvik.",
+                "Alaric speaks plainly of the Valley's oath: no outsider comes to rule Hafnvik.",
                 "Eirik agrees to open the storehouses, provided the crew respects village law."
             ],
             "image_brief": "Painterly high-fantasy RPG oil illustration inside a warm timber Nordic longhall lit by amber hearth-fire and hanging bronze lamps, gray-bearded Jarl Eirik in a dark blue fur-trimmed cloak speaking calmly across a carved oak table to Alaric, Astrid, and Bram, no text.",
@@ -355,7 +355,7 @@
             ],
             "summary": "Two carved limestone mine-wardens stand quietly flanking the Runic Anchor-Stone pedestal, awakening only to test intruders' resolve.",
             "beats": [
-                "Alaric recognizes echoes of the weathered guardians from the Bretonnian abbey.",
+                "Alaric recognizes ancient craft-wardens shaped to test intent rather than slaughter intruders.",
                 "Rather than smashing the hall apart, Bram reads the mason's balance-mark beneath the plinth.",
                 "Careful leverage and calm steel let the companions reach the pedestal safely."
             ],
@@ -664,7 +664,7 @@
         },
         {
             "asset_src": "images/ch09_southern_plea.jpg",
-            "title": "A Sail from the Free Coast",
+            "title": "Tidings from Distant Seas",
             "location": "Southern Sea-Lanes \u00b7 Open Horizon",
             "characters": [
                 "Alaric",
@@ -672,11 +672,11 @@
                 "Bram",
                 "Vaelor"
             ],
-            "summary": "Sailing homeward on steady blessed winds, *Vindskjold* sights a storm-battered southern merchant caravel carrying a desperate plea from the Free Coast.",
+            "summary": "Sailing homeward on steady blessed winds, *Vindskjold* aids a storm-battered merchant caravel whose captain brings word that distant kingdoms\u2014from western Bretonnia to the southern Free Coast\u2014have begun hearing of the Dragon Riders.",
             "beats": [
-                "Warm southern currents replace the cold slate waters of the fjords.",
-                "A weary merchant captain cries that corsairs have seized a governor's daughter along the warm archipelagos of the Free Coast.",
-                "Holding the Storm-Horn steady, Alaric turns his gaze toward a horizon where law and outlaw are harder to tell apart."
+                "Warm southern currents replace the cold slate waters of the fjords as Astrid remains north and Bram rides home with his Deep-Vein charts.",
+                "A storm-battered merchant captain hails *Vindskjold* for fresh water and timber repair, sharing news from Bretonnia and the far southern Free Coast.",
+                "Holding the Storm-Horn steady, Alaric steers homeward toward Castle Tarn knowing the wider world is beginning to notice the Order."
             ],
             "image_brief": "Painterly high-fantasy RPG oil illustration of warm golden-turquoise southern seas where the oak drakkar Vindskjold approaches a smaller patched merchant ship with faded terracotta sails waving a bright distress pennant, sapphire dragon Vaelor soaring wide across sunny cumulus clouds while Alaric leans calmly over the carved dragon prow, no text.",
             "paragraph_range": "p14-p19"

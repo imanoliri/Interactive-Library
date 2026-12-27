@@ -60,12 +60,12 @@ class KdpPublisherTests(unittest.TestCase):
         self.assertEqual(pom["images"]["total_images"], 83)
         self.assertLess(pom["images"]["images_with_alt"], pom["images"]["total_images"])
 
-        # VoD IV passes technical checks, flags Intro target-word line + series order + owner gates
+        # VoD V passes technical checks, flags Intro target-word line + series order + owner gates
         loc = by_id["land-of-chivalry"]
         self.assertEqual(loc["readiness"], "dry_run_ready_owner_gates_pending")
         self.assertEqual(loc["images"]["total_images"], 49)
         self.assertEqual(loc["images"]["images_with_alt"], 49)
-        self.assertEqual(loc["series_order"], 4)
+        self.assertEqual(loc["series_order"], 5)
         self.assertIn("intro_production_note_stripped", {w["code"] for w in loc["warnings"]})
         self.assertIn("series_sequencing", {b["code"] for b in loc["blockers"]})
         self.assertIn("owner_ai_disclosure", {b["code"] for b in loc["blockers"]})
@@ -77,11 +77,11 @@ class KdpPublisherTests(unittest.TestCase):
         self.assertEqual(spx["images"]["total_images"], 20)
         self.assertEqual(spx["images"]["images_with_alt"], 20)
 
-        # Valley of Dragons V: Sons of the Fjord passes technical KDP checks (9 chapters, 36 alt-tagged plates)
+        # Valley of Dragons IV: Sons of the Fjord passes technical KDP checks (9 chapters, 36 alt-tagged plates)
         sotf = by_id["sons-of-the-fjord"]
         self.assertEqual(sotf["readiness"], "dry_run_ready_owner_gates_pending")
         self.assertEqual(sotf["chapters"], 9)
-        self.assertEqual(sotf["series_order"], 5)
+        self.assertEqual(sotf["series_order"], 4)
         self.assertEqual(sotf["images"]["total_images"], 36)
         self.assertEqual(sotf["images"]["images_with_alt"], 36)
 

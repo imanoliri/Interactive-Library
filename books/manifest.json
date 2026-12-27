@@ -83,11 +83,32 @@
         },
         {
           "type": "book",
+          "name": "Sons_of_the_Fjord",
+          "path": "Valley_of_Dragons/Sons_of_the_Fjord",
+          "cover": "cover.jpg",
+          "meta": {
+            "title": "Valley of Dragons IV: Sons of the Fjord",
+            "author": "Imanol Irizar",
+            "tags": [
+              "fantasy",
+              "dragons",
+              "vikings",
+              "fjords",
+              "voyage",
+              "tactical",
+              "heroic"
+            ],
+            "blurb": "Sailing north aboard the oak drakkar Vindskjold, Alaric and Vaelor cross fractured fjordlands to recover three Sea-Oath Relics, earn the trust of wary jarls, and face Jarl Hakon before the watching northern gods.",
+            "children_order": []
+          }
+        },
+        {
+          "type": "book",
           "name": "Land_of_Chivalry",
           "path": "Valley_of_Dragons/Land_of_Chivalry",
           "cover": "cover.jpg",
           "meta": {
-            "title": "Valley of Dragons IV: Land of Chivalry",
+            "title": "Valley of Dragons V: Land of Chivalry",
             "author": "Imanol Irizar",
             "tags": [
               "fantasy",
@@ -101,27 +122,6 @@
               "medieval"
             ],
             "blurb": "Alaric and the Dragon Rider Order travel to the Bretonnian Lands for a grand tourney and are drawn into a struggle of chivalry, faith, conspiracy and war that will decide whether dragons are feared or welcomed in Bellacourt.",
-            "children_order": []
-          }
-        },
-        {
-          "type": "book",
-          "name": "Sons_of_the_Fjord",
-          "path": "Valley_of_Dragons/Sons_of_the_Fjord",
-          "cover": "cover.jpg",
-          "meta": {
-            "title": "Valley of Dragons V: Sons of the Fjord",
-            "author": "Imanol Irizar",
-            "tags": [
-              "fantasy",
-              "dragons",
-              "vikings",
-              "fjords",
-              "voyage",
-              "tactical",
-              "heroic"
-            ],
-            "blurb": "Sailing north aboard the oak drakkar Vindskjold, Alaric and Vaelor cross fractured fjordlands to recover three Sea-Oath Relics, earn the trust of wary jarls, and face Jarl Hakon before the watching northern gods.",
             "children_order": []
           }
         }
