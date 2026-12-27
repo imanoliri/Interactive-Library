@@ -51,19 +51,19 @@ All metrics below are generated directly by `python3 scripts/kdp_publisher.py au
 | *Valley of Dragons I: Attack of the Dark God* | 10 | 7,283 | JPEG `540x360` | 36 | 2/36 | 13 | `cover_below_minimum`, `cover_not_portrait` |
 | *Valley of Dragons II: Winter of Wolves* | 10 | 8,153 | **PNG** `446x650` (mislabeled `.jpg`) | 29 | 0/29 | 5 | `cover_format_mismatch`, `cover_below_minimum` |
 | *Valley of Dragons III: Clash Under the Mountain* | 8 | 7,176 | JPEG `1999x1999` | 23 | 0/23 | 0 | `cover_not_portrait` |
-| *Valley of Dragons IV: Land of Chivalry* | 11 | 10,666 | JPEG `1024x1536` | 49 | **49/49** | 0 | **None** (dry-run ready; owner & series gates pending) |
+| *Valley of Dragons V: Land of Chivalry* | 11 | 10,666 | JPEG `1024x1536` | 49 | **49/49** | 0 | **None** (dry-run ready; owner & series gates pending) |
 
 ---
 
 ## 4. Recommended Launch Order & Publication Windows
 
 1. **Technical Dry-Run Candidate (Now — #42 Acceptance Test):**
-   - **Title & format:** *Valley of Dragons IV: Land of Chivalry* (`kindle-ebook` `v0.1.0-rc.1`).
+   - **Title & format:** *Valley of Dragons V: Land of Chivalry* (`kindle-ebook` `v0.1.0-rc.1`).
    - **Why selected for dry run:** Only title on `main` with a portrait JPEG cover meeting KDP minimums (`1024x1536`), uniform high-resolution child-safe plates (49/49), complete `story_beats.json` accessibility alt text, and verified prose rhythm.
-   - **Dry-run blockers surfaced:** Series sequencing (`Book 4` of *Valley of Dragons*), textless cover & ideal `1600x2560` upgrade, web Intro production-note stripping (automated), and owner-only gates (AI disclosure, rights/ISBN/non-exclusivity, Kindle Previewer sign-off).
+   - **Dry-run blockers surfaced:** Series sequencing (`Book 5` of *Valley of Dragons*), textless cover & ideal `1600x2560` upgrade, web Intro production-note stripping (automated), and owner-only gates (AI disclosure, rights/ISBN/non-exclusivity, Kindle Previewer sign-off).
 2. **Commercial Window 1 — Standalone First (*The Paths of Magic*):**
    - **Sequence:** Kindle eBook first (no series prerequisite), followed by Paperback once Kindle proofs cleanly.
    - **Prerequisites:** Portrait `1600x2560` titled KDP cover, review/upscale 26 low-res interior plates, add descriptive `alt` text for 74 missing images, owner AI-disclosure/rights/ISBN/Previewer sign-off.
-3. **Commercial Window 2 — Series Launch in Order (*Valley of Dragons* I → II → III → IV):**
-   - **Sequence:** Strictly **I → II → III → IV** (Kindle eBooks + Amazon Series Page first, then Paperback / optional Omnibus).
-   - **Prerequisites:** Cohesive portrait `1600x2560` titled series covers for Books I–IV, replace VoD I `540x360` landscape cover and VoD II mislabeled PNG `446x650` cover, upgrade low-res interiors on Books I–II, author `alt` text for Books I–III.
+3. **Commercial Window 2 — Series Launch in Order (*Valley of Dragons* I → II → III → IV → V):**
+   - **Sequence:** Strictly **I → II → III → IV → V** (Kindle eBooks + Amazon Series Page first, then Paperback / optional Omnibus).
+   - **Prerequisites:** Cohesive portrait `1600x2560` titled series covers for Books I–V, replace VoD I `540x360` landscape cover and VoD II mislabeled PNG `446x650` cover, upgrade low-res interiors on Books I–II, author `alt` text for Books I–III.

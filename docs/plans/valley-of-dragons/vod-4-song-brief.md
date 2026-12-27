@@ -38,7 +38,7 @@ The riders took others’ cares as their own.
 
 ## Background Song (`song.mp3`) Output Contract
 
-*Valley of Dragons IV: Land of Chivalry* · Music & Games · Suno. The track plays through the reader’s `.song-banner`.
+*Valley of Dragons V: Land of Chivalry* · Music & Games · Suno. The track plays through the reader’s `.song-banner`.
 
 ### Preset Style Tags
 
