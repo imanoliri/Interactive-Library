@@ -33,11 +33,19 @@
     },
     {
         "type": "img",
-        "src": "images/image13.png"
+        "src": "images/image7_b.jpg"
     },
     {
         "type": "img",
-        "src": "images/image22.png"
+        "src": "images/image13.jpg"
+    },
+    {
+        "type": "img",
+        "src": "images/image13_b.jpg"
+    },
+    {
+        "type": "img",
+        "src": "images/image22.jpg"
     },
     {
         "type": "img",
@@ -57,7 +65,7 @@
     },
     {
         "type": "img",
-        "src": "images/image33.png"
+        "src": "images/image33.jpg"
     },
     {
         "type": "img",
@@ -65,15 +73,31 @@
     },
     {
         "type": "img",
+        "src": "images/image34_b.jpg"
+    },
+    {
+        "type": "img",
         "src": "images/image18.jpg"
     },
     {
         "type": "img",
-        "src": "images/image15.png"
+        "src": "images/image18_b.jpg"
+    },
+    {
+        "type": "img",
+        "src": "images/image15.jpg"
+    },
+    {
+        "type": "img",
+        "src": "images/image15_b.jpg"
     },
     {
         "type": "img",
         "src": "images/image29.jpg"
+    },
+    {
+        "type": "img",
+        "src": "images/image29_b.jpg"
     },
     {
         "type": "img",
@@ -101,6 +125,10 @@
     },
     {
         "type": "img",
+        "src": "images/image10_b.jpg"
+    },
+    {
+        "type": "img",
         "src": "images/image9.jpg"
     },
     {
@@ -109,31 +137,51 @@
     },
     {
         "type": "img",
-        "src": "images/image20.png"
+        "src": "images/image20.jpg"
     },
     {
         "type": "img",
-        "src": "images/image16.png"
+        "src": "images/image16.jpg"
     },
     {
         "type": "img",
-        "src": "images/image8.png"
+        "src": "images/image16_b.jpg"
     },
     {
         "type": "img",
-        "src": "images/image26.png"
+        "src": "images/image8.jpg"
     },
     {
         "type": "img",
-        "src": "images/image21.png"
+        "src": "images/image26.jpg"
     },
     {
         "type": "img",
-        "src": "images/image19.png"
+        "src": "images/image26_b.jpg"
     },
     {
         "type": "img",
-        "src": "images/image35.png"
+        "src": "images/image21.jpg"
+    },
+    {
+        "type": "img",
+        "src": "images/image21_b.jpg"
+    },
+    {
+        "type": "img",
+        "src": "images/image19.jpg"
+    },
+    {
+        "type": "img",
+        "src": "images/image35.jpg"
+    },
+    {
+        "type": "img",
+        "src": "images/image35_b.jpg"
+    },
+    {
+        "type": "img",
+        "src": "images/image35_c.jpg"
     },
     {
         "type": "img",
@@ -142,5 +190,9 @@
     {
         "type": "img",
         "src": "images/image4.jpg"
+    },
+    {
+        "type": "img",
+        "src": "images/image4_b.jpg"
     }
 ]

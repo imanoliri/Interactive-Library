@@ -558,15 +558,22 @@ function getProseBetweenImages(imgIndex) {
     const nodes = Array.from(tab.querySelectorAll('p, img, figure.wip-scene-card'));
     const targetPos = nodes.indexOf(img);
     if (targetPos === -1) return [];
+    let groupStart = targetPos;
+    while (
+        groupStart > 0 &&
+        (nodes[groupStart - 1].tagName === 'IMG' || nodes[groupStart - 1].classList.contains('wip-scene-card'))
+    ) {
+        groupStart--;
+    }
     let startPos = 0;
-    for (let i = targetPos - 1; i >= 0; i--) {
+    for (let i = groupStart - 1; i >= 0; i--) {
         if (nodes[i].tagName === 'IMG' || nodes[i].classList.contains('wip-scene-card')) {
             startPos = i + 1;
             break;
         }
     }
     const paras = [];
-    for (let i = startPos; i < targetPos; i++) {
+    for (let i = startPos; i < groupStart; i++) {
         if (nodes[i].tagName === 'P') {
             const txt = (nodes[i].textContent || '').trim();
             if (txt) paras.push(txt);

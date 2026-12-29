@@ -50,6 +50,10 @@ img:hover {
     transform: scale(1.02);
 }
 
+img + img {
+    margin-top: 1.25rem;
+}
+
 /* Player row */
 .song-banner {
     display: flex;

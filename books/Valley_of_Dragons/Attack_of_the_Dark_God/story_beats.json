@@ -1,0 +1,754 @@
+{
+  "schema": "interactive-library-story-beats/v1",
+  "book_slug": "Valley_of_Dragons/Attack_of_the_Dark_God",
+  "title": "Valley of Dragons I: Attack of the Dark God",
+  "plates": [
+    {
+      "asset_src": "images/image30.jpg",
+      "title": "Harmony of the Three Races in the Valley",
+      "location": "Valley of Dragons · Mountain Lake Sanctuary",
+      "characters": [
+        "Gawain",
+        "Alderyth"
+      ],
+      "summary": "Dragons soar and rest peacefully alongside elven guardians in the majestic Valley of Dragons.",
+      "beats": [
+        "Majestic dragons flying over a serene alpine lake and rocky crags",
+        "An elven knight standing in harmony beside her magnificent scaled companion",
+        "A classical stone monument perched upon a rocky outcrop overlooking the calm waters"
+      ]
+    },
+    {
+      "asset_src": "images/image28.jpg",
+      "title": "The Arrival of the Dark God",
+      "location": "Valley of Dragons · Mountain Border",
+      "characters": [],
+      "summary": "A terrifying armored warlord representing the Dark God sits upon a menacing throne as shadows gather over the valley.",
+      "beats": [
+        "The Dark God seated upon an imposing spiked throne",
+        "Menacing dark armor with glowing embers and sharp pauldrons",
+        "An ominous crimson glow framing the shadowy villain"
+      ]
+    },
+    {
+      "asset_src": "images/image14.jpg",
+      "title": "March of the Dark God's Army",
+      "location": "Valley of Dragons",
+      "characters": [
+        "Dark God's Army (Orcs, Goblins, Undead, Necromancers, Gargoyles, Demons)"
+      ],
+      "summary": "The Dark God's invading army marches into the Valley of Dragons in three terrible tiers: goblins and orcs in the vanguard, undead and necromancers behind them, and winged gargoyles and demons looming above.",
+      "beats": [
+        "Orcs and goblins form the lower vanguard ranks of the Dark God's army",
+        "Undead and necromancers march in the middle ranks amid cold eerie mist",
+        "Winged gargoyles and towering shadow demons hover in the upper ranks under storm clouds"
+      ]
+    },
+    {
+      "asset_src": "images/image17.jpg",
+      "title": "Undead Soldier of the Dark Army",
+      "location": "Valley of Dragons · Mountain Passes",
+      "characters": [],
+      "summary": "An undead soldier, part of the Dark God's middle ranks, stands poised for battle with weapons and decaying armor.",
+      "beats": [
+        "Depicts an undead foot soldier from the Dark God's army",
+        "Features tattered armor, a rusted sword, and two arrows protruding from its back",
+        "Showcases the grim nature of the invading forces threatening the valley"
+      ]
+    },
+    {
+      "asset_src": "images/image12.jpg",
+      "title": "Shadow of the Dark God",
+      "location": "Valley of Dragons · Shadow Realm Abyss",
+      "characters": [],
+      "summary": "A menacing demon stands poised in the dark, bathed in eerie crimson rim-lighting against a pure black background.",
+      "beats": [
+        "A muscular demon crouches menacingly with large leathery wings outstretched",
+        "Curved ram-like horns frame a fierce face with glowing white eyes and sharp fangs",
+        "Vibrant crimson and magenta highlights define the creature against a pitch-black void"
+      ]
+    },
+    {
+      "asset_src": "images/image1.jpg",
+      "title": "Flight of the Dragon Rider Knights",
+      "location": "Valley of Dragons · Skies above the Valley",
+      "characters": [
+        "Gawain",
+        "Percival"
+      ],
+      "summary": "Dragon Rider Knights soar across the sky on their majestic dragons, prepared to defend the peaceful valley.",
+      "beats": [
+        "Two armored dragon rider knights mounted on soaring dragons in mid-air",
+        "Detailed dragon scales, expansive leathery wings, and medieval plate armor",
+        "Bird's-eye view looking down toward the blurred valley below through atmospheric mist"
+      ]
+    },
+    {
+      "asset_src": "images/image3.jpg",
+      "title": "Flight of the Dragon Rider Knights",
+      "location": "Valley of Dragons · Ruined Village Outskirts",
+      "characters": [
+        "Gawain",
+        "Alderyth"
+      ],
+      "summary": "Gawain rides his silver dragon Alderyth over the smoldering ruins of the valley to rescue young Alaric.",
+      "beats": [
+        "Gawain mounted upon his majestic silver dragon Alderyth soaring low over the valley",
+        "Smoldering ruins and devastated village structures visible along the hillside",
+        "Dynamic motion blur conveying high-speed aerial flight and urgency"
+      ]
+    },
+    {
+      "asset_src": "images/image7.jpg",
+      "title": "Gawain Rescues Young Alaric (1/2)",
+      "location": "Ruined birth village / Valley of Dragons skies",
+      "characters": [
+        "Gawain",
+        "Alderyth (silver dragon)",
+        "Alaric (age 2)"
+      ],
+      "summary": "In the smoldering aftermath of the attack on Alaric's birth village, elven paladin Gawain discovers two-year-old Alaric miraculously unharmed and flies him to safety atop his silver dragon Alderyth.",
+      "beats": [
+        "Alderyth's scales gleam silver rather than dark charcoal",
+        "Elven paladin Gawain holds two-year-old Alaric safely wrapped in his cloak",
+        "Distant smoke over the valley links the rescue to the fallen village below"
+      ]
+    },
+    {
+      "asset_src": "images/image7_b.jpg",
+      "title": "Gawain Rescues Young Alaric (2/2)",
+      "location": "Ruined birth village / Valley of Dragons skies",
+      "characters": [
+        "Gawain",
+        "Alderyth (silver dragon)",
+        "Alaric (age 2)"
+      ],
+      "summary": "In the smoldering aftermath of the attack on Alaric's birth village, elven paladin Gawain discovers two-year-old Alaric miraculously unharmed and flies him to safety atop his silver dragon Alderyth.",
+      "beats": [
+        "Alderyth's scales gleam silver rather than dark charcoal",
+        "Elven paladin Gawain holds two-year-old Alaric safely wrapped in his cloak",
+        "Distant smoke over the valley links the rescue to the fallen village below"
+      ]
+    },
+    {
+      "asset_src": "images/image13.jpg",
+      "title": "Alaric's Peaceful Upbringing (1/2)",
+      "location": "Adoptive village in the Valley of Dragons",
+      "characters": [
+        "Alaric (boy/youth)",
+        "Alaric's adoptive family",
+        "Patrolling Dragon Rider Knights (distant)"
+      ],
+      "summary": "Adopted by a kind village family, Alaric grows up happy, hardworking, and athletic, tending animals and helping in the garden while dragon riders patrol the skies overhead.",
+      "beats": [
+        "Young Alaric works cheerfully with his adoptive mother, father, and siblings",
+        "Warm cottages, gardens, and farm animals evoke the valley's fragile peacetime",
+        "Tiny distant dragon riders patrol the sky as a quiet reminder of the wider war"
+      ]
+    },
+    {
+      "asset_src": "images/image13_b.jpg",
+      "title": "Alaric's Peaceful Upbringing (2/2)",
+      "location": "Adoptive village in the Valley of Dragons",
+      "characters": [
+        "Alaric (boy/youth)",
+        "Alaric's adoptive family",
+        "Patrolling Dragon Rider Knights (distant)"
+      ],
+      "summary": "Adopted by a kind village family, Alaric grows up happy, hardworking, and athletic, tending animals and helping in the garden while dragon riders patrol the skies overhead.",
+      "beats": [
+        "Young Alaric works cheerfully with his adoptive mother, father, and siblings",
+        "Warm cottages, gardens, and farm animals evoke the valley's fragile peacetime",
+        "Tiny distant dragon riders patrol the sky as a quiet reminder of the wider war"
+      ]
+    },
+    {
+      "asset_src": "images/image22.jpg",
+      "title": "Caravan Porter and Dogmaster",
+      "location": "Valley road toward Rhyvall River cities",
+      "characters": [
+        "Alaric (young man)",
+        "Caravan merchants",
+        "Caravan dogs"
+      ],
+      "summary": "Leaving his village at sixteen, Alaric joins a merchant caravan as a hardworking porter and dogmaster, traveling along the valley roads toward the great river cities.",
+      "beats": [
+        "Chestnut horses draw a red-curtained merchant caravan wagon along the valley trade route",
+        "Athletic young Alaric serves visibly as porter and dogmaster with loyal caravan dogs",
+        "The distant Rhyvall River and walled stone city preview his arrival in Riventhorn"
+      ]
+    },
+    {
+      "asset_src": "images/image25.jpg",
+      "title": "Riventhorn on the Rhyvall River",
+      "location": "Riventhorn, Rhyvall River",
+      "characters": [
+        "Alaric (young man, distant or arriving)",
+        "Riventhorn townsfolk and river merchants"
+      ],
+      "summary": "The Rhyvall River carries highland stone, timber, and metals into bustling Riventhorn, where Alaric saves enough from caravan work to settle and seek an apprenticeship.",
+      "beats": [
+        "Half-timbered Riventhorn rises along both banks of the busy Rhyvall River",
+        "Flat-bottomed barges transport highland stone, timber, and metals to city artisans",
+        "Golden sunlight breaking over distant hills highlights the thriving human trade hub"
+      ]
+    },
+    {
+      "asset_src": "images/image11.jpg",
+      "title": "Apprentice at the Riventhorn Forge",
+      "location": "Smithy in Riventhorn",
+      "characters": [
+        "Alaric (young man)",
+        "Brom (blacksmith) or Torric (weaponsmith)"
+      ],
+      "summary": "In Riventhorn, Alaric apprentices under the gruff blacksmith Brom to master everyday ironwork, then earns a place under master weaponsmith Torric forging shields, bows, armor, and blades.",
+      "beats": [
+        "Young Alaric labors over the glowing anvil learning blacksmithing and weaponsmithing",
+        "Gruff master Brom or master weaponsmith Torric supervises beside racks of tools and finished gear",
+        "Incandescent hearth fire and sparks contrast cleanly against cool daylight from the Riventhorn street doorway"
+      ]
+    },
+    {
+      "asset_src": "images/image5.jpg",
+      "title": "Counsel at the Temple of Riventhorn",
+      "location": "Riventhorn Temple",
+      "characters": [
+        "Alaric",
+        "High Priest Igorion"
+      ],
+      "summary": "Alaric visits the grand temple in Riventhorn to seek spiritual counsel and is guided by high priest Igorion to embark on a pilgrimage to Kordran's pantheon in Silverdale.",
+      "beats": [
+        "Towering stone temple of Valerion in the river city of Riventhorn at twilight",
+        "Alaric as an earnest young traveler seeking guidance on his noble quest",
+        "Wise high priest Igorion counseling Alaric toward a pilgrimage to Silverdale"
+      ]
+    },
+    {
+      "asset_src": "images/image36.jpg",
+      "title": "Arrival at the Hidden Elven City",
+      "location": "Elven City · Forest Canopy",
+      "characters": [
+        "Alaric",
+        "Eloran"
+      ],
+      "summary": "Alaric and Eloran arrive at the breathtaking elven city, where homes are seamlessly woven into the living branches of colossal ancient trees connected by suspension bridges.",
+      "beats": [
+        "Colossal ancient trees forming the natural architecture of the elven city",
+        "Wooden rope suspension bridges connecting dwellings perched high among the canopy",
+        "Warm glowing lanterns and soft filtered sunlight illuminating the lush forest environment"
+      ]
+    },
+    {
+      "asset_src": "images/image33.jpg",
+      "title": "Viewing the Living Forest City from Above",
+      "location": "Valley of Dragons · Forest City Palace Balcony",
+      "characters": [
+        "Alaric",
+        "Eloran",
+        "Eryndor"
+      ],
+      "summary": "Alaric stands upon a high elven balcony overlooking the vast, living expanse of the forest city, preparing for his mentorship under Eryndor.",
+      "beats": [
+        "A grand circular elven stone balcony overlooking an endless canopy of green trees",
+        "Three figures gathered together, discussing Alaric's path forward",
+        "Sunlight breaking through morning mist over giant tree-top architecture in the distance"
+      ]
+    },
+    {
+      "asset_src": "images/image34.jpg",
+      "title": "Sword Training with Eryndor (1/2)",
+      "location": "Elven Forest City",
+      "characters": [
+        "Alaric",
+        "Eryndor"
+      ],
+      "summary": "In the Elven Forest City, retired dragon rider knight Eryndor trains Alaric in agile elven swordsmanship, balance, and discipline while Alaric lives among living-tree architecture.",
+      "beats": [
+        "Young Alaric sparring with his strict but fair elven mentor Eryndor",
+        "Eryndor depicted canonically as a tall, elegant, silver-haired retired elven knight",
+        "Living-tree architecture and lush glades of the Elven Forest City"
+      ]
+    },
+    {
+      "asset_src": "images/image34_b.jpg",
+      "title": "Sword Training with Eryndor (2/2)",
+      "location": "Elven Forest City",
+      "characters": [
+        "Alaric",
+        "Eryndor"
+      ],
+      "summary": "In the Elven Forest City, retired dragon rider knight Eryndor trains Alaric in agile elven swordsmanship, balance, and discipline while Alaric lives among living-tree architecture.",
+      "beats": [
+        "Young Alaric sparring with his strict but fair elven mentor Eryndor",
+        "Eryndor depicted canonically as a tall, elegant, silver-haired retired elven knight",
+        "Living-tree architecture and lush glades of the Elven Forest City"
+      ]
+    },
+    {
+      "asset_src": "images/image18.jpg",
+      "title": "Ambush at Greystone Pass (1/2)",
+      "location": "Greystone Pass",
+      "characters": [
+        "Mortag",
+        "Dragon Rider Knights",
+        "Alaric"
+      ],
+      "summary": "The undead sorcerer Mortag marches a vast army into the mountain defile of Greystone Pass, where the Dragon Rider Knights ambush the invaders from above with dragonfire and lances.",
+      "beats": [
+        "Narrow rocky mountain defile of Greystone Pass flanked by towering peaks",
+        "Undead human sorcerer-king Mortag commanding his advancing army and lightning spells",
+        "Elven Dragon Rider Knights diving from the mountain peaks with dragonfire and lances"
+      ]
+    },
+    {
+      "asset_src": "images/image18_b.jpg",
+      "title": "Ambush at Greystone Pass (2/2)",
+      "location": "Greystone Pass",
+      "characters": [
+        "Mortag",
+        "Dragon Rider Knights",
+        "Alaric"
+      ],
+      "summary": "The undead sorcerer Mortag marches a vast army into the mountain defile of Greystone Pass, where the Dragon Rider Knights ambush the invaders from above with dragonfire and lances.",
+      "beats": [
+        "Narrow rocky mountain defile of Greystone Pass flanked by towering peaks",
+        "Undead human sorcerer-king Mortag commanding his advancing army and lightning spells",
+        "Elven Dragon Rider Knights diving from the mountain peaks with dragonfire and lances"
+      ]
+    },
+    {
+      "asset_src": "images/image15.jpg",
+      "title": "The Deep Gorges of Greystone Pass (1/2)",
+      "location": "Greystone Pass · Mountain Valley",
+      "characters": [],
+      "summary": "An establishing view of the deep, winding mountain pass where the Dragon Rider Knights ambush Mortag's undead army.",
+      "beats": [
+        "Towering mountain peaks flank a lush, green alpine valley",
+        "A winding path follows the floor of the steep pass",
+        "Snow-dusted crags tower overhead under a clear sky"
+      ]
+    },
+    {
+      "asset_src": "images/image15_b.jpg",
+      "title": "The Deep Gorges of Greystone Pass (2/2)",
+      "location": "Greystone Pass · Mountain Valley",
+      "characters": [],
+      "summary": "An establishing view of the deep, winding mountain pass where the Dragon Rider Knights ambush Mortag's undead army.",
+      "beats": [
+        "Towering mountain peaks flank a lush, green alpine valley",
+        "A winding path follows the floor of the steep pass",
+        "Snow-dusted crags tower overhead under a clear sky"
+      ]
+    },
+    {
+      "asset_src": "images/image29.jpg",
+      "title": "Siege of Castle Tarn (1/2)",
+      "location": "Castle Tarn",
+      "characters": [
+        "Alaric",
+        "Gawain",
+        "Alderyth",
+        "Percival",
+        "Mythral",
+        "Mortag"
+      ],
+      "summary": "Mortag's undead legions besiege Castle Tarn, breaching the front gatehouse and towers while Alaric, squires, soldiers, and Dragon Rider Knights fight to defend the keep through a magical hailstorm.",
+      "beats": [
+        "Stone fortress of Castle Tarn with keep, twin front towers, curtain wall, and breached gatehouse",
+        "Alaric, squires, and human soldiers defending the battlements with bows and ballistae",
+        "Gawain on silver Alderyth and Percival on green Mythral confronting Mortag's magical hailstorm"
+      ]
+    },
+    {
+      "asset_src": "images/image29_b.jpg",
+      "title": "Siege of Castle Tarn (2/2)",
+      "location": "Castle Tarn",
+      "characters": [
+        "Alaric",
+        "Gawain",
+        "Alderyth",
+        "Percival",
+        "Mythral",
+        "Mortag"
+      ],
+      "summary": "Mortag's undead legions besiege Castle Tarn, breaching the front gatehouse and towers while Alaric, squires, soldiers, and Dragon Rider Knights fight to defend the keep through a magical hailstorm.",
+      "beats": [
+        "Stone fortress of Castle Tarn with keep, twin front towers, curtain wall, and breached gatehouse",
+        "Alaric, squires, and human soldiers defending the battlements with bows and ballistae",
+        "Gawain on silver Alderyth and Percival on green Mythral confronting Mortag's magical hailstorm"
+      ]
+    },
+    {
+      "asset_src": "images/image27.jpg",
+      "title": "The Siege of Greystone Pass",
+      "location": "Greystone Pass · Mountain Keep",
+      "characters": [
+        "Alaric",
+        "Mortag"
+      ],
+      "summary": "An undead dragon and invading forces assault the high mountain fortress at Greystone Pass.",
+      "beats": [
+        "A sleek green dragon perched on a dead tree breathes a jet of fire across the mountain canyon.",
+        "A distant stone fortress atop a sheer cliff burns with heavy orange flames and dark smoke plumes.",
+        "Jagged mountain peaks tower over a deep valley river under an overcast, moonlight sky."
+      ]
+    },
+    {
+      "asset_src": "images/image31.jpg",
+      "title": "Grand Hall of the Order Celebration",
+      "location": "Dragon Order Citadel · Great Banquet Hall",
+      "characters": [
+        "Alaric",
+        "Gawain"
+      ],
+      "summary": "The Dragon Order holds a grand celebration in their magnificent hall to honor the fallen and knight Alaric as the first human Dragon Rider.",
+      "beats": [
+        "A vast medieval stone hall with towering vaulted ceilings and polished checkerboard marble flooring",
+        "Ornate wrought-iron chandeliers and colorful heraldic banners suspended from the upper galleries",
+        "An empty, solemn yet majestic ceremonial space bathed in warm candle and hearth light"
+      ]
+    },
+    {
+      "asset_src": "images/image23.jpg",
+      "title": "Alaric Knighted as Dragon Rider",
+      "location": "Valley of Dragons · Order Hall",
+      "characters": [
+        "Alaric",
+        "Gawain"
+      ],
+      "summary": "Following the victory over the Lich King, Alaric is knighted as the first human Dragon Rider Knight during the order's celebration ceremony.",
+      "beats": [
+        "Alaric kneels on a cushioned dais in full chainmail and a red tunic bearing a dark crest.",
+        "A noble figure rests the flat of a ceremonial sword upon his shoulder during the accolade.",
+        "Fellow knights and mentors look on from the stone hall background with pride."
+      ]
+    },
+    {
+      "asset_src": "images/image6.jpg",
+      "title": "Alaric's Triumphant Return to His Village",
+      "location": "Valley of Dragons · Alaric's Adoptive Village",
+      "characters": [
+        "Alaric"
+      ],
+      "summary": "Alaric returns in triumph to his adoptive village alongside fellow knights, welcomed by cheering townspeople under festive banners.",
+      "beats": [
+        "Knights in gleaming armor ride into the bustling village square.",
+        "Townspeople line the cobblestone street beneath hanging banners and festive flags.",
+        "Soaring white doves and bright daylight create a celebratory, welcoming atmosphere."
+      ]
+    },
+    {
+      "asset_src": "images/image32.jpg",
+      "title": "Festival Celebration in the Village Square",
+      "location": "Valley of Dragons · Village Square",
+      "characters": [
+        "Alaric",
+        "Guinevere"
+      ],
+      "summary": "Alaric returns home to a festive village celebration filled with banners, music, and joyful townspeople.",
+      "beats": [
+        "A bustling medieval village square decorated with colorful celebration banners and bunting.",
+        "Townspeople gathered in groups, enjoying festivities and music on a sunny afternoon.",
+        "Alaric and Guinevere standing near the center plaza surrounded by historic timber-framed houses."
+      ]
+    },
+    {
+      "asset_src": "images/image10.jpg",
+      "title": "Victory Feast Under the Stars (1/2)",
+      "location": "Alaric's Adoptive Home Village",
+      "characters": [
+        "Alaric",
+        "Guinevere"
+      ],
+      "summary": "Following the victory, Alaric returns home where the village throws a joyful nighttime outdoor feast under the stars, with roasted boar, cider, music, and Guinevere seated happily beside him.",
+      "beats": [
+        "Long village feast tables heaped with roasted meats, fruit, bread, and cider barrels",
+        "Outdoor nighttime village celebration under stars and warm lantern light",
+        "Alaric sharing joyful stories beside his childhood friend Guinevere"
+      ]
+    },
+    {
+      "asset_src": "images/image10_b.jpg",
+      "title": "Victory Feast Under the Stars (2/2)",
+      "location": "Alaric's Adoptive Home Village",
+      "characters": [
+        "Alaric",
+        "Guinevere"
+      ],
+      "summary": "Following the victory, Alaric returns home where the village throws a joyful nighttime outdoor feast under the stars, with roasted boar, cider, music, and Guinevere seated happily beside him.",
+      "beats": [
+        "Long village feast tables heaped with roasted meats, fruit, bread, and cider barrels",
+        "Outdoor nighttime village celebration under stars and warm lantern light",
+        "Alaric sharing joyful stories beside his childhood friend Guinevere"
+      ]
+    },
+    {
+      "asset_src": "images/image9.jpg",
+      "title": "The Wildflower Crown",
+      "location": "Meadow near Alaric's Adoptive Home Village",
+      "characters": [
+        "Alaric",
+        "Guinevere"
+      ],
+      "summary": "During a quiet moment away from the celebration, Guinevere gently presents Alaric with a handmade crown of village wildflowers as a tender keepsake of home.",
+      "beats": [
+        "Quiet meadow clearing near Alaric's home village surrounded by blooming wildflowers",
+        "Guinevere warmly presenting a handmade wildflower crown to Alaric",
+        "A tender keepsake moment before Alaric's dawn departure atop Vaelor"
+      ]
+    },
+    {
+      "asset_src": "images/image24.jpg",
+      "title": "The Paladin Trio and the Sword of the Dawn",
+      "location": "Lady of the Lake's lake, Forest of Faron / Dragon Rider Order headquarters",
+      "characters": [
+        "Alaric",
+        "Gawain",
+        "Percival",
+        "Lady of the Lake"
+      ],
+      "summary": "Alaric serves alongside fellow paladins Gawain and Percival to protect the Valley of Dragons, while the illustration tile depicts the Lady of the Lake's arm raising the Sword of the Dawn from the hidden silvery lake.",
+      "beats": [
+        "White-sleeved arm with gold bracelets rising vertically from pale-blue lake water",
+        "Ornate gold-hilted sword held upright above calm ripples",
+        "Chapter 9 context highlighting Alaric, Gawain, and Percival uniting the valley in hope and strategic defense"
+      ]
+    },
+    {
+      "asset_src": "images/image20.jpg",
+      "title": "Presentation of the Sword of the Dawn",
+      "location": "Lady of the Lake's lake, Forest of Faron",
+      "characters": [
+        "Lady of the Lake",
+        "Alaric",
+        "Gawain",
+        "Percival"
+      ],
+      "summary": "Armed with the Sword of the Dawn, Alaric returns from the mystical lake to meet with Gawain and Percival and plan the direct assault on the Dark God's lair.",
+      "beats": [
+        "Submerged silver-haired Lady of the Lake in a misty lily-pad lake",
+        "Glowing silver-white Sword of the Dawn hovering horizontally above her open hands",
+        "Chapter 9 turning point where Alaric returns with the sword to unite Gawain and Percival for the final assault"
+      ]
+    },
+    {
+      "asset_src": "images/image16.jpg",
+      "title": "Arrival at Mount Doom (1/2)",
+      "location": "Mount Doom volcanic wasteland",
+      "characters": [
+        "Alaric",
+        "Vaelor",
+        "Gawain",
+        "Alderyth",
+        "Percival",
+        "Mythral"
+      ],
+      "summary": "After two days of flight, the mightiest airborne army of dragon rider knights sights Mount Doom rising jagged and volcanic above a barren wasteland of lava rivers and black tar.",
+      "beats": [
+        "Jagged black volcanic peak of Mount Doom erupting beneath a smoky orange-and-black sky",
+        "Glowing rivers of lava winding across a desolate foreground of dark rock and reflective pools",
+        "Chapter 10 beat introducing the mighty airborne army of dragon rider knights sighting the Dark God's domain"
+      ]
+    },
+    {
+      "asset_src": "images/image16_b.jpg",
+      "title": "Arrival at Mount Doom (2/2)",
+      "location": "Mount Doom volcanic wasteland",
+      "characters": [
+        "Alaric",
+        "Vaelor",
+        "Gawain",
+        "Alderyth",
+        "Percival",
+        "Mythral"
+      ],
+      "summary": "After two days of flight, the mightiest airborne army of dragon rider knights sights Mount Doom rising jagged and volcanic above a barren wasteland of lava rivers and black tar.",
+      "beats": [
+        "Jagged black volcanic peak of Mount Doom erupting beneath a smoky orange-and-black sky",
+        "Glowing rivers of lava winding across a desolate foreground of dark rock and reflective pools",
+        "Chapter 10 beat introducing the mighty airborne army of dragon rider knights sighting the Dark God's domain"
+      ]
+    },
+    {
+      "asset_src": "images/image8.jpg",
+      "title": "The Fiery Vortex of Mount Doom",
+      "location": "Mount Doom · Volcano Summit",
+      "characters": [],
+      "summary": "A massive swirling vortex of fire and ash rages violently above the dark, barren volcanic lands.",
+      "beats": [
+        "A colossal tornado of bright orange and yellow flame dominates the upper sky.",
+        "Dark, heavy storm clouds and smoky dark air swirl below the blazing funnel.",
+        "The harsh contrast of fiery inferno against absolute darkness sets a perilous mood."
+      ]
+    },
+    {
+      "asset_src": "images/image26.jpg",
+      "title": "Ascending Above the Firestorm (1/2)",
+      "location": "Mount Doom · Storm Clouds",
+      "characters": [
+        "Alaric",
+        "Gawain",
+        "Percival"
+      ],
+      "summary": "Alaric devises a plan for the dragon rider strike team to ascend above the chaotic firestorm and dive directly into the eye of the storm.",
+      "beats": [
+        "Dragon riders battle fierce winds and chaotic firestorms",
+        "Alaric proposes a daring tactical ascent above the clouds",
+        "The strike team prepares to dive into the calm eye of the storm"
+      ]
+    },
+    {
+      "asset_src": "images/image26_b.jpg",
+      "title": "Ascending Above the Firestorm (2/2)",
+      "location": "Mount Doom · Storm Clouds",
+      "characters": [
+        "Alaric",
+        "Gawain",
+        "Percival"
+      ],
+      "summary": "Alaric devises a plan for the dragon rider strike team to ascend above the chaotic firestorm and dive directly into the eye of the storm.",
+      "beats": [
+        "Dragon riders battle fierce winds and chaotic firestorms",
+        "Alaric proposes a daring tactical ascent above the clouds",
+        "The strike team prepares to dive into the calm eye of the storm"
+      ]
+    },
+    {
+      "asset_src": "images/image21.jpg",
+      "title": "Diving Through the Eye of the Storm (1/2)",
+      "location": "Sky above Mount Doom / eye of the storm funnel",
+      "characters": [
+        "Alaric",
+        "Vaelor",
+        "Gawain",
+        "Alderyth",
+        "Percival",
+        "Mythral"
+      ],
+      "summary": "The three paladins and their strike team break above the storm clouds, locate the calm eye of the tempest, and dive straight down through the fiery funnel into Mount Doom's magma chamber.",
+      "beats": [
+        "White hurricane cloud vortex diagram with blue, orange, and red airflow arrows",
+        "Explicit red 'Strike Team' text label pointing into the storm eye",
+        "Chapter 10 narrative beat of Alaric, Gawain, Percival, and the strike team diving from peaceful high skies into Mount Doom's fiery funnel"
+      ]
+    },
+    {
+      "asset_src": "images/image21_b.jpg",
+      "title": "Diving Through the Eye of the Storm (2/2)",
+      "location": "Sky above Mount Doom / eye of the storm funnel",
+      "characters": [
+        "Alaric",
+        "Vaelor",
+        "Gawain",
+        "Alderyth",
+        "Percival",
+        "Mythral"
+      ],
+      "summary": "The three paladins and their strike team break above the storm clouds, locate the calm eye of the tempest, and dive straight down through the fiery funnel into Mount Doom's magma chamber.",
+      "beats": [
+        "White hurricane cloud vortex diagram with blue, orange, and red airflow arrows",
+        "Explicit red 'Strike Team' text label pointing into the storm eye",
+        "Chapter 10 narrative beat of Alaric, Gawain, Percival, and the strike team diving from peaceful high skies into Mount Doom's fiery funnel"
+      ]
+    },
+    {
+      "asset_src": "images/image19.jpg",
+      "title": "Descent into Mount Doom Magma Chamber",
+      "location": "Mount Doom · Magma Chamber",
+      "characters": [
+        "Alaric",
+        "Gawain"
+      ],
+      "summary": "The strike team dives through the eye of the storm into the dark rocky chimney and magma chamber of Mount Doom.",
+      "beats": [
+        "Ascending through wet storm clouds above the valley battlefield",
+        "Locating the eye of the storm and diving into the thermal funnel",
+        "Descending through the volcanic chimney into the deep magma chamber"
+      ]
+    },
+    {
+      "asset_src": "images/image35.jpg",
+      "title": "Crossing Into the Dark God's Lair (1/3)",
+      "location": "Magma chamber and entrance to the Dark God's lair, Mount Doom",
+      "characters": [
+        "Alaric",
+        "Gawain",
+        "Percival"
+      ],
+      "summary": "The twelve knights land on a central rock platform, cross a narrow stone bridge over glowing magma, and follow Alaric and the glowing Sword of the Dawn into the rune-carved entrance of the Dark God's lair.",
+      "beats": [
+        "Vast magma-lit cavern with jagged obsidian stalactites and a narrow natural stone bridge",
+        "Carved stone doorway on the left pierced by a vertical slit of cool light, plus bottom-right watermarks",
+        "Chapter 10 beat of Alaric leading the twelve knights across the bridge into the rune-carved corridors of the Dark God's lair"
+      ]
+    },
+    {
+      "asset_src": "images/image35_b.jpg",
+      "title": "Crossing Into the Dark God's Lair (2/3)",
+      "location": "Magma chamber and entrance to the Dark God's lair, Mount Doom",
+      "characters": [
+        "Alaric",
+        "Gawain",
+        "Percival"
+      ],
+      "summary": "The twelve knights land on a central rock platform, cross a narrow stone bridge over glowing magma, and follow Alaric and the glowing Sword of the Dawn into the rune-carved entrance of the Dark God's lair.",
+      "beats": [
+        "Vast magma-lit cavern with jagged obsidian stalactites and a narrow natural stone bridge",
+        "Carved stone doorway on the left pierced by a vertical slit of cool light, plus bottom-right watermarks",
+        "Chapter 10 beat of Alaric leading the twelve knights across the bridge into the rune-carved corridors of the Dark God's lair"
+      ]
+    },
+    {
+      "asset_src": "images/image35_c.jpg",
+      "title": "Crossing Into the Dark God's Lair (3/3)",
+      "location": "Magma chamber and entrance to the Dark God's lair, Mount Doom",
+      "characters": [
+        "Alaric",
+        "Gawain",
+        "Percival"
+      ],
+      "summary": "The twelve knights land on a central rock platform, cross a narrow stone bridge over glowing magma, and follow Alaric and the glowing Sword of the Dawn into the rune-carved entrance of the Dark God's lair.",
+      "beats": [
+        "Vast magma-lit cavern with jagged obsidian stalactites and a narrow natural stone bridge",
+        "Carved stone doorway on the left pierced by a vertical slit of cool light, plus bottom-right watermarks",
+        "Chapter 10 beat of Alaric leading the twelve knights across the bridge into the rune-carved corridors of the Dark God's lair"
+      ]
+    },
+    {
+      "asset_src": "images/image2.jpg",
+      "title": "The Dark God's Spectral Guard",
+      "location": "Dark God's Lair · Throne Hall",
+      "characters": [],
+      "summary": "The Dark God's elite guard of spectral figures cloaked in shadows emerge with blades drawn.",
+      "beats": [
+        "A group of shrouded spectral figures materialize in the dark throne hall.",
+        "Cowled heads conceal their faces in deep, featureless shadow.",
+        "They wield swords and daggers that gleam with cold, dark magic."
+      ]
+    },
+    {
+      "asset_src": "images/image4.jpg",
+      "title": "The Dark God Unleashes Torrents of Fire (1/2)",
+      "location": "Evil's Lair · Inner Sanctum",
+      "characters": [],
+      "summary": "The Dark God raises his hand, casting a dark spell and releasing a sweeping torrent of fire across the chamber.",
+      "beats": [
+        "The Dark God stands upon a rocky outcropping in his underground lair",
+        "He raises a hand wreathed in intense, blazing orange and yellow magic",
+        "Sparks and ember fragments fill the air in a dramatic, fiery display"
+      ]
+    },
+    {
+      "asset_src": "images/image4_b.jpg",
+      "title": "The Dark God Unleashes Torrents of Fire (2/2)",
+      "location": "Evil's Lair · Inner Sanctum",
+      "characters": [],
+      "summary": "The Dark God raises his hand, casting a dark spell and releasing a sweeping torrent of fire across the chamber.",
+      "beats": [
+        "The Dark God stands upon a rocky outcropping in his underground lair",
+        "He raises a hand wreathed in intense, blazing orange and yellow magic",
+        "Sparks and ember fragments fill the air in a dramatic, fiery display"
+      ]
+    }
+  ]
+}
