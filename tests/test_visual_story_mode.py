@@ -154,6 +154,39 @@ class VisualStoryModeTests(unittest.TestCase):
         tpl = (REPO_ROOT / "scripts" / "book_template.py").read_text(encoding="utf-8")
         self.assertIn('name="viewport"', tpl)
 
+    def test_multi_image_slot_compilation_and_reader_support(self) -> None:
+        html_src = """<!DOCTYPE html>
+<html><body>
+<p>Intro.</p>
+<h1>Chapter 1: Twin Plates</h1>
+<p>Shared passage paragraph before multiple plates.</p>
+<p><span><img src="images/slot1.jpg" alt="Beat (1/2)" /></span><span><img src="images/slot1_b.jpg" alt="Beat (2/2)" /></span></p>
+<p><span><img src="images/slot1_c.jpg" alt="Beat (3/3)" /></span></p>
+</body></html>"""
+        with tempfile.TemporaryDirectory() as tmp:
+            bdir = Path(tmp) / "books" / "Multi_Book"
+            (bdir / "images").mkdir(parents=True)
+            (bdir / "contents").mkdir()
+            for fname in ("slot1.jpg", "slot1_b.jpg", "slot1_c.jpg"):
+                (bdir / "images" / fname).write_bytes(b"fakejpg")
+            src_path = bdir / "Multi_Book.html"
+            src_path.write_text(html_src, encoding="utf-8")
+
+            generate_interactive_book_from_html(
+                str(bdir).replace("\\", "/"), str(src_path).replace("\\", "/")
+            )
+            built = (bdir / "index.html").read_text(encoding="utf-8")
+            idx1 = built.index('data-asset-src="images/slot1.jpg"')
+            idx2 = built.index('data-asset-src="images/slot1_b.jpg"')
+            idx3 = built.index('data-asset-src="images/slot1_c.jpg"')
+            self.assertLess(idx1, idx2)
+            self.assertLess(idx2, idx3)
+
+        css = (REPO_ROOT / "scripts" / "interactive_book.css").read_text(encoding="utf-8")
+        self.assertIn("img + img", css)
+        js = (REPO_ROOT / "scripts" / "interactive_book.js").read_text(encoding="utf-8")
+        self.assertIn("let groupStart = targetPos;", js)
+
 
 if __name__ == "__main__":
     unittest.main()
