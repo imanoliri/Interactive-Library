@@ -1,0 +1,1637 @@
+{
+  "schema": "interactive-library-story-beats/v1",
+  "book_slug": "Paths_of_Magic",
+  "title": "The Paths of Magic",
+  "plates": [
+    {
+      "asset_src": "images/cover_frontispiece.jpg",
+      "title": "Book Cover — The Paths of Magic (Frontispiece)",
+      "location": "Elysia (Coastal Land of Water to Mage Tower)",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Cover art showcasing young Magnus embarking on his journey across Elysia to master the elemental paths of magic from the coastal Land of Water to the mysterious Mage Tower.",
+      "beats": [
+        "An open arcane grimoire representing the paths of magic",
+        "Magnus's journey from coastal Elysia toward the distant Mage Tower",
+        "Vertical 2:3 cover framing with clean upper 22% sky/mist for title placement"
+      ]
+    },
+    {
+      "asset_src": "images/image6.jpg",
+      "title": "Chapter 1 — Solitary Boy in the Coastal Village",
+      "location": "Magnus's coastal village, Elysia",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Establishing view of Magnus's unnamed coastal village and the solitary boy playing with sand towers along the shoreline apart from the busy fishing community.",
+      "beats": [
+        "Cliffside coastal fishing village with wooden boats and stone harbor",
+        "Young Magnus staying apart on the sandy beach building sand towers and watching the sea",
+        "Other village children and fishermen occupied in the distance"
+      ]
+    },
+    {
+      "asset_src": "images/image73.jpg",
+      "title": "Chapter 1 — First Water Magic at the Sandcastle",
+      "location": "Beach near Magnus's coastal village, Elysia",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "On a summer afternoon, ten-year-old Magnus discovers his magic for the first time by gently drawing seawater around the moat of his beach sandcastle while other children watch.",
+      "beats": [
+        "Detailed sandcastle built on the summer beach beside gentle ocean surf",
+        "Ten-year-old Magnus subtly manipulating water to circle and protect the castle base",
+        "Startled village children noticing the rare magical display from nearby"
+      ]
+    },
+    {
+      "asset_src": "images/image28.jpg",
+      "title": "Chapter 1 — Family Counsel and Early Water Mastery",
+      "location": "Magnus's family cottage, coastal village, Elysia",
+      "characters": [
+        "Magnus",
+        "Magnus's father"
+      ],
+      "summary": "After Magnus's father returns from sea, the fisherman family gathers around their table to discuss Magnus's rare magic, while years of quiet practice grow his water affinity.",
+      "beats": [
+        "Fisherman family gathered around the wooden cottage table after returning from sea",
+        "Warm hearth and oil-lamp light contrasting early quiet water magic",
+        "Magnus maturing from age ten into a focused young adult honing water manipulation"
+      ]
+    },
+    {
+      "asset_src": "images/image55.jpg",
+      "title": "Chapter 1 — Paying the Merchant for Access to the Book (1/2)",
+      "location": "Coastal village square / merchant caravan, Elysia",
+      "characters": [
+        "Magnus",
+        "Magnus's father"
+      ],
+      "summary": "Magnus's father and the village mayor pool two months' wages to pay a shrewd traveling merchant so Magnus can read the rare magical book under supervision.",
+      "beats": [
+        "Traveling merchant caravan arrived in the coastal village with a rare magical book",
+        "Magnus's fisherman father and the village mayor paying two months' wages for reading access",
+        "Eager young-adult Magnus awaiting permission under the merchant's watchful eye"
+      ]
+    },
+    {
+      "asset_src": "images/image55_b.jpg",
+      "title": "Chapter 1 — Paying the Merchant for Access to the Book (2/2)",
+      "location": "Coastal village square / merchant caravan, Elysia",
+      "characters": [
+        "Magnus",
+        "Magnus's father"
+      ],
+      "summary": "Magnus's father and the village mayor pool two months' wages to pay a shrewd traveling merchant so Magnus can read the rare magical book under supervision.",
+      "beats": [
+        "Traveling merchant caravan arrived in the coastal village with a rare magical book",
+        "Magnus's fisherman father and the village mayor paying two months' wages for reading access",
+        "Eager young-adult Magnus awaiting permission under the merchant's watchful eye"
+      ]
+    },
+    {
+      "asset_src": "images/image69.jpg",
+      "title": "Chapter 1 — Studying the Eight-Path Book",
+      "location": "Merchant caravan area, coastal village, Elysia",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Under the merchant's watchful eye, Magnus studies the rare eight-section magic book—decoding its elemental drawings and symbols despite limited reading skill.",
+      "beats": [
+        "Young-adult Magnus reading the rented book intensely despite basic literacy",
+        "Book pages filled with vivid illustrations and symbols of the paths of magic (water, trees, earth, sun, wind, fire, lightning)",
+        "Study taking place under the merchant's watchful eye during the paid afternoon"
+      ]
+    },
+    {
+      "asset_src": "images/image16.jpg",
+      "title": "The Eight Paths of Magic",
+      "location": "Magnus's coastal village, Elysia",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Deciphering the drawings and elemental symbols inside The Paths of Magic, Magnus grasps that mastery comes from understanding each element's essence and resolves to learn every path.",
+      "beats": [
+        "Open book showing eight distinct elemental sections and recurring essence motifs",
+        "Warm interior lantern light against cool coastal twilight",
+        "Magnus's quiet spark of resolve to master all paths of magic"
+      ]
+    },
+    {
+      "asset_src": "images/image68.jpg",
+      "title": "Awakening Affinity for the Sea",
+      "location": "Land of Water / Magnus's coastal village, Elysia",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Obsessed with the book's insights, Magnus realizes his innate affinity for water is only a beginning and looks out toward the sea determined to uncover water's true essence.",
+      "beats": [
+        "Rustic coastal fishing village overlooking the open Land of Water",
+        "Sunlit emerald headlands meeting crashing turquoise ocean swells",
+        "Magnus's nascent affinity with water foreshadowing deeper mastery"
+      ]
+    },
+    {
+      "asset_src": "images/image44.jpg",
+      "title": "Reading the Tides and Currents",
+      "location": "Land of Water, Elysia",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Day after day, Magnus watches waves, tides, and rip currents clash against the rocks, searching for the hidden causal relationships governing ocean motion.",
+      "beats": [
+        "Layered wave crests and outward-pulling rip currents clashing near coastal rocks",
+        "Visual emphasis on fluid dynamics, eddies, and tidal interplay",
+        "Magnus's curious, analytical observation of ocean behavior"
+      ]
+    },
+    {
+      "asset_src": "images/image80.jpg",
+      "title": "The Beckoning Whirlpool (1/2)",
+      "location": "Land of Water, Elysia",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Drawn by warnings and curiosity alike, Magnus gazes at the distant roaring whirlpool—convinced it holds the central key to understanding water's essence.",
+      "beats": [
+        "Solitary young Magnus observing from a rugged cliff edge above the bay",
+        "Luminous spiraling whirlpool framed by towering sea stacks and mist",
+        "Sense of danger balanced with irresistible intellectual curiosity"
+      ]
+    },
+    {
+      "asset_src": "images/image80_b.jpg",
+      "title": "The Beckoning Whirlpool (2/2)",
+      "location": "Land of Water, Elysia",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Drawn by warnings and curiosity alike, Magnus gazes at the distant roaring whirlpool—convinced it holds the central key to understanding water's essence.",
+      "beats": [
+        "Solitary young Magnus observing from a rugged cliff edge above the bay",
+        "Luminous spiraling whirlpool framed by towering sea stacks and mist",
+        "Sense of danger balanced with irresistible intellectual curiosity"
+      ]
+    },
+    {
+      "asset_src": "images/image9.jpg",
+      "title": "Charge of the Giant Swordfish (1/2)",
+      "location": "Land of Water, Elysia",
+      "characters": [
+        "Magnus",
+        "Giant Swordfish"
+      ],
+      "summary": "Mid-swim toward the whirlpool, Magnus is suddenly confronted in deep water by a massive, fast-charging swordfish and must use quick water magic to survive.",
+      "beats": [
+        "Sudden underwater appearance of a massive, swift swordfish",
+        "Magnus conjuring dense pockets of air bubbles to disrupt its sight and charge",
+        "Water-current deflection guiding the creature's sharp nose past by inches"
+      ]
+    },
+    {
+      "asset_src": "images/image9_b.jpg",
+      "title": "Charge of the Giant Swordfish (2/2)",
+      "location": "Land of Water, Elysia",
+      "characters": [
+        "Magnus",
+        "Giant Swordfish"
+      ],
+      "summary": "Mid-swim toward the whirlpool, Magnus is suddenly confronted in deep water by a massive, fast-charging swordfish and must use quick water magic to survive.",
+      "beats": [
+        "Sudden underwater appearance of a massive, swift swordfish",
+        "Magnus conjuring dense pockets of air bubbles to disrupt its sight and charge",
+        "Water-current deflection guiding the creature's sharp nose past by inches"
+      ]
+    },
+    {
+      "asset_src": "images/image13.jpg",
+      "title": "Past the Jagged Shallows (1/2)",
+      "location": "Land of Water, Elysia",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Having outmaneuvered the swordfish, Magnus navigates treacherous crashing surf along jagged coastal rocks until the looming whirlpool comes into view ahead.",
+      "beats": [
+        "Treacherous jagged black coastal rocks battered by surging waves",
+        "Magnus skillfully navigating the dangerous reef channels using water control",
+        "First ominous glimpse of the swirling whirlpool ahead across the water"
+      ]
+    },
+    {
+      "asset_src": "images/image13_b.jpg",
+      "title": "Past the Jagged Shallows (2/2)",
+      "location": "Land of Water, Elysia",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Having outmaneuvered the swordfish, Magnus navigates treacherous crashing surf along jagged coastal rocks until the looming whirlpool comes into view ahead.",
+      "beats": [
+        "Treacherous jagged black coastal rocks battered by surging waves",
+        "Magnus skillfully navigating the dangerous reef channels using water control",
+        "First ominous glimpse of the swirling whirlpool ahead across the water"
+      ]
+    },
+    {
+      "asset_src": "images/image67.jpg",
+      "title": "Approaching the Treacherous Whirlpool",
+      "location": "Land of Water",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Magnus navigates past jagged coastal rocks and studies the spiraling currents of a treacherous whirlpool that conceals an underwater vortex tunnel.",
+      "beats": [
+        "Treacherous coastal waters beside jagged dark rocks",
+        "Massive swirling ocean whirlpool pulling currents downward",
+        "Magnus swimming steadily while observing the spiraling underwater tunnel"
+      ]
+    },
+    {
+      "asset_src": "images/image41.jpg",
+      "title": "Pulled Into the Underwater Vortex",
+      "location": "Land of Water",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Magnus willingly lets the accelerating whirlpool pull him down through the spiraling vortex into a miraculous air-filled underwater cave holding a glowing drop-shaped crystal.",
+      "beats": [
+        "Accelerating spiral of the underwater whirlpool funnel",
+        "Magnus riding the current willingly rather than panicking",
+        "Transition from deep swirling sea into a hidden air-filled cave below"
+      ]
+    },
+    {
+      "asset_src": "images/image72.jpg",
+      "title": "The Air-Filled Cave and Water Crystal",
+      "location": "Land of Water",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Magnus arrives inside the miraculous air-filled underwater cave and beholds the softly glowing drop-shaped Water Essence Crystal at its center.",
+      "beats": [
+        "Miraculous air-filled pocket beneath the ocean waves",
+        "Softly glowing drop-shaped Water Essence Crystal at the cave's center",
+        "Magnus standing in quiet wonder before the source of water magic"
+      ]
+    },
+    {
+      "asset_src": "images/image83.jpg",
+      "title": "Awakening the Path of Water",
+      "location": "Land of Water",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Touching the Water Essence Crystal floods Magnus's mind with deep understanding of tides and currents, allowing him to form a breathing air bubble and glide swiftly past a wary swordfish.",
+      "beats": [
+        "Magnus touching the glowing teardrop Water Essence Crystal",
+        "Understanding of tides, waves, and fluid displacement awakening in his mind",
+        "Magnus swimming effortlessly with a breathing air bubble as the swordfish keeps its distance"
+      ]
+    },
+    {
+      "asset_src": "images/image47.jpg",
+      "title": "Entering the Land of Trees (1/2)",
+      "location": "Land of Trees",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Having mastered water, Magnus leaves his coastal home and enters the lush, eerie green canopy of the Land of Trees, sensing the forest watching him.",
+      "beats": [
+        "Magnus traveling inland from his coastal home into the Land of Trees",
+        "Thick woodland canopy casting an eerie, luminous greenish light",
+        "Massive moss-draped trunks evoking a quiet sense of being watched"
+      ]
+    },
+    {
+      "asset_src": "images/image47_b.jpg",
+      "title": "Entering the Land of Trees (2/2)",
+      "location": "Land of Trees",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Having mastered water, Magnus leaves his coastal home and enters the lush, eerie green canopy of the Land of Trees, sensing the forest watching him.",
+      "beats": [
+        "Magnus traveling inland from his coastal home into the Land of Trees",
+        "Thick woodland canopy casting an eerie, luminous greenish light",
+        "Massive moss-draped trunks evoking a quiet sense of being watched"
+      ]
+    },
+    {
+      "asset_src": "images/image15.jpg",
+      "title": "The Watchful Living Forest (1/2)",
+      "location": "Land of Trees",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Magnus notices gnarled trees with eerily human-like faces and limbs that seem to shift in his peripheral vision yet stand motionless when he looks directly at them.",
+      "beats": [
+        "Knotted tree trunks subtly resembling human faces and limbs",
+        "Uncanny sensation of movement just out of the corner of Magnus's eye",
+        "Forest tolerating Magnus's presence due to his affinity with water magic"
+      ]
+    },
+    {
+      "asset_src": "images/image15_b.jpg",
+      "title": "The Watchful Living Forest (2/2)",
+      "location": "Land of Trees",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Magnus notices gnarled trees with eerily human-like faces and limbs that seem to shift in his peripheral vision yet stand motionless when he looks directly at them.",
+      "beats": [
+        "Knotted tree trunks subtly resembling human faces and limbs",
+        "Uncanny sensation of movement just out of the corner of Magnus's eye",
+        "Forest tolerating Magnus's presence due to his affinity with water magic"
+      ]
+    },
+    {
+      "asset_src": "images/image32.jpg",
+      "title": "The Living Forest of Moss and Roots",
+      "location": "Land of Trees",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Magnus enters the Land of Trees and senses an uncanny living presence in the mossy ancient forest, noticing knotted trunks that resemble human faces while feeling a quiet kinship with his water magic.",
+      "beats": [
+        "Gnarled moss-blanketed ancient tree overhanging a winding dirt trail",
+        "Cool mist drifting through dense woodland depths",
+        "Subtle living-forest presence echoing Magnus's affinity between water and trees"
+      ]
+    },
+    {
+      "asset_src": "images/image42.jpg",
+      "title": "Hazards Beneath the Emerald Canopy (1/2)",
+      "location": "Land of Trees",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Moving deeper into the Land of Trees, Magnus carefully avoids dangerous swaying clusters of wild hawthorn and oversized territorial beehives hidden amid the vibrant green canopy.",
+      "beats": [
+        "Dense vertical trunks bathed in bright emerald and chartreuse canopy mist",
+        "Overgrown russet leaf floor winding deeper into the untamed woods",
+        "Hidden territorial dangers—wild hawthorn thickets and oversized beehives—skirted by Magnus"
+      ]
+    },
+    {
+      "asset_src": "images/image42_b.jpg",
+      "title": "Hazards Beneath the Emerald Canopy (2/2)",
+      "location": "Land of Trees",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Moving deeper into the Land of Trees, Magnus carefully avoids dangerous swaying clusters of wild hawthorn and oversized territorial beehives hidden amid the vibrant green canopy.",
+      "beats": [
+        "Dense vertical trunks bathed in bright emerald and chartreuse canopy mist",
+        "Overgrown russet leaf floor winding deeper into the untamed woods",
+        "Hidden territorial dangers—wild hawthorn thickets and oversized beehives—skirted by Magnus"
+      ]
+    },
+    {
+      "asset_src": "images/image57.jpg",
+      "title": "Awakened Giants of the Deep Forest",
+      "location": "Land of Trees",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "In the deeper, wilder heart of the forest, trees grow colossal and fiercely defensive—one lashes a branch at Magnus while distant walking trees stir—leading toward the ancient hollowed heart-tree.",
+      "beats": [
+        "Colossal gnarled trees towering above misty emerald depths",
+        "Sudden whipping branch narrowly dodged by alert Magnus",
+        "Distant walking trees and the looming ancient hollow tree ahead"
+      ]
+    },
+    {
+      "asset_src": "images/image45.jpg",
+      "title": "Entering the Canyon of Earth (1/2)",
+      "location": "Land of Earth",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Emerging from the forest into the Land of Earth, Magnus follows a winding trail that transitions from loose soil to packed clay and hard stone as rising rocky hills narrow into a rugged canyon.",
+      "beats": [
+        "Rugged uneven terrain shifting from soil to packed clay and hard stone",
+        "Tilted stratified rock slabs narrowing into towering canyon hills",
+        "Magnus journeying deeper into the Land of Earth"
+      ]
+    },
+    {
+      "asset_src": "images/image45_b.jpg",
+      "title": "Entering the Canyon of Earth (2/2)",
+      "location": "Land of Earth",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Emerging from the forest into the Land of Earth, Magnus follows a winding trail that transitions from loose soil to packed clay and hard stone as rising rocky hills narrow into a rugged canyon.",
+      "beats": [
+        "Rugged uneven terrain shifting from soil to packed clay and hard stone",
+        "Tilted stratified rock slabs narrowing into towering canyon hills",
+        "Magnus journeying deeper into the Land of Earth"
+      ]
+    },
+    {
+      "asset_src": "images/image29.jpg",
+      "title": "Cracked Clay Beneath Overhanging Cliffs (1/2)",
+      "location": "Land of Earth",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Deep inside the sun-baked canyon, Magnus navigates dry cracked clay basins and treacherous eroded sand while keeping wary of towering overhanging cliffs prone to rockslides.",
+      "beats": [
+        "Deeply cracked dried clay basin and treacherous eroded sandy rock footing",
+        "Fractured ochre cliff walls and towering unstable rock overhangs",
+        "Magnus cautiously avoiding rockslide zones in the harsh heat"
+      ]
+    },
+    {
+      "asset_src": "images/image29_b.jpg",
+      "title": "Cracked Clay Beneath Overhanging Cliffs (2/2)",
+      "location": "Land of Earth",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Deep inside the sun-baked canyon, Magnus navigates dry cracked clay basins and treacherous eroded sand while keeping wary of towering overhanging cliffs prone to rockslides.",
+      "beats": [
+        "Deeply cracked dried clay basin and treacherous eroded sandy rock footing",
+        "Fractured ochre cliff walls and towering unstable rock overhangs",
+        "Magnus cautiously avoiding rockslide zones in the harsh heat"
+      ]
+    },
+    {
+      "asset_src": "images/image64.jpg",
+      "title": "High Plateau of Red Buttes and Hidden Ravines",
+      "location": "Land of Earth",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Climbing a steep ramp out of the canyon onto a high plateau, Magnus looks out over vast barren hills, dry scrub, weathered red buttes, and treacherous hidden ravines.",
+      "beats": [
+        "Steep plateau outlook overlooking endless hills and flat-topped sandstone buttes",
+        "Eroded earthen trenches, sparse dry scrub, and hidden ravines below",
+        "Magnus surveying the vast expanse of the Land of Earth ahead"
+      ]
+    },
+    {
+      "asset_src": "images/image60.jpg",
+      "title": "The Earth Golem of the Rocky Plateau",
+      "location": "Land of Earth",
+      "characters": [
+        "Magnus",
+        "Earth Golem"
+      ],
+      "summary": "Navigating the perilous rocky maze of hills and ravines in the Land of Earth, Magnus encounters a towering earth golem emerging from a cave and uses the uneven terrain to evade it.",
+      "beats": [
+        "Steep plateau and dry rocky hills dotted with sparse scrub bushes and cracked trees",
+        "Golem slightly larger than a human, formed of layered rock and clay, emerging from a cave",
+        "Magnus using the natural labyrinth of cliffs and uneven ground to stay out of reach"
+      ]
+    },
+    {
+      "asset_src": "images/image24.jpg",
+      "title": "Arrival in the Golden Land of Sun (1/2)",
+      "location": "Land of Sun",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Emerging from the rocky hills of the Land of Earth, Magnus beholds the vast sunlit golden grasslands of the Land of Sun teeming with wild grains, horses, and soaring birds of prey.",
+      "beats": [
+        "Transition from rocky Earth hills into endless golden plains of wild grains",
+        "Winding river, herds of horses, and birds of prey soaring in a bright blue sky",
+        "Warm, energizing sunlight lifting Magnus's spirits"
+      ]
+    },
+    {
+      "asset_src": "images/image24_b.jpg",
+      "title": "Arrival in the Golden Land of Sun (2/2)",
+      "location": "Land of Sun",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Emerging from the rocky hills of the Land of Earth, Magnus beholds the vast sunlit golden grasslands of the Land of Sun teeming with wild grains, horses, and soaring birds of prey.",
+      "beats": [
+        "Transition from rocky Earth hills into endless golden plains of wild grains",
+        "Winding river, herds of horses, and birds of prey soaring in a bright blue sky",
+        "Warm, energizing sunlight lifting Magnus's spirits"
+      ]
+    },
+    {
+      "asset_src": "images/image58.jpg",
+      "title": "Pastoral Villages Under the Relentless Sun",
+      "location": "Land of Sun",
+      "characters": [
+        "Magnus",
+        "Sheep",
+        "Villagers"
+      ],
+      "summary": "As Magnus traverses the unforgiving heat of the sun-drenched plains—home to swift cheetahs and stampeding gnus—he comes upon peaceful farming villages raising crops and sheep beneath the bright sun.",
+      "beats": [
+        "Relentless heat of the Land of Sun requiring caution and Magnus's water magic for hydration",
+        "Distant plains perils such as cheetahs and territorial herds of gnus",
+        "Small farming villages cultivating crops and raising sheep under the bright sun"
+      ]
+    },
+    {
+      "asset_src": "images/image82.jpg",
+      "title": "Hospitality and Warning at the Grassland Farmstead",
+      "location": "Land of Sun",
+      "characters": [
+        "Magnus",
+        "Villagers"
+      ],
+      "summary": "Welcomed as a rare traveler by the remote grassland farmers, Magnus exchanges tales of his magical quest and learns the frightening local legend of a fierce gryphon preying on their sheep.",
+      "beats": [
+        "Remote grassland farmers welcoming Magnus warmly as a rare outside visitor",
+        "Exchanging stories of Magnus's quest across the paths of magic for local lore",
+        "Villagers' grave warning about a fierce gryphon preying on their sheep and attacking humans"
+      ]
+    },
+    {
+      "asset_src": "images/image61.jpg",
+      "title": "Flocks Beneath the Blazing Plains Sun (1/2)",
+      "location": "Land of Sun",
+      "characters": [
+        "Sheep",
+        "Gryphon"
+      ],
+      "summary": "Beneath the blazing sun of the open plains, vast flocks graze across the golden horizon while the looming threat of the marauding gryphon hangs over the remote settlements.",
+      "beats": [
+        "Endless golden grassland under the blinding, radiant sun",
+        "Grazing sheep vulnerable in the open plains around remote farming villages",
+        "Foreshadowing the dangerous gryphon hunting livestock from the sky"
+      ]
+    },
+    {
+      "asset_src": "images/image61_b.jpg",
+      "title": "Flocks Beneath the Blazing Plains Sun (2/2)",
+      "location": "Land of Sun",
+      "characters": [
+        "Sheep",
+        "Gryphon"
+      ],
+      "summary": "Beneath the blazing sun of the open plains, vast flocks graze across the golden horizon while the looming threat of the marauding gryphon hangs over the remote settlements.",
+      "beats": [
+        "Endless golden grassland under the blinding, radiant sun",
+        "Grazing sheep vulnerable in the open plains around remote farming villages",
+        "Foreshadowing the dangerous gryphon hunting livestock from the sky"
+      ]
+    },
+    {
+      "asset_src": "images/image7.jpg",
+      "title": "Ambush of the Fierce Gryphon by the River (1/2)",
+      "location": "Land of Sun",
+      "characters": [
+        "Magnus",
+        "Gryphon"
+      ],
+      "summary": "Following the villagers' warning, Magnus travels beside a river for water magic readiness when the fierce, eagle-headed gryphon swoops down to attack him.",
+      "beats": [
+        "Magnus staying close to a grassland river to keep water magic ready",
+        "Sudden swooping attack by the massive, fierce eagle-and-lion gryphon",
+        "High-stakes outdoor clash under the bright Land of Sun sky"
+      ]
+    },
+    {
+      "asset_src": "images/image7_b.jpg",
+      "title": "Ambush of the Fierce Gryphon by the River (2/2)",
+      "location": "Land of Sun",
+      "characters": [
+        "Magnus",
+        "Gryphon"
+      ],
+      "summary": "Following the villagers' warning, Magnus travels beside a river for water magic readiness when the fierce, eagle-headed gryphon swoops down to attack him.",
+      "beats": [
+        "Magnus staying close to a grassland river to keep water magic ready",
+        "Sudden swooping attack by the massive, fierce eagle-and-lion gryphon",
+        "High-stakes outdoor clash under the bright Land of Sun sky"
+      ]
+    },
+    {
+      "asset_src": "images/image18.jpg",
+      "title": "Gryphon Ambush by the Grasslands River (1/2)",
+      "location": "Land of Sun",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Magnus travels along the river in the sunny grasslands and clashes with a fierce gryphon, shifting from earth magic to a water-magic jet before later learning to bend light.",
+      "beats": [
+        "Sunlit grassy plains bordering a steady river in the Land of Sun",
+        "Magnus defends himself against a diving lion-eagle gryphon",
+        "Earth magic proves too slow, prompting a surging water-magic jet from the river"
+      ]
+    },
+    {
+      "asset_src": "images/image18_b.jpg",
+      "title": "Gryphon Ambush by the Grasslands River (2/2)",
+      "location": "Land of Sun",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Magnus travels along the river in the sunny grasslands and clashes with a fierce gryphon, shifting from earth magic to a water-magic jet before later learning to bend light.",
+      "beats": [
+        "Sunlit grassy plains bordering a steady river in the Land of Sun",
+        "Magnus defends himself against a diving lion-eagle gryphon",
+        "Earth magic proves too slow, prompting a surging water-magic jet from the river"
+      ]
+    },
+    {
+      "asset_src": "images/image34.jpg",
+      "title": "Mastering Light to Blind the Gryphon (1/2)",
+      "location": "Land of Sun",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Understanding how light bends, reflects, and concentrates, Magnus masters sun magic and blinds the attacking gryphon with a focused beam of sunlight so it retreats.",
+      "beats": [
+        "Magnus grasps reflection, refraction, and concentration of solar energy",
+        "A bright, focused beam of sunlight dazzles the returning gryphon",
+        "The beast retreats unharmed, completing Magnus's mastery of sun magic"
+      ]
+    },
+    {
+      "asset_src": "images/image34_b.jpg",
+      "title": "Mastering Light to Blind the Gryphon (2/2)",
+      "location": "Land of Sun",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Understanding how light bends, reflects, and concentrates, Magnus masters sun magic and blinds the attacking gryphon with a focused beam of sunlight so it retreats.",
+      "beats": [
+        "Magnus grasps reflection, refraction, and concentration of solar energy",
+        "A bright, focused beam of sunlight dazzles the returning gryphon",
+        "The beast retreats unharmed, completing Magnus's mastery of sun magic"
+      ]
+    },
+    {
+      "asset_src": "images/image50.jpg",
+      "title": "Essence of the Sun and Water Cycle Mastery",
+      "location": "Land of Sun",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Having mastered the essence of the sun and seen how solar heat drives the water cycle, Magnus prepares to continue his journey onward from the Land of Sun.",
+      "beats": [
+        "Solar warmth evaporates ocean water to form clouds and mountain rain",
+        "Magnus completes his mastery of the Path of Sun",
+        "The peaceful horizon sets up his departure toward the distant mountains"
+      ]
+    },
+    {
+      "asset_src": "images/image75.jpg",
+      "title": "Uphill Path Above the Sunny Plains",
+      "location": "Land of Wind",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Magnus follows the river out of the sunny farmed plains to the foothills, taking an uphill path through green forested slopes with sweeping views of the valley below and rocky mountains ahead.",
+      "beats": [
+        "Sunny plains, farms, and pastures end at forested green foothills",
+        "Magnus follows a beaten path winding uphill away from the river",
+        "Sweeping view reveals plains below and rocky mountains waiting ahead"
+      ]
+    },
+    {
+      "asset_src": "images/image22.jpg",
+      "title": "River Between Forest and Towering Cliffs",
+      "location": "Land of Wind",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Rejoining the calm blue river lined with smooth oval stones, Magnus walks between lush grassy forests on one side and towering vertical rocky mountains on the other.",
+      "beats": [
+        "Calm blue river curves over smooth oval stones along a gentle slope",
+        "Verdant grass and bird-filled forests border one side of the stream",
+        "High vertical rocky cliffs tower dramatically alongside the path"
+      ]
+    },
+    {
+      "asset_src": "images/image56.jpg",
+      "title": "Mirror Lake Beneath the Jagged Peaks",
+      "location": "Land of Wind",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Climbing steeper into the mountains, Magnus reaches a vast, mirror-still alpine lake enclosed by jagged peaks—a serene glacial reservoir and the last peaceful stop before the rocky heights.",
+      "beats": [
+        "Steeper climb leads Magnus into the high mountain cirque",
+        "Vast, calm alpine lake gathers rain and snowmelt from surrounding peaks",
+        "Last tranquil resting stop before entering the bare rocky wilderness above"
+      ]
+    },
+    {
+      "asset_src": "images/image1.jpg",
+      "title": "Ascending Toward the Ridge of Wind",
+      "location": "Land of Wind",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Magnus presses onward through the rugged Land of Wind, climbing jagged slopes toward a towering ridge where fierce mountain gusts sweep above a lush green valley.",
+      "beats": [
+        "Steep mountain slopes covered in pines and golden wildflowers rising toward jagged stone ridges",
+        "High alpine meadow nestled below towering cliffs under sweeping clouds",
+        "Magnus determinedly pushing upward without a river to guide him"
+      ]
+    },
+    {
+      "asset_src": "images/image52.jpg",
+      "title": "At the Cliff's Edge Above the Green Valley",
+      "location": "Land of Wind",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Reaching a high rocky ridge overlooking a vast green valley, Magnus braces against fierce winds nearly lifting him off his feet and sets his sights on the highest peak.",
+      "beats": [
+        "Towering terraced canyon walls framing a deep green valley below",
+        "Lone traveler Magnus bracing against fierce cliff-edge gusts",
+        "Distant highest peak beckoning across the sunlit sky"
+      ]
+    },
+    {
+      "asset_src": "images/image36.jpg",
+      "title": "Soaring Predators and the Harpy Ambush (1/2)",
+      "location": "Land of Wind",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "High in the realm of the wind, eagles and vultures ride powerful cliffside updrafts before screeching harpies dive from the sky to ambush Magnus.",
+      "beats": [
+        "Stratified high-altitude cliffside overlooking a misty green valley and snowy peaks",
+        "Eagles and vultures riding mountain updrafts above the chasm",
+        "Winged harpies diving down to ambush Magnus on the ridge"
+      ]
+    },
+    {
+      "asset_src": "images/image36_b.jpg",
+      "title": "Soaring Predators and the Harpy Ambush (2/2)",
+      "location": "Land of Wind",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "High in the realm of the wind, eagles and vultures ride powerful cliffside updrafts before screeching harpies dive from the sky to ambush Magnus.",
+      "beats": [
+        "Stratified high-altitude cliffside overlooking a misty green valley and snowy peaks",
+        "Eagles and vultures riding mountain updrafts above the chasm",
+        "Winged harpies diving down to ambush Magnus on the ridge"
+      ]
+    },
+    {
+      "asset_src": "images/image23.jpg",
+      "title": "Blinding Light and Water Against the Harpies",
+      "location": "Land of Wind",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Experienced against aerial foes, Magnus fends off the diving harpies with blinding bursts of sun-magic light and splashes of water that weigh down their wings.",
+      "beats": [
+        "Diving harpies with brown raptor wings attacking along the mountain cliffs",
+        "Magnus casting a fast blinding light cannon spell from the Sun path",
+        "Summoned splashes of water weighing down harpy wings to break the ambush"
+      ]
+    },
+    {
+      "asset_src": "images/image63.jpg",
+      "title": "Dispersing the Wind Furies with Stream Water",
+      "location": "Land of Wind",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "While climbing and crossing higher ground, Magnus encounters swirling elemental wind furies and disperses a pair of twisters by hurling stream water into them while keeping loose rocks pinned down.",
+      "beats": [
+        "Human-sized swirling elemental wind furies unable to climb vertical cliffs",
+        "Magnus hurling stream water to weigh down and disperse the twisters",
+        "Earth magic holding loose stones steady against the raging wind"
+      ]
+    },
+    {
+      "asset_src": "images/image4.jpg",
+      "title": "Climbing Toward the Twin Peaks Summit",
+      "location": "Land of Wind",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Leaving the thin-air zone where wind furies can no longer form, Magnus focuses entirely on climbing toward the towering twin peaks at the summit.",
+      "beats": [
+        "Thin high-altitude air above the reach of wind furies",
+        "Magnus focused on scaling the towering granite mountain slopes",
+        "Iconic twin peaks rising at the summit as the site of wind mastery"
+      ]
+    },
+    {
+      "asset_src": "images/image76.jpg",
+      "title": "Ascending the Mountain Ridges of Wind (1/2)",
+      "location": "Land of Wind",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Magnus ascends the steep limestone crags high above coastal waters in the Land of Wind, observing how fluid currents of air move across mountain valleys.",
+      "beats": [
+        "Solitary young-adult mage Magnus perched on jagged pale mountain crags overlooking a winding turquoise river gorge below",
+        "Sweeping forested mountain slopes and misty distant valleys under bright daylight sky",
+        "Subtle shimmering air currents curving up along the cliffside"
+      ]
+    },
+    {
+      "asset_src": "images/image76_b.jpg",
+      "title": "Ascending the Mountain Ridges of Wind (2/2)",
+      "location": "Land of Wind",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Magnus ascends the steep limestone crags high above coastal waters in the Land of Wind, observing how fluid currents of air move across mountain valleys.",
+      "beats": [
+        "Solitary young-adult mage Magnus perched on jagged pale mountain crags overlooking a winding turquoise river gorge below",
+        "Sweeping forested mountain slopes and misty distant valleys under bright daylight sky",
+        "Subtle shimmering air currents curving up along the cliffside"
+      ]
+    },
+    {
+      "asset_src": "images/image54.jpg",
+      "title": "Day and Night Thermal Wind Cycles",
+      "location": "Land of Wind",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Recalling his mastery of sun magic, Magnus visualizes how sun-warmed land drives daytime sea breezes and warm nocturnal waters reverse the airflow at night.",
+      "beats": [
+        "Split day-and-night coastal hillside and sea landscape",
+        "Warm rising air over sunlit coastal meadow curving toward cool sea air by day",
+        "Reversed warm rising air over moonlit ocean waters drifting back from cool land by night"
+      ]
+    },
+    {
+      "asset_src": "images/image77.jpg",
+      "title": "Wind Speed Rising Above the Earth",
+      "location": "Land of Wind",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Magnus observes how wind clings slowly near the rough ground and trees while racing swiftly high above the earth.",
+      "beats": [
+        "Wind slowed near grassy terrain and sheltered trees at ground level",
+        "Faster uninterrupted wind streams sweeping across clouds and high cliffs above",
+        "Magnus studying the contrast between calm low brush and high mountain gusts"
+      ]
+    },
+    {
+      "asset_src": "images/image3.jpg",
+      "title": "Measuring the Boundary Layer of Air",
+      "location": "Land of Wind",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Standing in an open mountain highland, Magnus perceives the full gradient of air dragging against the earth's surface while rushing unhindered high overhead.",
+      "beats": [
+        "Open highland ridge where low grass and shrubs stir gently",
+        "Layered streams of faster wind rising cleanly above the surface boundary",
+        "Magnus sensing the invisible gradient of slowing and accelerating air"
+      ]
+    },
+    {
+      "asset_src": "images/image46.jpg",
+      "title": "Compressed Gales Over the Mountain Ridge (1/2)",
+      "location": "Land of Wind",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Magnus watches cool air compress as it rushes up a steep mountain ridge and plunge down the far slope in accelerating turbulent gusts.",
+      "beats": [
+        "Steep mountain ridge forcing cool flowing air upward to clear the crest",
+        "Compressed accelerating airflow surging over the summit and sweeping down the leeward slope",
+        "Magnus perched safely on a rocky outcrop observing the mountain wind surge"
+      ]
+    },
+    {
+      "asset_src": "images/image46_b.jpg",
+      "title": "Compressed Gales Over the Mountain Ridge (2/2)",
+      "location": "Land of Wind",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Magnus watches cool air compress as it rushes up a steep mountain ridge and plunge down the far slope in accelerating turbulent gusts.",
+      "beats": [
+        "Steep mountain ridge forcing cool flowing air upward to clear the crest",
+        "Compressed accelerating airflow surging over the summit and sweeping down the leeward slope",
+        "Magnus perched safely on a rocky outcrop observing the mountain wind surge"
+      ]
+    },
+    {
+      "asset_src": "images/image51.jpg",
+      "title": "Twin Peaks Turbulence and Wind Gliding",
+      "location": "Land of Wind",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "At the Twin Peaks, Magnus discovers how funneled wind breaks into vibrating turbulence beyond the gap and learns to ride the mountain updrafts in an effortless glide.",
+      "beats": [
+        "Narrow gap between towering Twin Peaks funneling and accelerating the wind",
+        "Visible swirling eddies and turbulent currents breaking apart beyond the peaks",
+        "Magnus mastering the updrafts to glide down the cliffs with ease"
+      ]
+    },
+    {
+      "asset_src": "images/image12.jpg",
+      "title": "Ascent of the Lone Volcano",
+      "location": "Land of Fire, Elysia",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Magnus crosses the mountain ridgeline and beholds an active lone volcano rising above the tree line with a gray sulfur plume, beginning his ascent up its spiral path.",
+      "beats": [
+        "Mountain ridgeline overlooking the Land of Fire tree line",
+        "Lone active volcano crowned with a gray sulfur plume",
+        "Spiral ascent path winding from the base toward the summit",
+        "Young adult mage Magnus beginning his climb"
+      ]
+    },
+    {
+      "asset_src": "images/image25.jpg",
+      "title": "Braving the Secondary Chimneys",
+      "location": "Volcanic Slopes, Land of Fire",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Climbing the volcano's spiral path, Magnus wards off intermittent lava bursts and toxic fumes from secondary chimneys using wind shields and a clean-air mask.",
+      "beats": [
+        "Jagged secondary volcanic chimneys erupting along the ascent path",
+        "Sprays of molten lava droplets and thick clouds of toxic fumes",
+        "Magnus conjuring curved barriers of swirling wind magic",
+        "A localized clean-air mask around Magnus's nose and mouth"
+      ]
+    },
+    {
+      "asset_src": "images/image11.jpg",
+      "title": "Shields of Wind Amid Toxic Fumes (1/2)",
+      "location": "Volcanic Slopes, Land of Fire",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "As lava bursts and toxic gas thicken along the volcanic flank, Magnus maintains wind barriers and a shimmering clean-air mask around his face to breathe safely.",
+      "beats": [
+        "Dark basalt slopes streaked with incandescent molten lava bursts",
+        "Thick yellow-gray toxic fumes drifting from active side chimneys",
+        "Translucent wind barriers deflecting hot lava droplets",
+        "Magnus breathing safely through a conjured clean-air mask"
+      ]
+    },
+    {
+      "asset_src": "images/image11_b.jpg",
+      "title": "Shields of Wind Amid Toxic Fumes (2/2)",
+      "location": "Volcanic Slopes, Land of Fire",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "As lava bursts and toxic gas thicken along the volcanic flank, Magnus maintains wind barriers and a shimmering clean-air mask around his face to breathe safely.",
+      "beats": [
+        "Dark basalt slopes streaked with incandescent molten lava bursts",
+        "Thick yellow-gray toxic fumes drifting from active side chimneys",
+        "Translucent wind barriers deflecting hot lava droplets",
+        "Magnus breathing safely through a conjured clean-air mask"
+      ]
+    },
+    {
+      "asset_src": "images/image38.jpg",
+      "title": "The Glowing Side Vents",
+      "location": "Volcanic Caves, Land of Fire",
+      "characters": [
+        "Magnus",
+        "Fire elementals",
+        "Lava golems",
+        "Fire furies"
+      ],
+      "summary": "Silent side vents reveal deep red-glowing caves holding molten lava pools from which fire elementals, lava golems, and fire furies emerge.",
+      "beats": [
+        "Inactive side vents opening into deep, red-lit volcanic caves",
+        "Glowing pools of molten lava inside the cavern depths",
+        "Fire elementals, lava golems, and fire furies emerging into view",
+        "Magnus observing the threat from the rocky slope"
+      ]
+    },
+    {
+      "asset_src": "images/image65.jpg",
+      "title": "Fire Fury from the Caverns",
+      "location": "Volcanic Caves, Land of Fire",
+      "characters": [
+        "Magnus",
+        "Fire furies"
+      ],
+      "summary": "Swift, fragile fire furies burst from the glowing volcanic caves as raw manifestations of flame, only to be extinguished by Magnus's aimed blasts of water magic.",
+      "beats": [
+        "Agile fire furies formed of pure swirling flame emerging from cave vents",
+        "Red-lit volcanic cave mouth and dark obsidian terrain",
+        "Magnus channeling a targeted blast of water magic",
+        "Clouds of white steam as water extinguishes the fragile flame creature"
+      ]
+    },
+    {
+      "asset_src": "images/image37.jpg",
+      "title": "Battling the Volcanic Guardians",
+      "location": "Volcanic Caves, Land of Fire",
+      "characters": [
+        "Magnus",
+        "Lava golems",
+        "Fire elementals",
+        "Fire furies"
+      ],
+      "summary": "Magnus outmaneuvers heavy lava golems with boulders and combines wind gusts with water blasts to weaken and extinguish aggressive fire elementals.",
+      "beats": [
+        "Heavy magma-plated lava golem emerging slowly from volcanic caves",
+        "Fast, intensely burning fire elementals requiring combined magic",
+        "Magnus weakening flames with wind gusts before extinguishing them with water",
+        "Clever use of agility and tipped boulders against resilient golems"
+      ]
+    },
+    {
+      "asset_src": "images/image40.jpg",
+      "title": "Volcanic Ascent & Elemental Creatures",
+      "location": "Land of Fire (Volcano slopes)",
+      "characters": [
+        "Magnus",
+        "Fire Elemental",
+        "Lava Golem"
+      ],
+      "summary": "Ascending the volcano in the Land of Fire, Magnus battles fire furies, resilient lava golems, and fierce fire elementals using wind gusts and water magic before reaching the smoky summit.",
+      "beats": [
+        "Steep dark volcanic slopes streaked with magma fissures and drifting sulfur smoke",
+        "A blazing fire elemental wreathed in intense flames and dark metallic bands",
+        "Young mage Magnus combining gusts of wind with bursts of water magic to weaken and extinguish fiery creatures"
+      ]
+    },
+    {
+      "asset_src": "images/image49.jpg",
+      "title": "Confrontation with the Fire Avatar",
+      "location": "Land of Fire (Volcano summit chimney)",
+      "characters": [
+        "Magnus",
+        "Fire Avatar"
+      ],
+      "summary": "Inside the volcanic chimney, Magnus confronts the colossal Fire Avatar—wielding a huge flaming sword and crackling fire whip—and dashes with wind magic to evade its fury.",
+      "beats": [
+        "Vast smoky volcanic chimney dotted with bubbling lava pools and jagged obsidian rock",
+        "Towering Fire Avatar forged of living flame and molten stone bearing a huge fiery sword and long flame whip",
+        "Young adult Magnus accelerating with wind magic to evade devastating sweeping strikes"
+      ]
+    },
+    {
+      "asset_src": "images/image59.jpg",
+      "title": "Drawing Volcanic Heat to Power Water Magic",
+      "location": "Land of Fire (Volcanic chamber)",
+      "characters": [
+        "Magnus",
+        "Fire Avatar"
+      ],
+      "summary": "Deprived of sunlight deep inside the volcanic chamber, Magnus draws heat energy directly from hot volcanic rock to fortify his magic and blast the Fire Avatar with a mighty stream of water.",
+      "beats": [
+        "Dark volcanic chamber lit only by glowing rock heat and distant magma rivers",
+        "Magnus extracting thermal energy directly from superheated volcanic stone",
+        "A fortified, roaring torrent of water magic launched against the Fire Avatar"
+      ]
+    },
+    {
+      "asset_src": "images/image26.jpg",
+      "title": "Overlooking the Storm-Bound Land of Lightning",
+      "location": "Mountain border above the Land of Lightning",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "After crossing the mountain range, Magnus looks down over barren rocky hills trapped beneath a perpetual storm separating the Land of Lightning from the sunny grass plains behind him.",
+      "beats": [
+        "High mountain range acting as a natural barrier containing the storm",
+        "Treeless, barren rocky hills shrouded beneath a perpetual thunderhead",
+        "Magnus pausing on the ridge to watch distant lightning before descending into the Land of Lightning"
+      ]
+    },
+    {
+      "asset_src": "images/image81.jpg",
+      "title": "Traversing the Perpetual Storm & Charged Rocks (1/2)",
+      "location": "Land of Lightning (Storm-shrouded rocky hills)",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Descending beneath the storm clouds into perpetual rain, hail, and thunder, Magnus wraps himself tightly in his cloak and senses lightning-charged metallic rocks scattered across the dark hills.",
+      "beats": [
+        "Oppressive darkness beneath perpetual thunderclouds with slanting rain, hail, and forked lightning",
+        "Magnus wrapped tightly in his cloak focusing to resist sensory overwhelm",
+        "Varied metallic rocks scattered across the barren hills crackling with residual electrical charge"
+      ]
+    },
+    {
+      "asset_src": "images/image81_b.jpg",
+      "title": "Traversing the Perpetual Storm & Charged Rocks (2/2)",
+      "location": "Land of Lightning (Storm-shrouded rocky hills)",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Descending beneath the storm clouds into perpetual rain, hail, and thunder, Magnus wraps himself tightly in his cloak and senses lightning-charged metallic rocks scattered across the dark hills.",
+      "beats": [
+        "Oppressive darkness beneath perpetual thunderclouds with slanting rain, hail, and forked lightning",
+        "Magnus wrapped tightly in his cloak focusing to resist sensory overwhelm",
+        "Varied metallic rocks scattered across the barren hills crackling with residual electrical charge"
+      ]
+    },
+    {
+      "asset_src": "images/image14.jpg",
+      "title": "Charge of the Floating Metallic Lightning Golem (1/2)",
+      "location": "Land of Lightning (Barren rocky hills)",
+      "characters": [
+        "Magnus",
+        "Metallic Lightning Golem"
+      ],
+      "summary": "A puzzling golem made of floating metallic rocks bound by invisible magnetic forces and crackling with electricity charges at Magnus across the dark hills.",
+      "beats": [
+        "Golem built from varied jagged metallic stones floating apart via invisible electromagnetic forces",
+        "Continuous crackling arcs of lightning surging between its hovering body segments",
+        "The golem charging aggressively at Magnus across the rain-drenched hills after resisting earth magic"
+      ]
+    },
+    {
+      "asset_src": "images/image14_b.jpg",
+      "title": "Charge of the Floating Metallic Lightning Golem (2/2)",
+      "location": "Land of Lightning (Barren rocky hills)",
+      "characters": [
+        "Magnus",
+        "Metallic Lightning Golem"
+      ],
+      "summary": "A puzzling golem made of floating metallic rocks bound by invisible magnetic forces and crackling with electricity charges at Magnus across the dark hills.",
+      "beats": [
+        "Golem built from varied jagged metallic stones floating apart via invisible electromagnetic forces",
+        "Continuous crackling arcs of lightning surging between its hovering body segments",
+        "The golem charging aggressively at Magnus across the rain-drenched hills after resisting earth magic"
+      ]
+    },
+    {
+      "asset_src": "images/image66.jpg",
+      "title": "Magnetic Golem in the Storm (1/2)",
+      "location": "Land of Lightning",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Magnus confronts a fast-moving golem made of floating, electrically charged metallic rocks in the Land of Lightning, dismantling it with a well-aimed stone after water magic proves insufficient, and discovers the nature of magnets.",
+      "beats": [
+        "Stormy dark mountain terrain in the Land of Lightning",
+        "Floating magnetic metallic-rock golem crackling with electricity",
+        "Magnus using water magic and a thrown rock to collapse the golem"
+      ]
+    },
+    {
+      "asset_src": "images/image66_b.jpg",
+      "title": "Magnetic Golem in the Storm (2/2)",
+      "location": "Land of Lightning",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Magnus confronts a fast-moving golem made of floating, electrically charged metallic rocks in the Land of Lightning, dismantling it with a well-aimed stone after water magic proves insufficient, and discovers the nature of magnets.",
+      "beats": [
+        "Stormy dark mountain terrain in the Land of Lightning",
+        "Floating magnetic metallic-rock golem crackling with electricity",
+        "Magnus using water magic and a thrown rock to collapse the golem"
+      ]
+    },
+    {
+      "asset_src": "images/image79.jpg",
+      "title": "Fierce Storm and Lightning Fury (1/2)",
+      "location": "Land of Lightning",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Pushing deeper into the intensifying storm, Magnus relies on gemstone energy reserves while fighting through howling winds and blinding lightning that herald fast-moving lightning furies.",
+      "beats": [
+        "Blinding lightning flashes and howling gale in the Land of Lightning",
+        "Magnus conserving energy from stored gemstones",
+        "Elemental lightning fury leaping across metallic rocks"
+      ]
+    },
+    {
+      "asset_src": "images/image79_b.jpg",
+      "title": "Fierce Storm and Lightning Fury (2/2)",
+      "location": "Land of Lightning",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Pushing deeper into the intensifying storm, Magnus relies on gemstone energy reserves while fighting through howling winds and blinding lightning that herald fast-moving lightning furies.",
+      "beats": [
+        "Blinding lightning flashes and howling gale in the Land of Lightning",
+        "Magnus conserving energy from stored gemstones",
+        "Elemental lightning fury leaping across metallic rocks"
+      ]
+    },
+    {
+      "asset_src": "images/image5.jpg",
+      "title": "Eye of the Storm and Lightning Essence",
+      "location": "Land of Lightning",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "After repelling relentless lightning furies, Magnus reaches the calm eye of the storm, where parted clouds illuminate a small hill crowned by a glowing boulder bearing an ancient metal plaque.",
+      "beats": [
+        "Magnus arrives at the sudden stillness of the storm's eye",
+        "Parted clouds reveal a patch of clear sky overhead",
+        "A small hill holds a large glowing essence boulder with an ancient metal plate"
+      ]
+    },
+    {
+      "asset_src": "images/image27.jpg",
+      "title": "Mastering the Path of Lightning",
+      "location": "Land of Lightning",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Studying the nature of cloud friction, static discharge, and metallic rock conductors, Magnus unlocks the deep principles of electricity and masters the Path of Lightning.",
+      "beats": [
+        "Understanding static buildup in friction-charged clouds",
+        "Metallic rocks acting as natural conductors drawing strikes to the ground",
+        "Magnus harnessing and controlling raw lightning magic"
+      ]
+    },
+    {
+      "asset_src": "images/image74.jpg",
+      "title": "Arrival at the Mage Tower Valley (1/2)",
+      "location": "Mage Tower",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Descending from the storm-swept mountains into an unnaturally still and tranquil valley, Magnus beholds the tall, beautiful, and ominous Mage Tower with dark, silent windows.",
+      "beats": [
+        "Magnus descends from the mountains into a calm valley",
+        "A tall imposing Mage Tower stands in the center of the tranquil basin",
+        "Beautiful architecture paired with dark, silent, ominous windows"
+      ]
+    },
+    {
+      "asset_src": "images/image74_b.jpg",
+      "title": "Arrival at the Mage Tower Valley (2/2)",
+      "location": "Mage Tower",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Descending from the storm-swept mountains into an unnaturally still and tranquil valley, Magnus beholds the tall, beautiful, and ominous Mage Tower with dark, silent windows.",
+      "beats": [
+        "Magnus descends from the mountains into a calm valley",
+        "A tall imposing Mage Tower stands in the center of the tranquil basin",
+        "Beautiful architecture paired with dark, silent, ominous windows"
+      ]
+    },
+    {
+      "asset_src": "images/image62.jpg",
+      "title": "Entering the Mage Tower Atrium",
+      "location": "Mage Tower",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Magnus senses a lingering magical aura around the Mage Tower before its heavy doors swing open on their own, revealing a grand, well-preserved atrium with a spiral staircase and passages to the Library, Enchantment Room, Dungeon, and Crypt.",
+      "beats": [
+        "Magical aura detected outside the tower as doors open unaided",
+        "Grand, dusty yet well-preserved interior atrium",
+        "Sweeping spiral staircase and portals leading to Library, Enchantment Room, Dungeon, and Crypt"
+      ]
+    },
+    {
+      "asset_src": "images/image20.jpg",
+      "title": "Entering the Mage Tower Atrium (1/2)",
+      "location": "Mage Tower (Atrium)",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Magnus cautiously approaches the mysterious Mage Tower, senses its dormant magic, and steps through self-opening doors into a well-preserved grand atrium marked by a spiral staircase and room signs.",
+      "beats": [
+        "Magnus senses a lingering magical aura around the ancient Mage Tower.",
+        "Tower doors swing open on their own as he steps into the grand, dustless atrium.",
+        "A spiral staircase and carved archways point toward the Library, Enchantment Room, Dungeon, and Crypt."
+      ]
+    },
+    {
+      "asset_src": "images/image20_b.jpg",
+      "title": "Entering the Mage Tower Atrium (2/2)",
+      "location": "Mage Tower (Atrium)",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Magnus cautiously approaches the mysterious Mage Tower, senses its dormant magic, and steps through self-opening doors into a well-preserved grand atrium marked by a spiral staircase and room signs.",
+      "beats": [
+        "Magnus senses a lingering magical aura around the ancient Mage Tower.",
+        "Tower doors swing open on their own as he steps into the grand, dustless atrium.",
+        "A spiral staircase and carved archways point toward the Library, Enchantment Room, Dungeon, and Crypt."
+      ]
+    },
+    {
+      "asset_src": "images/image10.jpg",
+      "title": "The Endless Tower Library",
+      "location": "Mage Tower (Library)",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Magnus explores the vast Mage Tower Library, gazing up at endless shelves of forgotten magical texts and spending two weeks tirelessly teaching himself ancient languages to study the tomes.",
+      "beats": [
+        "Floor-to-ceiling bookshelves coil upward out of sight with forgotten magical volumes.",
+        "Magnus teaches himself ancient languages and studies manuscripts for two relentless weeks.",
+        "Warm daylight illuminates the central pylon and spiral library tiers."
+      ]
+    },
+    {
+      "asset_src": "images/image39.jpg",
+      "title": "Chronicles of Azeroth and the Lich King (1/2)",
+      "location": "Mage Tower (Library)",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Reading the Mage Tower chronicles, Magnus uncovers the history of the sealed Lich King and the Portal to Azeroth ruled by the Enderdragon, then steps into the Enchantment Room to craft magical gear.",
+      "beats": [
+        "Magnus studies ancient tower chronicles detailing the sealed Lich King in the crypt below.",
+        "He learns of the Portal to Azeroth and the world-threatening Enderdragon left undefeated by past mages.",
+        "Resolved to protect Elysia, he prepares to enter the Enchantment Room to forge protective gear."
+      ]
+    },
+    {
+      "asset_src": "images/image39_b.jpg",
+      "title": "Chronicles of Azeroth and the Lich King (2/2)",
+      "location": "Mage Tower (Library)",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Reading the Mage Tower chronicles, Magnus uncovers the history of the sealed Lich King and the Portal to Azeroth ruled by the Enderdragon, then steps into the Enchantment Room to craft magical gear.",
+      "beats": [
+        "Magnus studies ancient tower chronicles detailing the sealed Lich King in the crypt below.",
+        "He learns of the Portal to Azeroth and the world-threatening Enderdragon left undefeated by past mages.",
+        "Resolved to protect Elysia, he prepares to enter the Enchantment Room to forge protective gear."
+      ]
+    },
+    {
+      "asset_src": "images/image71.jpg",
+      "title": "First Crafts in the Enchantment Room (1/2)",
+      "location": "Mage Tower (Enchantment Room)",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "In the Enchantment Room, Magnus studies an enchantment book and begins crafting his first magical items, including a ring of light and speed-enhancing gloves.",
+      "beats": [
+        "Magnus enters the Enchantment Room and discovers a foundational book on enchanting objects.",
+        "He crafts a glowing ring that produces light and gloves that enhance his speed.",
+        "Cyan and golden magic channels into everyday gear on the stone workbench."
+      ]
+    },
+    {
+      "asset_src": "images/image71_b.jpg",
+      "title": "First Crafts in the Enchantment Room (2/2)",
+      "location": "Mage Tower (Enchantment Room)",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "In the Enchantment Room, Magnus studies an enchantment book and begins crafting his first magical items, including a ring of light and speed-enhancing gloves.",
+      "beats": [
+        "Magnus enters the Enchantment Room and discovers a foundational book on enchanting objects.",
+        "He crafts a glowing ring that produces light and gloves that enhance his speed.",
+        "Cyan and golden magic channels into everyday gear on the stone workbench."
+      ]
+    },
+    {
+      "asset_src": "images/image19.jpg",
+      "title": "Forging the Enchanted Panoply (1/2)",
+      "location": "Mage Tower (Enchantment Room)",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Growing confident, Magnus enchants an amulet of magic detection, lifeforce armor, spider-repelling greaves, and a helm of true vision, and claims a simple sword before descending to the Dungeon.",
+      "beats": [
+        "Magnus enchants a detection amulet, lifeforce breastplate, spider-repelling greaves, and helm of true vision.",
+        "He claims a simple, unadorned sword for close-quarters defense.",
+        "Fully equipped, he prepares to descend from the Enchantment Room into the Dungeon below."
+      ]
+    },
+    {
+      "asset_src": "images/image19_b.jpg",
+      "title": "Forging the Enchanted Panoply (2/2)",
+      "location": "Mage Tower (Enchantment Room)",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Growing confident, Magnus enchants an amulet of magic detection, lifeforce armor, spider-repelling greaves, and a helm of true vision, and claims a simple sword before descending to the Dungeon.",
+      "beats": [
+        "Magnus enchants a detection amulet, lifeforce breastplate, spider-repelling greaves, and helm of true vision.",
+        "He claims a simple, unadorned sword for close-quarters defense.",
+        "Fully equipped, he prepares to descend from the Enchantment Room into the Dungeon below."
+      ]
+    },
+    {
+      "asset_src": "images/image53.jpg",
+      "title": "Brewing Potions in the Trap-Lined Dungeon",
+      "location": "Mage Tower (Dungeon)",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Descending into the Mage Tower Dungeon, Magnus uses his helm of true vision to spot hidden traps and brews potions of strength and lifeforce for the battles ahead.",
+      "beats": [
+        "Magnus descends into the subterranean Dungeon equipped with spider-warded greaves and the helm of true vision.",
+        "His helm reveals hidden traps throughout the dark stone chambers.",
+        "He gathers spell scrolls and brews potions of strength and lifeforce for the Enderdragon and Lich King."
+      ]
+    },
+    {
+      "asset_src": "images/image17.jpg",
+      "title": "Brewing Potions in the Mage Tower Dungeon",
+      "location": "Mage Tower — Dungeon",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Magnus descends into the Mage Tower's trap-filled Dungeon wearing his enchanted greaves and helm of true vision to brew a potion of strength and a potion of lifeforce.",
+      "beats": [
+        "Stone-vaulted dungeon alchemy chamber with wooden potion bench and central cauldron",
+        "Magnus wearing his helm of true vision and enchanted greaves",
+        "Brewing the golden potion of strength and emerald potion of lifeforce",
+        "Subtle hidden floor traps and dusty cobwebbed arches without grotesque monsters"
+      ]
+    },
+    {
+      "asset_src": "images/image2.jpg",
+      "title": "Unlocking the Cemetery Crypt Entrance",
+      "location": "Mage Tower — Cemetery",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Equipped with his potions and enchanted gear, Magnus heads outside to the Mage Tower's cemetery and unlocks the heavy crypt doors with a large key.",
+      "beats": [
+        "Mage Tower cemetery outside the underground crypt entrance",
+        "Heavy iron-bound stone crypt doors and weathered memorial tombs",
+        "Magnus holding a large key to unlock the sealed descent",
+        "Transition from warm gear preparation to cool misty graveyard twilight"
+      ]
+    },
+    {
+      "asset_src": "images/image8.jpg",
+      "title": "Approaching the Mausoleum in the Misty Cemetery",
+      "location": "Mage Tower — Cemetery",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Magnus enters the Mage Tower's misty cemetery and unlocks the stone mausoleum portal leading down into the ancient mages' underground crypt.",
+      "beats": [
+        "Overgrown Mage Tower cemetery with ancient mage gravestones and mossy mausoleum",
+        "Misty light shafts through dark trees framing the stone crypt portal",
+        "Magnus turning a large key to open the heavy crypt doors",
+        "Beginning the descent beneath the cemetery"
+      ]
+    },
+    {
+      "asset_src": "images/image35.jpg",
+      "title": "Drinking the Lifeforce Potion in the Crypt Hall",
+      "location": "Mage Tower — Crypt",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Deep inside the soaring vaulted crypt lined with statues and sarcophagi, Magnus's helm warns of dormant undead ahead, prompting him to drink the potion of lifeforce.",
+      "beats": [
+        "High-ceilinged underground crypt with ancient arches, columns, and mage statues",
+        "Elaborate stone sarcophagi lining the cold shadowy chamber",
+        "Magnus's helm of true vision alerting him to dormant undead ahead",
+        "Magnus drinking the potion of lifeforce before advancing"
+      ]
+    },
+    {
+      "asset_src": "images/image70.jpg",
+      "title": "Awakening the Crypt Undead",
+      "location": "Mage Tower — Crypt",
+      "characters": [
+        "Magnus",
+        "Undead crypt guardians"
+      ],
+      "summary": "As Magnus drinks the potion of lifeforce, the dormant undead begin stirring inside the stone coffins of the deep crypt chambers.",
+      "beats": [
+        "Subterranean crypt descent with stone arches, statues, and stone coffins",
+        "Magnus energized by the glowing potion of lifeforce",
+        "Sapphire mist escaping opening stone sarcophagi as dormant undead stir",
+        "Warm amber magic/torchlight contrasting against cold blue crypt shadows"
+      ]
+    },
+    {
+      "asset_src": "images/image31.jpg",
+      "title": "Battling the Undead with Fire and Earth Magic (1/2)",
+      "location": "Mage Tower — Crypt",
+      "characters": [
+        "Magnus",
+        "Undead crypt guardians"
+      ],
+      "summary": "Magnus fights his way through the relentless rising skeletons along the sarcophagus-lined crypt vault using his sword alongside earth and fire magic.",
+      "beats": [
+        "Long vaulted crypt corridor lined with stone sarcophagi leading toward the final vault",
+        "Magnus fighting relentlessly with steel sword, fire magic, and earth magic",
+        "Animated ancient skeletal guardians emerging from stone tombs in clean heroic style",
+        "Rich contrast of blazing spellfire and torchlight against cool crypt shadows"
+      ]
+    },
+    {
+      "asset_src": "images/image31_b.jpg",
+      "title": "Battling the Undead with Fire and Earth Magic (2/2)",
+      "location": "Mage Tower — Crypt",
+      "characters": [
+        "Magnus",
+        "Undead crypt guardians"
+      ],
+      "summary": "Magnus fights his way through the relentless rising skeletons along the sarcophagus-lined crypt vault using his sword alongside earth and fire magic.",
+      "beats": [
+        "Long vaulted crypt corridor lined with stone sarcophagi leading toward the final vault",
+        "Magnus fighting relentlessly with steel sword, fire magic, and earth magic",
+        "Animated ancient skeletal guardians emerging from stone tombs in clean heroic style",
+        "Rich contrast of blazing spellfire and torchlight against cool crypt shadows"
+      ]
+    },
+    {
+      "asset_src": "images/image48.jpg",
+      "title": "Confronting the Lich King in the Crypt Vault",
+      "location": "Mage Tower — Crypt Vault",
+      "characters": [
+        "Magnus",
+        "Lich King"
+      ],
+      "summary": "Magnus fights through awakening undead in the long sarcophagi-lined crypt vault to confront the Lich King with flashes of light and fire while spotting a floor trap via his helm of true vision.",
+      "beats": [
+        "Long subterranean vault lined on both sides with stone sarcophagi",
+        "Lich King crowned in royal crypt armor wielding dark/ice magic and greatsword",
+        "Magnus unleashing golden light and fire magic while wearing a helm of true vision",
+        "Revealed magical trap on the stone floor in the narrow corridor"
+      ]
+    },
+    {
+      "asset_src": "images/image30.jpg",
+      "title": "Duel with the Lich King & The Enchanted Longsword",
+      "location": "Mage Tower — Crypt / Enchantment Room",
+      "characters": [
+        "Magnus",
+        "Lich King"
+      ],
+      "summary": "Magnus clashes swords with the superior bladesman Lich King in the crypt before blinding him with light magic, later claiming and enchanting the Longsword of the Lifeforce of Elysia.",
+      "beats": [
+        "Desperate sword clash between Magnus and the crowned Lich King in the crypt",
+        "Magnus weaving wind, hurled rocks, fire, and a blinding flash of light magic",
+        "Claiming and enchanting the Longsword of the Lifeforce of Elysia in the Mage Tower"
+      ]
+    },
+    {
+      "asset_src": "images/image33.jpg",
+      "title": "The Forest Portal to Azeroth",
+      "location": "Elysia — Forest Edge / Portal to Azeroth",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Resting after enchanting his sword, Magnus journeys to the far side of the forest, performs a potion-and-spell ritual, and opens the deep purple flame portal to shadowy Azeroth.",
+      "beats": [
+        "Ancient dark stone gate hidden on the far side of the Elysian forest",
+        "Deep purple arcane flames igniting the portal after Magnus's potion and spell ritual",
+        "Stark transition between sunlit woodland and Azeroth's misty perpetual night"
+      ]
+    },
+    {
+      "asset_src": "images/image21.jpg",
+      "title": "Arrival in Azeroth & Facing the Tyrant Dragon",
+      "location": "Azeroth — Mist-Shrouded Night Realm",
+      "characters": [
+        "Magnus",
+        "Enderdragon"
+      ],
+      "summary": "Stepping into mist-shrouded Azeroth, the newly empowered Magnus in enchanted armor confronts the colossal dark-purple-scaled Enderdragon.",
+      "beats": [
+        "Perpetual night, fine drifting mist, and dark crags of Azeroth",
+        "Massive dark-purple-scaled Enderdragon with vast wings radiating menace",
+        "Magnus standing opposite in enchanted armor with his newly forged longsword"
+      ]
+    },
+    {
+      "asset_src": "images/image78.jpg",
+      "title": "The Battle for Azeroth",
+      "location": "Azeroth — Stormy Battlefield",
+      "characters": [
+        "Magnus",
+        "Enderdragon"
+      ],
+      "summary": "Magnus battles the Enderdragon through sky and ground phases using water shields, wind gusts, lightning, hurled boulders, sand traps, and his enchanted sword to defeat the tyrant.",
+      "beats": [
+        "Magnus dodging cold purple dragonfire using speed-enhancing gloves and wind magic",
+        "Multi-element assault combining lightning, blinding light beams, and hurled boulders",
+        "Ground-phase finale using earth-to-sand terrain shift, electrified armor, and the Longsword of the Lifeforce of Elysia"
+      ]
+    },
+    {
+      "asset_src": "images/image43.jpg",
+      "title": "Victory Over the Dragon & Return as Master Mage (1/2)",
+      "location": "Mage Tower Overlook / Elysia (or Azeroth Climax)",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Having defeated the Enderdragon and liberated Azeroth to save Elysia, Magnus concludes his long journey as a victorious master wizard of the Mage Tower.",
+      "beats": [
+        "Sunlit stone archway of the Mage Tower overlooking the vast valley of Elysia",
+        "Triumphant young-adult Master Magnus returning home after saving Elysia and liberating Azeroth",
+        "Contrast between dark Azeroth battle victory and peaceful golden dawn over Elysia"
+      ]
+    },
+    {
+      "asset_src": "images/image43_b.jpg",
+      "title": "Victory Over the Dragon & Return as Master Mage (2/2)",
+      "location": "Mage Tower Overlook / Elysia (or Azeroth Climax)",
+      "characters": [
+        "Magnus"
+      ],
+      "summary": "Having defeated the Enderdragon and liberated Azeroth to save Elysia, Magnus concludes his long journey as a victorious master wizard of the Mage Tower.",
+      "beats": [
+        "Sunlit stone archway of the Mage Tower overlooking the vast valley of Elysia",
+        "Triumphant young-adult Master Magnus returning home after saving Elysia and liberating Azeroth",
+        "Contrast between dark Azeroth battle victory and peaceful golden dawn over Elysia"
+      ]
+    }
+  ]
+}
