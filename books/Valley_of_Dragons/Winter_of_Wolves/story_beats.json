@@ -1,0 +1,725 @@
+{
+  "schema": "interactive-library-story-beats/v1",
+  "book_slug": "Valley_of_Dragons/Winter_of_Wolves",
+  "title": "Valley of Dragons II: Winter of Wolves",
+  "plates": [
+    {
+      "asset_src": "images/image6.jpg",
+      "title": "Castle Tarn under an Unnatural Winter (1/2)",
+      "location": "Valley of Dragons · Castle Tarn",
+      "characters": [
+        "Alaric",
+        "Vaelor"
+      ],
+      "summary": "Castle Tarn stands solitary and frosted upon its high rocky cliff as the unnatural winter freezes the valley below.",
+      "beats": [
+        "A massive stone fortress perched dramatically on sheer, snowy cliffs",
+        "Rooftops, ledges, and jagged rocks dusted with fresh white snow",
+        "Mist and fog rolling through the deep gorge surrounding the high plateau"
+      ]
+    },
+    {
+      "asset_src": "images/image6_b.jpg",
+      "title": "Castle Tarn under an Unnatural Winter (2/2)",
+      "location": "Valley of Dragons · Castle Tarn",
+      "characters": [
+        "Alaric",
+        "Vaelor"
+      ],
+      "summary": "Castle Tarn stands solitary and frosted upon its high rocky cliff as the unnatural winter freezes the valley below.",
+      "beats": [
+        "A massive stone fortress perched dramatically on sheer, snowy cliffs",
+        "Rooftops, ledges, and jagged rocks dusted with fresh white snow",
+        "Mist and fog rolling through the deep gorge surrounding the high plateau"
+      ]
+    },
+    {
+      "asset_src": "images/image4.jpg",
+      "title": "The Silence of the Frozen Valley",
+      "location": "Valley of Dragons · Castle Tarn",
+      "characters": [
+        "Alaric",
+        "Vaelor"
+      ],
+      "summary": "Paladin Alaric looks out from Castle Tarn over an unnaturally frozen and lifeless valley below.",
+      "beats": [
+        "An unnatural, dead silence grips the frost-choked landscape",
+        "The Silver River lies completely frozen and dull beneath winter's grip",
+        "Alaric and his sapphire dragon Vaelor survey the desolate horizon"
+      ]
+    },
+    {
+      "asset_src": "images/image27.jpg",
+      "title": "Unnatural Cold Upon the Ramparts",
+      "location": "River City Fortress · Battlements",
+      "characters": [
+        "Alaric",
+        "Vaelor"
+      ],
+      "summary": "Alaric senses unnatural magic in the bitter cold as he stands beside his blue dragon Vaelor on icy stone battlements.",
+      "beats": [
+        "Alaric rests a hand against Vaelor's blue-scaled flank.",
+        "Vaelor's chest glows with warm interior dragonfire against the frost.",
+        "Snowy landscape spreads out below frozen castle battlements."
+      ]
+    },
+    {
+      "asset_src": "images/image1.jpg",
+      "title": "The Unrelenting Frost Grips Lower Villages (1/2)",
+      "location": "Valley of Dragons · Lower Villages",
+      "characters": [],
+      "summary": "An unnatural winter blankets the valley's lower villages in heavy snow and ice, leaving villagers struggling against the biting chill.",
+      "beats": [
+        "Snow-laden timber-framed houses lining a frozen cobblestone street",
+        "Icicles hanging from steeply pitched roofs under a gray, stormy sky",
+        "Soft golden light glowing faintly from windows against the oppressive cold"
+      ]
+    },
+    {
+      "asset_src": "images/image1_b.jpg",
+      "title": "The Unrelenting Frost Grips Lower Villages (2/2)",
+      "location": "Valley of Dragons · Lower Villages",
+      "characters": [],
+      "summary": "An unnatural winter blankets the valley's lower villages in heavy snow and ice, leaving villagers struggling against the biting chill.",
+      "beats": [
+        "Snow-laden timber-framed houses lining a frozen cobblestone street",
+        "Icicles hanging from steeply pitched roofs under a gray, stormy sky",
+        "Soft golden light glowing faintly from windows against the oppressive cold"
+      ]
+    },
+    {
+      "asset_src": "images/image16.jpg",
+      "title": "Quiet Winter Streets of River City (1/3)",
+      "location": "River City · Main Street",
+      "characters": [],
+      "summary": "An unnatural winter descends upon River City, leaving its cobblestone streets blanketed in snow and eerily deserted under a bright midday sun.",
+      "beats": [
+        "Snow-covered timber-framed medieval buildings line the narrow, quiet streets",
+        "Bright winter sunlight casts crisp shadows across the slushy cobblestone path",
+        "Distant white stone towers rise against a partially cloudy blue sky"
+      ]
+    },
+    {
+      "asset_src": "images/image16_b.jpg",
+      "title": "Quiet Winter Streets of River City (2/3)",
+      "location": "River City · Main Street",
+      "characters": [],
+      "summary": "An unnatural winter descends upon River City, leaving its cobblestone streets blanketed in snow and eerily deserted under a bright midday sun.",
+      "beats": [
+        "Snow-covered timber-framed medieval buildings line the narrow, quiet streets",
+        "Bright winter sunlight casts crisp shadows across the slushy cobblestone path",
+        "Distant white stone towers rise against a partially cloudy blue sky"
+      ]
+    },
+    {
+      "asset_src": "images/image16_c.jpg",
+      "title": "Quiet Winter Streets of River City (3/3)",
+      "location": "River City · Main Street",
+      "characters": [],
+      "summary": "An unnatural winter descends upon River City, leaving its cobblestone streets blanketed in snow and eerily deserted under a bright midday sun.",
+      "beats": [
+        "Snow-covered timber-framed medieval buildings line the narrow, quiet streets",
+        "Bright winter sunlight casts crisp shadows across the slushy cobblestone path",
+        "Distant white stone towers rise against a partially cloudy blue sky"
+      ]
+    },
+    {
+      "asset_src": "images/image19.jpg",
+      "title": "The Frost Wolf Approaches (1/2)",
+      "location": "River City · Outlying Snowy Plains",
+      "characters": [],
+      "summary": "A massive frost wolf with glowing blue eyes and jagged icy fur crouches low in the snow, ready to pounce.",
+      "beats": [
+        "A colossal frost wolf stalking through an unnatural winter landscape",
+        "Spiky, frost-encrusted fur glowing with an eerie cyan aura",
+        "Menacing posture with bared fangs and low-slung, powerful limbs"
+      ]
+    },
+    {
+      "asset_src": "images/image19_b.jpg",
+      "title": "The Frost Wolf Approaches (2/2)",
+      "location": "River City · Outlying Snowy Plains",
+      "characters": [],
+      "summary": "A massive frost wolf with glowing blue eyes and jagged icy fur crouches low in the snow, ready to pounce.",
+      "beats": [
+        "A colossal frost wolf stalking through an unnatural winter landscape",
+        "Spiky, frost-encrusted fur glowing with an eerie cyan aura",
+        "Menacing posture with bared fangs and low-slung, powerful limbs"
+      ]
+    },
+    {
+      "asset_src": "images/image22.jpg",
+      "title": "River Guard Assembly on Icy Plains (1/3)",
+      "location": "Valley of Dragons · Outside River City",
+      "characters": [
+        "Alaric",
+        "River Guard"
+      ],
+      "summary": "The River Guard forms a tight spear wall amidst driving snow to face the frost wolf threat.",
+      "beats": [
+        "River Guard spearmen stand shoulder-to-shoulder in tight formation",
+        "Heavily layered wool and leather winter armor under conical iron helmets",
+        "Blizzard snow sweeps across the icy battlefield outside the city"
+      ]
+    },
+    {
+      "asset_src": "images/image22_b.jpg",
+      "title": "River Guard Assembly on Icy Plains (2/3)",
+      "location": "Valley of Dragons · Outside River City",
+      "characters": [
+        "Alaric",
+        "River Guard"
+      ],
+      "summary": "The River Guard forms a tight spear wall amidst driving snow to face the frost wolf threat.",
+      "beats": [
+        "River Guard spearmen stand shoulder-to-shoulder in tight formation",
+        "Heavily layered wool and leather winter armor under conical iron helmets",
+        "Blizzard snow sweeps across the icy battlefield outside the city"
+      ]
+    },
+    {
+      "asset_src": "images/image22_c.jpg",
+      "title": "River Guard Assembly on Icy Plains (3/3)",
+      "location": "Valley of Dragons · Outside River City",
+      "characters": [
+        "Alaric",
+        "River Guard"
+      ],
+      "summary": "The River Guard forms a tight spear wall amidst driving snow to face the frost wolf threat.",
+      "beats": [
+        "River Guard spearmen stand shoulder-to-shoulder in tight formation",
+        "Heavily layered wool and leather winter armor under conical iron helmets",
+        "Blizzard snow sweeps across the icy battlefield outside the city"
+      ]
+    },
+    {
+      "asset_src": "images/image21.jpg",
+      "title": "Standing Against the Frost Wolves",
+      "location": "Valley of Dragons · Snowy Hills near River City",
+      "characters": [
+        "Alaric",
+        "Brynar"
+      ],
+      "summary": "Alaric and the River Guard hold their ground against relentless frost wolves until Captain Brynar intervenes.",
+      "beats": [
+        "River Guard infantry in red tabards stand formation in deep snow.",
+        "Alaric and Captain Brynar defend against surrounding frost wolves.",
+        "Vaelor circles overhead, providing fire support against the icy horde."
+      ]
+    },
+    {
+      "asset_src": "images/image24.jpg",
+      "title": "The Silver River Locked in Ice",
+      "location": "Silver River · Valley of Dragons",
+      "characters": [
+        "Alaric"
+      ],
+      "summary": "Alaric stands by the Silver River, witnessing its life-giving waters unnaturally sealed beneath a thick, geometric sheet of ice.",
+      "beats": [
+        "An aerial view of the curving Silver River cutting through snow-laden pine forests.",
+        "Half of the river flows dark and frigid, while the other half is abruptly choked by thick, fractured blue ice.",
+        "The unnatural freeze signals a dark magical tyranny descending upon the valley."
+      ]
+    },
+    {
+      "asset_src": "images/image25.jpg",
+      "title": "The Unnaturally Frozen River Lifeline",
+      "location": "River City · Frozen River Docks",
+      "characters": [
+        "Alaric"
+      ],
+      "summary": "Paladin Alaric examines the unnaturally thick and solid ice that has completely locked the valley's vital river trade route.",
+      "beats": [
+        "A vast, wide river completely encased in thick, unbroken sheets of blue-grey ice.",
+        "Intricate web of frosty fracture patterns spread across the frozen surface.",
+        "Snow-dusted banks lined with barren winter trees under an overcast, pale sky."
+      ]
+    },
+    {
+      "asset_src": "images/image28.jpg",
+      "title": "War Council at Castle Tarn (1/2)",
+      "location": "Castle Tarn War Room",
+      "characters": [
+        "Alaric",
+        "Gawain",
+        "Percival"
+      ],
+      "summary": "After discovering the Rhyvall River frozen solid, human paladin Alaric and elven paladins Gawain and Percival gather around a valley map in the war room at Castle Tarn to deduce the unnatural winter's strategic threat.",
+      "beats": [
+        "Gawain leans over the carved war table studying the valley map, noting the frozen river severs villages into isolation.",
+        "Percival stands calmly with arms crossed, deducing that freezing the supply artery is a deliberate opening strike.",
+        "Alaric paces and urges proactive action before an enemy army attacks."
+      ]
+    },
+    {
+      "asset_src": "images/image28_b.jpg",
+      "title": "War Council at Castle Tarn (2/2)",
+      "location": "Castle Tarn War Room",
+      "characters": [
+        "Alaric",
+        "Gawain",
+        "Percival"
+      ],
+      "summary": "After discovering the Rhyvall River frozen solid, human paladin Alaric and elven paladins Gawain and Percival gather around a valley map in the war room at Castle Tarn to deduce the unnatural winter's strategic threat.",
+      "beats": [
+        "Gawain leans over the carved war table studying the valley map, noting the frozen river severs villages into isolation.",
+        "Percival stands calmly with arms crossed, deducing that freezing the supply artery is a deliberate opening strike.",
+        "Alaric paces and urges proactive action before an enemy army attacks."
+      ]
+    },
+    {
+      "asset_src": "images/image12.jpg",
+      "title": "The Goddess Manifests Over Castle Tarn",
+      "location": "Castle Tarn · Battlements",
+      "characters": [
+        "Alaric",
+        "Vaelor"
+      ],
+      "summary": "Paladin Alaric and his sapphire dragon Vaelor watch in awe as the massive icy visage of Freyja materializes from a winter vortex above Castle Tarn.",
+      "beats": [
+        "Alaric stands on the snowy battlements wearing a dark hooded cloak and holding a sword hilt.",
+        "Vaelor, a sapphire-scaled dragon with golden eyes, rests beside him and gazes upward.",
+        "A colossal ethereal apparition of the Goddess Freyja looms in the snowy sky, her stern face formed from swirling winter mists."
+      ]
+    },
+    {
+      "asset_src": "images/image9.jpg",
+      "title": "The Gathering at Forest City (1/2)",
+      "location": "Forest City · Council Chamber",
+      "characters": [
+        "Alaric",
+        "Gawain",
+        "Percival"
+      ],
+      "summary": "Paladin Alaric addresses the assembled council of elven elders, human mayors, and dragon delegates in the living-tree chamber.",
+      "beats": [
+        "Alaric standing center-stage in his blue tunic and cloak addressing the seated delegates",
+        "Living-tree columns arching overhead to form a natural vaulted ceiling",
+        "A massive dragon's head peering in behind the delegates, symbolizing unity in council"
+      ]
+    },
+    {
+      "asset_src": "images/image9_b.jpg",
+      "title": "The Gathering at Forest City (2/2)",
+      "location": "Forest City · Council Chamber",
+      "characters": [
+        "Alaric",
+        "Gawain",
+        "Percival"
+      ],
+      "summary": "Paladin Alaric addresses the assembled council of elven elders, human mayors, and dragon delegates in the living-tree chamber.",
+      "beats": [
+        "Alaric standing center-stage in his blue tunic and cloak addressing the seated delegates",
+        "Living-tree columns arching overhead to form a natural vaulted ceiling",
+        "A massive dragon's head peering in behind the delegates, symbolizing unity in council"
+      ]
+    },
+    {
+      "asset_src": "images/image5.jpg",
+      "title": "The Expedition Marches North (1/2)",
+      "location": "Greystone Pass · Mountain Trail",
+      "characters": [
+        "Alaric"
+      ],
+      "summary": "Paladin Alaric leads the expedition's vanguard through the snow-swept mountain pass under a pale winter sky.",
+      "beats": [
+        "Alaric leads the armed company on horseback through snowy terrain",
+        "Mounted knights with banners follow closely behind in a column",
+        "A pale overcast sky and blowing snow create an atmospheric winter chill"
+      ]
+    },
+    {
+      "asset_src": "images/image5_b.jpg",
+      "title": "The Expedition Marches North (2/2)",
+      "location": "Greystone Pass · Mountain Trail",
+      "characters": [
+        "Alaric"
+      ],
+      "summary": "Paladin Alaric leads the expedition's vanguard through the snow-swept mountain pass under a pale winter sky.",
+      "beats": [
+        "Alaric leads the armed company on horseback through snowy terrain",
+        "Mounted knights with banners follow closely behind in a column",
+        "A pale overcast sky and blowing snow create an atmospheric winter chill"
+      ]
+    },
+    {
+      "asset_src": "images/image20.jpg",
+      "title": "The Frozen River Crossing",
+      "location": "The Northern Tundra · Frozen River",
+      "characters": [],
+      "summary": "The expedition encounters a treacherous, partially frozen river that forces them to alter their route.",
+      "beats": [
+        "A wide, cold river choked with jagged sheets of ice and floating slush",
+        "Snow-dusted banks and a gnarled, frost-covered tree on the far shore",
+        "Cold, overcast blue lighting casting deep wintry shadows across the water"
+      ]
+    },
+    {
+      "asset_src": "images/image14.jpg",
+      "title": "The Boundary Marker of Freyja's Realm",
+      "location": "Valley of Dragons · Northern Tundra Boundary",
+      "characters": [
+        "Alaric",
+        "Eloran"
+      ],
+      "summary": "Alaric and the expedition discover an ancient elven monolith marking the perilous edge of Freyja's frozen domain.",
+      "beats": [
+        "An ancient stone obelisk rises from the deep snow drifts of the desolate northern tundra.",
+        "Faded runes are carved vertically into the weathered stone face.",
+        "A heavy, cold twilight sky looms overhead with swirling snowflakes under dim blue lighting."
+      ]
+    },
+    {
+      "asset_src": "images/image8.jpg",
+      "title": "The Endless Frozen Tundra Expanse (1/2)",
+      "location": "Valley of Dragons · Northern Tundra",
+      "characters": [
+        "Alaric",
+        "Vaelor"
+      ],
+      "summary": "The expedition enters a vast, barren sea of ice and snow beneath towering frost-covered peaks.",
+      "beats": [
+        "An endless expanse of pristine snow and ice stretching to the distant horizon",
+        "Towering snow-dusted mountain ranges lining the background under a pale blue sky",
+        "Wind-sculpted snowdrifts forming sharp ridges across the foreground"
+      ]
+    },
+    {
+      "asset_src": "images/image8_b.jpg",
+      "title": "The Endless Frozen Tundra Expanse (2/2)",
+      "location": "Valley of Dragons · Northern Tundra",
+      "characters": [
+        "Alaric",
+        "Vaelor"
+      ],
+      "summary": "The expedition enters a vast, barren sea of ice and snow beneath towering frost-covered peaks.",
+      "beats": [
+        "An endless expanse of pristine snow and ice stretching to the distant horizon",
+        "Towering snow-dusted mountain ranges lining the background under a pale blue sky",
+        "Wind-sculpted snowdrifts forming sharp ridges across the foreground"
+      ]
+    },
+    {
+      "asset_src": "images/image15.jpg",
+      "title": "Frost Wolf Encounter in the Tundra",
+      "location": "Valley of Dragons · Frozen Northern Tundra",
+      "characters": [
+        "Alaric"
+      ],
+      "summary": "Alaric and his caravan encounter a towering frost wolf in the snowy wilderness.",
+      "beats": [
+        "A massive frost wolf stands amidst swirling snow and pine trees",
+        "The beast features glowing icy-blue fur and bared fangs",
+        "The chilly atmosphere sets a tense and dangerous tone for the journey"
+      ]
+    },
+    {
+      "asset_src": "images/image7.jpg",
+      "title": "Vigil by the Tundra Campfire (1/2)",
+      "location": "The Tundra · Shallow Cave Entrance",
+      "characters": [
+        "Alaric",
+        "Vaelor"
+      ],
+      "summary": "Alaric and Vaelor keep watch at the entrance of a shallow cave looking out over the frozen tundra under the moonlight.",
+      "beats": [
+        "Alaric sits vigil by a small campfire in the cave entrance.",
+        "Vaelor rests close behind, keeping a watchful eye on the frozen landscape.",
+        "The vast moonlit tundra stretches into the cold night distance."
+      ]
+    },
+    {
+      "asset_src": "images/image7_b.jpg",
+      "title": "Vigil by the Tundra Campfire (2/2)",
+      "location": "The Tundra · Shallow Cave Entrance",
+      "characters": [
+        "Alaric",
+        "Vaelor"
+      ],
+      "summary": "Alaric and Vaelor keep watch at the entrance of a shallow cave looking out over the frozen tundra under the moonlight.",
+      "beats": [
+        "Alaric sits vigil by a small campfire in the cave entrance.",
+        "Vaelor rests close behind, keeping a watchful eye on the frozen landscape.",
+        "The vast moonlit tundra stretches into the cold night distance."
+      ]
+    },
+    {
+      "asset_src": "images/image29.jpg",
+      "title": "Entering the surreal Frozen Forest (1/2)",
+      "location": "Valley of Dragons · Frozen Forest",
+      "characters": [
+        "Alaric"
+      ],
+      "summary": "Alaric enters the surreal, glacial expanse of the Frozen Forest where towering crystalline trees loom overhead.",
+      "beats": [
+        "Towering snow-laden trees creating a dense glacial canopy",
+        "Deep snow covering the uneven forest floor in pristine white",
+        "A lone traveler navigating the freezing woodland expanse"
+      ]
+    },
+    {
+      "asset_src": "images/image29_b.jpg",
+      "title": "Entering the surreal Frozen Forest (2/2)",
+      "location": "Valley of Dragons · Frozen Forest",
+      "characters": [
+        "Alaric"
+      ],
+      "summary": "Alaric enters the surreal, glacial expanse of the Frozen Forest where towering crystalline trees loom overhead.",
+      "beats": [
+        "Towering snow-laden trees creating a dense glacial canopy",
+        "Deep snow covering the uneven forest floor in pristine white",
+        "A lone traveler navigating the freezing woodland expanse"
+      ]
+    },
+    {
+      "asset_src": "images/image26.jpg",
+      "title": "Viking Warriors of Freyja Prepare (1/2)",
+      "location": "Valley Tundra · Entrenched Frozen Hills",
+      "characters": [],
+      "summary": "Viking warriors loyal to Freyja stand ready on snow-laden hills alongside massive mountain giants as the allied army advances.",
+      "beats": [
+        "A stern Viking warrior stands guard in the frozen landscape holding a heavy battleaxe and shield.",
+        "Campfire light casts warm orange highlights against cool icy blue tones.",
+        "Snowy mountain peaks tower under a pale winter moon."
+      ]
+    },
+    {
+      "asset_src": "images/image26_b.jpg",
+      "title": "Viking Warriors of Freyja Prepare (2/2)",
+      "location": "Valley Tundra · Entrenched Frozen Hills",
+      "characters": [],
+      "summary": "Viking warriors loyal to Freyja stand ready on snow-laden hills alongside massive mountain giants as the allied army advances.",
+      "beats": [
+        "A stern Viking warrior stands guard in the frozen landscape holding a heavy battleaxe and shield.",
+        "Campfire light casts warm orange highlights against cool icy blue tones.",
+        "Snowy mountain peaks tower under a pale winter moon."
+      ]
+    },
+    {
+      "asset_src": "images/image13.jpg",
+      "title": "The Mountain Giant Marches Through the Forest",
+      "location": "Frozen Forest · Northern Valley Outskirts",
+      "characters": [],
+      "summary": "A massive mountain giant carrying a heavy wooden club strides through a pine forest during the battle.",
+      "beats": [
+        "A towering mountain giant with white body paint and a long reddish-brown beard.",
+        "The giant holds a massive rough wooden club across his shoulder.",
+        "Framed by dark evergreen pine trees under an overcast sky."
+      ]
+    },
+    {
+      "asset_src": "images/image10.jpg",
+      "title": "The Ice Castle on the Horizon (1/2)",
+      "location": "Valley of Dragons · Ice Castle Plateau",
+      "characters": [],
+      "summary": "Paladin Alaric and Vaelor approach the majestic and chilling Ice Castle looming across the frozen plateau.",
+      "beats": [
+        "The grand Ice Castle rises across a vast frozen plateau.",
+        "Frost-covered spires and blue brick walls glisten under a pale sky.",
+        "Jagged ice peaks and snowy mountains frame the imposing stronghold."
+      ]
+    },
+    {
+      "asset_src": "images/image10_b.jpg",
+      "title": "The Ice Castle on the Horizon (2/2)",
+      "location": "Valley of Dragons · Ice Castle Plateau",
+      "characters": [],
+      "summary": "Paladin Alaric and Vaelor approach the majestic and chilling Ice Castle looming across the frozen plateau.",
+      "beats": [
+        "The grand Ice Castle rises across a vast frozen plateau.",
+        "Frost-covered spires and blue brick walls glisten under a pale sky.",
+        "Jagged ice peaks and snowy mountains frame the imposing stronghold."
+      ]
+    },
+    {
+      "asset_src": "images/image11.jpg",
+      "title": "Alaric and Vaelor Torch Castle Trebuchet (1/2)",
+      "location": "Palace of Ice · Castle Courtyard Walls",
+      "characters": [
+        "Alaric"
+      ],
+      "summary": "Paladin Alaric and his dragon Vaelor unleash a torrent of flame to destroy an enemy trebuchet perched atop the icy castle walls.",
+      "beats": [
+        "Alaric armored in plate armor rides atop Vaelor's back",
+        "Vaelor unleashes a bright orange jet of fire engulfing the enemy siege engine",
+        "Stone fortress walls with battlements and distant archers under a snowy sky"
+      ]
+    },
+    {
+      "asset_src": "images/image11_b.jpg",
+      "title": "Alaric and Vaelor Torch Castle Trebuchet (2/2)",
+      "location": "Palace of Ice · Castle Courtyard Walls",
+      "characters": [
+        "Alaric"
+      ],
+      "summary": "Paladin Alaric and his dragon Vaelor unleash a torrent of flame to destroy an enemy trebuchet perched atop the icy castle walls.",
+      "beats": [
+        "Alaric armored in plate armor rides atop Vaelor's back",
+        "Vaelor unleashes a bright orange jet of fire engulfing the enemy siege engine",
+        "Stone fortress walls with battlements and distant archers under a snowy sky"
+      ]
+    },
+    {
+      "asset_src": "images/image23.jpg",
+      "title": "Siege of the Ice Palace (1/2)",
+      "location": "Castle of Ice · Outer Courtyard",
+      "characters": [
+        "Alaric",
+        "Vaelor"
+      ],
+      "summary": "Paladin Alaric and his dragon Vaelor provide crucial fire support as valley forces clash with enemy defenders and mountain giants in the icy courtyard.",
+      "beats": [
+        "Vaelor unleashes a torrent of bright flame from above",
+        "Valley soldiers and shielded warriors clash in close melee combat",
+        "Towering mountain giants loom over the chaotic battlefield"
+      ]
+    },
+    {
+      "asset_src": "images/image23_b.jpg",
+      "title": "Siege of the Ice Palace (2/2)",
+      "location": "Castle of Ice · Outer Courtyard",
+      "characters": [
+        "Alaric",
+        "Vaelor"
+      ],
+      "summary": "Paladin Alaric and his dragon Vaelor provide crucial fire support as valley forces clash with enemy defenders and mountain giants in the icy courtyard.",
+      "beats": [
+        "Vaelor unleashes a torrent of bright flame from above",
+        "Valley soldiers and shielded warriors clash in close melee combat",
+        "Towering mountain giants loom over the chaotic battlefield"
+      ]
+    },
+    {
+      "asset_src": "images/image17.jpg",
+      "title": "Confronting the Winter Goddess (1/2)",
+      "location": "Castle of Ice · Grand Ice Hall",
+      "characters": [
+        "Alaric",
+        "Freyja"
+      ],
+      "summary": "Paladin Alaric stands ready in the frost-veiled hall as the ethereal Winter Goddess Freyja manifests before him.",
+      "beats": [
+        "Alaric grips his sword and shield in a defensive, determined stance",
+        "Freyja looms as a spectral, snow-clad figure wielding an ice spear",
+        "Swirling frost and freezing fog fill the vaulted ice chamber"
+      ]
+    },
+    {
+      "asset_src": "images/image17_b.jpg",
+      "title": "Confronting the Winter Goddess (2/2)",
+      "location": "Castle of Ice · Grand Ice Hall",
+      "characters": [
+        "Alaric",
+        "Freyja"
+      ],
+      "summary": "Paladin Alaric stands ready in the frost-veiled hall as the ethereal Winter Goddess Freyja manifests before him.",
+      "beats": [
+        "Alaric grips his sword and shield in a defensive, determined stance",
+        "Freyja looms as a spectral, snow-clad figure wielding an ice spear",
+        "Swirling frost and freezing fog fill the vaulted ice chamber"
+      ]
+    },
+    {
+      "asset_src": "images/image18.jpg",
+      "title": "The Thawing River Flows Free Again (1/3)",
+      "location": "Valley of Dragons · Silver River",
+      "characters": [],
+      "summary": "Fresh spring waters cascade through the newly thawed valley as winter's icy grip finally breaks.",
+      "beats": [
+        "Sunlight breaks through storm clouds to warm the awakening forest.",
+        "Melting ice feeds rushing streams of clear, fresh water.",
+        "Lush green moss and vibrant foliage return to the riverbanks."
+      ]
+    },
+    {
+      "asset_src": "images/image18_b.jpg",
+      "title": "The Thawing River Flows Free Again (2/3)",
+      "location": "Valley of Dragons · Silver River",
+      "characters": [],
+      "summary": "Fresh spring waters cascade through the newly thawed valley as winter's icy grip finally breaks.",
+      "beats": [
+        "Sunlight breaks through storm clouds to warm the awakening forest.",
+        "Melting ice feeds rushing streams of clear, fresh water.",
+        "Lush green moss and vibrant foliage return to the riverbanks."
+      ]
+    },
+    {
+      "asset_src": "images/image18_c.jpg",
+      "title": "The Thawing River Flows Free Again (3/3)",
+      "location": "Valley of Dragons · Silver River",
+      "characters": [],
+      "summary": "Fresh spring waters cascade through the newly thawed valley as winter's icy grip finally breaks.",
+      "beats": [
+        "Sunlight breaks through storm clouds to warm the awakening forest.",
+        "Melting ice feeds rushing streams of clear, fresh water.",
+        "Lush green moss and vibrant foliage return to the riverbanks."
+      ]
+    },
+    {
+      "asset_src": "images/image2.jpg",
+      "title": "The Thawing Waters of Silver River (1/3)",
+      "location": "Valley of Dragons · Silver River",
+      "characters": [],
+      "summary": "The Silver River flows freely once more as trading boats navigate its shimmering waters, bringing life back to the valley.",
+      "beats": [
+        "The winding Silver River flows between lush green hills under bright sunlight.",
+        "Trading boats traverse the sparkling waters, leaving gentle wakes behind.",
+        "Lush vegetation and thriving towns line the riverbanks, marking the return of spring."
+      ]
+    },
+    {
+      "asset_src": "images/image2_b.jpg",
+      "title": "The Thawing Waters of Silver River (2/3)",
+      "location": "Valley of Dragons · Silver River",
+      "characters": [],
+      "summary": "The Silver River flows freely once more as trading boats navigate its shimmering waters, bringing life back to the valley.",
+      "beats": [
+        "The winding Silver River flows between lush green hills under bright sunlight.",
+        "Trading boats traverse the sparkling waters, leaving gentle wakes behind.",
+        "Lush vegetation and thriving towns line the riverbanks, marking the return of spring."
+      ]
+    },
+    {
+      "asset_src": "images/image2_c.jpg",
+      "title": "The Thawing Waters of Silver River (3/3)",
+      "location": "Valley of Dragons · Silver River",
+      "characters": [],
+      "summary": "The Silver River flows freely once more as trading boats navigate its shimmering waters, bringing life back to the valley.",
+      "beats": [
+        "The winding Silver River flows between lush green hills under bright sunlight.",
+        "Trading boats traverse the sparkling waters, leaving gentle wakes behind.",
+        "Lush vegetation and thriving towns line the riverbanks, marking the return of spring."
+      ]
+    },
+    {
+      "asset_src": "images/image3.jpg",
+      "title": "Spring Returns to the Valley (1/2)",
+      "location": "Valley of Dragons · River Valley",
+      "characters": [
+        "Alaric",
+        "Vaelor"
+      ],
+      "summary": "Alaric and his dragon Vaelor soar high above the vibrant valley as spring returns, looking down upon fields and flowing rivers freed from winter's grasp.",
+      "beats": [
+        "Aerial perspective overlooking a sprawling green and gold river valley",
+        "Winding turquoise river cutting through agricultural farmlands",
+        "Dramatic karst mountain peaks rising in the misty background"
+      ]
+    },
+    {
+      "asset_src": "images/image3_b.jpg",
+      "title": "Spring Returns to the Valley (2/2)",
+      "location": "Valley of Dragons · River Valley",
+      "characters": [
+        "Alaric",
+        "Vaelor"
+      ],
+      "summary": "Alaric and his dragon Vaelor soar high above the vibrant valley as spring returns, looking down upon fields and flowing rivers freed from winter's grasp.",
+      "beats": [
+        "Aerial perspective overlooking a sprawling green and gold river valley",
+        "Winding turquoise river cutting through agricultural farmlands",
+        "Dramatic karst mountain peaks rising in the misty background"
+      ]
+    }
+  ]
+}

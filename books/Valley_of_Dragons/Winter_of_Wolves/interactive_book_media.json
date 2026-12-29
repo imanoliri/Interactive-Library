@@ -5,6 +5,10 @@
     },
     {
         "type": "img",
+        "src": "images/image6_b.jpg"
+    },
+    {
+        "type": "img",
         "src": "images/image4.jpg"
     },
     {
@@ -17,15 +21,39 @@
     },
     {
         "type": "img",
+        "src": "images/image1_b.jpg"
+    },
+    {
+        "type": "img",
         "src": "images/image16.jpg"
     },
     {
         "type": "img",
-        "src": "images/image19.png"
+        "src": "images/image16_b.jpg"
     },
     {
         "type": "img",
-        "src": "images/image22.png"
+        "src": "images/image16_c.jpg"
+    },
+    {
+        "type": "img",
+        "src": "images/image19.jpg"
+    },
+    {
+        "type": "img",
+        "src": "images/image19_b.jpg"
+    },
+    {
+        "type": "img",
+        "src": "images/image22.jpg"
+    },
+    {
+        "type": "img",
+        "src": "images/image22_b.jpg"
+    },
+    {
+        "type": "img",
+        "src": "images/image22_c.jpg"
     },
     {
         "type": "img",
@@ -37,19 +65,27 @@
     },
     {
         "type": "img",
-        "src": "images/image25.png"
+        "src": "images/image25.jpg"
     },
     {
         "type": "img",
-        "src": "images/image28.png"
+        "src": "images/image28.jpg"
     },
     {
         "type": "img",
-        "src": "images/image12.png"
+        "src": "images/image28_b.jpg"
     },
     {
         "type": "img",
-        "src": "images/image9.png"
+        "src": "images/image12.jpg"
+    },
+    {
+        "type": "img",
+        "src": "images/image9.jpg"
+    },
+    {
+        "type": "img",
+        "src": "images/image9_b.jpg"
     },
     {
         "type": "img",
@@ -57,11 +93,15 @@
     },
     {
         "type": "img",
+        "src": "images/image5_b.jpg"
+    },
+    {
+        "type": "img",
         "src": "images/image20.jpg"
     },
     {
         "type": "img",
-        "src": "images/image14.png"
+        "src": "images/image14.jpg"
     },
     {
         "type": "img",
@@ -69,11 +109,19 @@
     },
     {
         "type": "img",
+        "src": "images/image8_b.jpg"
+    },
+    {
+        "type": "img",
         "src": "images/image15.jpg"
     },
     {
         "type": "img",
-        "src": "images/image7.png"
+        "src": "images/image7.jpg"
+    },
+    {
+        "type": "img",
+        "src": "images/image7_b.jpg"
     },
     {
         "type": "img",
@@ -81,11 +129,19 @@
     },
     {
         "type": "img",
-        "src": "images/image26.png"
+        "src": "images/image29_b.jpg"
     },
     {
         "type": "img",
-        "src": "images/image13.png"
+        "src": "images/image26.jpg"
+    },
+    {
+        "type": "img",
+        "src": "images/image26_b.jpg"
+    },
+    {
+        "type": "img",
+        "src": "images/image13.jpg"
     },
     {
         "type": "img",
@@ -93,15 +149,31 @@
     },
     {
         "type": "img",
-        "src": "images/image11.png"
+        "src": "images/image10_b.jpg"
     },
     {
         "type": "img",
-        "src": "images/image23.png"
+        "src": "images/image11.jpg"
     },
     {
         "type": "img",
-        "src": "images/image17.png"
+        "src": "images/image11_b.jpg"
+    },
+    {
+        "type": "img",
+        "src": "images/image23.jpg"
+    },
+    {
+        "type": "img",
+        "src": "images/image23_b.jpg"
+    },
+    {
+        "type": "img",
+        "src": "images/image17.jpg"
+    },
+    {
+        "type": "img",
+        "src": "images/image17_b.jpg"
     },
     {
         "type": "img",
@@ -109,10 +181,30 @@
     },
     {
         "type": "img",
+        "src": "images/image18_b.jpg"
+    },
+    {
+        "type": "img",
+        "src": "images/image18_c.jpg"
+    },
+    {
+        "type": "img",
         "src": "images/image2.jpg"
     },
     {
         "type": "img",
+        "src": "images/image2_b.jpg"
+    },
+    {
+        "type": "img",
+        "src": "images/image2_c.jpg"
+    },
+    {
+        "type": "img",
         "src": "images/image3.jpg"
+    },
+    {
+        "type": "img",
+        "src": "images/image3_b.jpg"
     }
 ]
