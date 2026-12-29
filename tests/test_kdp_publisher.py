@@ -54,11 +54,16 @@ class KdpPublisherTests(unittest.TestCase):
         self.assertIn("cover_below_minimum", aotdg_codes)
         self.assertIn("cover_not_portrait", aotdg_codes)
 
-        # Paths of Magic is square and missing alt text
+        # Paths of Magic now has an 832x1248 portrait cover (clears cover_not_portrait / minimum blockers,
+        # warns cover_below_ideal) and 112 chapter interior plates with story_beats alt text
         pom = by_id["paths-of-magic"]
-        self.assertIn("cover_not_portrait", {b["code"] for b in pom["blockers"]})
-        self.assertEqual(pom["images"]["total_images"], 83)
-        self.assertLess(pom["images"]["images_with_alt"], pom["images"]["total_images"])
+        pom_codes = {b["code"] for b in pom["blockers"]}
+        self.assertNotIn("cover_not_portrait", pom_codes)
+        self.assertNotIn("cover_below_minimum", pom_codes)
+        self.assertIn("cover_below_ideal", {w["code"] for w in pom["warnings"]})
+        self.assertEqual(pom["readiness"], "dry_run_ready_owner_gates_pending")
+        self.assertEqual(pom["images"]["total_images"], 112)
+        self.assertEqual(pom["images"]["images_with_alt"], 112)
 
         # VoD V passes technical checks, flags Intro target-word line + series order + owner gates
         loc = by_id["land-of-chivalry"]
