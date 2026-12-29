@@ -141,7 +141,15 @@
     },
     {
         "type": "img",
+        "src": "images/ch09_refugees_at_the_gate_b.jpg"
+    },
+    {
+        "type": "img",
         "src": "images/ch09_bellacourt_besieged.jpg"
+    },
+    {
+        "type": "img",
+        "src": "images/ch09_bellacourt_besieged_b.jpg"
     },
     {
         "type": "img",
@@ -153,6 +161,10 @@
     },
     {
         "type": "img",
+        "src": "images/ch09_lothar_parley_b.jpg"
+    },
+    {
+        "type": "img",
         "src": "images/ch09_war_council_martin.jpg"
     },
     {
@@ -161,11 +173,27 @@
     },
     {
         "type": "img",
+        "src": "images/ch09_martin_breakout_b.jpg"
+    },
+    {
+        "type": "img",
         "src": "images/ch10_hold_the_breach.jpg"
     },
     {
         "type": "img",
+        "src": "images/ch10_hold_the_breach_b.jpg"
+    },
+    {
+        "type": "img",
+        "src": "images/ch10_hold_the_breach_c.jpg"
+    },
+    {
+        "type": "img",
         "src": "images/ch10_vaelor_returns.jpg"
+    },
+    {
+        "type": "img",
+        "src": "images/ch10_vaelor_returns_b.jpg"
     },
     {
         "type": "img",
@@ -174,6 +202,10 @@
     {
         "type": "img",
         "src": "images/ch10_alaric_vaelor_reunion.jpg"
+    },
+    {
+        "type": "img",
+        "src": "images/ch10_alaric_vaelor_reunion_b.jpg"
     },
     {
         "type": "img",

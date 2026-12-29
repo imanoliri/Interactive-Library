@@ -598,7 +598,25 @@
     },
     {
       "asset_src": "images/ch09_refugees_at_the_gate.jpg",
-      "title": "Refugees Reach Bellacourt Ahead of the Storm",
+      "title": "Refugees Reach Bellacourt Ahead of the Storm (1/2)",
+      "location": "Bellacourt · Eastern City Gate",
+      "characters": [
+        "Alaric",
+        "Lord Raymond",
+        "Gate Captain",
+        "Refugees"
+      ],
+      "summary": "Racing ahead of eastern smoke and burned outposts, Raymond, Alaric, and refugee families slip inside Bellacourt.",
+      "beats": [
+        "Smoke darkens the eastern sky as frightened villagers tell of unlit warning beacons and forged orders holding royal troops back.",
+        "Alaric and Raymond ride through the night ahead of Marshal Lothar's advancing vanguard.",
+        "At dawn, the gate captain holds the portcullis just long enough for Raymond, the riders, and the last refugee carts to squeeze inside."
+      ],
+      "paragraph_range": "p1-p19"
+    },
+    {
+      "asset_src": "images/ch09_refugees_at_the_gate_b.jpg",
+      "title": "Refugees Reach Bellacourt Ahead of the Storm (2/2)",
       "location": "Bellacourt · Eastern City Gate",
       "characters": [
         "Alaric",
@@ -616,7 +634,25 @@
     },
     {
       "asset_src": "images/ch09_bellacourt_besieged.jpg",
-      "title": "Bellacourt Is Besieged",
+      "title": "Bellacourt Is Besieged (1/2)",
+      "location": "Bellacourt · City Walls & Siege Perimeter",
+      "characters": [
+        "King Charles III",
+        "Lord Raymond",
+        "Alaric",
+        "Marshal Lothar"
+      ],
+      "summary": "Marshal Lothar seals every road around Bellacourt by midnight, trapping the capital in a full siege.",
+      "beats": [
+        "King Charles embraces Raymond and maps out Bellacourt’s defense while loyal armies are still days away.",
+        "By afternoon the eastern road is cut, by evening cavalry holds the south, and by midnight the northern gate is watched.",
+        "Bellacourt stands encircled as the defenders brace for Lothar’s first assault."
+      ],
+      "paragraph_range": "p20-p31"
+    },
+    {
+      "asset_src": "images/ch09_bellacourt_besieged_b.jpg",
+      "title": "Bellacourt Is Besieged (2/2)",
       "location": "Bellacourt · City Walls & Siege Perimeter",
       "characters": [
         "King Charles III",
@@ -650,7 +686,27 @@
     },
     {
       "asset_src": "images/ch09_lothar_parley.jpg",
-      "title": "King Charles Refuses Marshal Lothar's Terms",
+      "title": "King Charles Refuses Marshal Lothar's Terms (1/2)",
+      "location": "Bellacourt · Eastern Battlements & Field",
+      "characters": [
+        "King Charles III",
+        "Lord Raymond",
+        "Alaric",
+        "Archbishop Anselm",
+        "Marshal Lothar",
+        "Count Bernier"
+      ],
+      "summary": "Standing united on the wall with Raymond alive beside him, King Charles defies Marshal Lothar's demand to surrender.",
+      "beats": [
+        "On the fourth evening, Warlord Lothar rides to the eastern wall under a white flag beside a diminished-looking Bernier.",
+        "Lothar demands surrender and offers to 'confirm' Raymond as heir—only for Raymond to shout from the wall, sparking laughter among defenders.",
+        "King Charles refuses to bow to forged orders and unprovoked invasion, bracing the city for heavier bombardment."
+      ],
+      "paragraph_range": "p42-p60"
+    },
+    {
+      "asset_src": "images/ch09_lothar_parley_b.jpg",
+      "title": "King Charles Refuses Marshal Lothar's Terms (2/2)",
       "location": "Bellacourt · Eastern Battlements & Field",
       "characters": [
         "King Charles III",
@@ -689,7 +745,24 @@
     },
     {
       "asset_src": "images/ch09_martin_breakout.jpg",
-      "title": "Martin Slips Past the Siege Lines",
+      "title": "Martin Slips Past the Siege Lines (1/2)",
+      "location": "Bellacourt · Northern Postern & Vineyards",
+      "characters": [
+        "Martin",
+        "Alaric",
+        "Royal Cavalry"
+      ],
+      "summary": "As royal cavalry draws enemy scouts west at midnight, Martin slips out through dark vineyards toward the Valley.",
+      "beats": [
+        "At midnight, Bellacourt's cavalry charges from the western gate to pull Lothar's patrols away.",
+        "Martin slips quietly from a northern postern on horseback through vineyard lanes toward the river.",
+        "When the diversion rides back under arrow fire, Alaric stares into the darkness hoping Martin got clear."
+      ],
+      "paragraph_range": "p96-p103"
+    },
+    {
+      "asset_src": "images/ch09_martin_breakout_b.jpg",
+      "title": "Martin Slips Past the Siege Lines (2/2)",
       "location": "Bellacourt · Northern Postern & Vineyards",
       "characters": [
         "Martin",
@@ -706,7 +779,41 @@
     },
     {
       "asset_src": "images/ch10_hold_the_breach.jpg",
-      "title": "Holding the Shattered Eastern Wall",
+      "title": "Holding the Shattered Eastern Wall (1/3)",
+      "location": "Bellacourt · Eastern Breach",
+      "characters": [
+        "Alaric",
+        "Master Bertrand",
+        "Bretonnian Defenders"
+      ],
+      "summary": "Alaric and Master Bertrand fight side-by-side in the rubble to hold back Lothar's morning assault.",
+      "beats": [
+        "Days pass without word while Lothar's heavy engines batter a breach in the eastern wall.",
+        "Alaric and gray-bearded Master Bertrand brace timbers and hold the shield wall alongside knights and apprentices hauling arrows.",
+        "Even Archbishop Anselm visits the wall in simple armor, admitting quietly that he finds himself hoping for dragons."
+      ],
+      "paragraph_range": "p1-p20"
+    },
+    {
+      "asset_src": "images/ch10_hold_the_breach_b.jpg",
+      "title": "Holding the Shattered Eastern Wall (2/3)",
+      "location": "Bellacourt · Eastern Breach",
+      "characters": [
+        "Alaric",
+        "Master Bertrand",
+        "Bretonnian Defenders"
+      ],
+      "summary": "Alaric and Master Bertrand fight side-by-side in the rubble to hold back Lothar's morning assault.",
+      "beats": [
+        "Days pass without word while Lothar's heavy engines batter a breach in the eastern wall.",
+        "Alaric and gray-bearded Master Bertrand brace timbers and hold the shield wall alongside knights and apprentices hauling arrows.",
+        "Even Archbishop Anselm visits the wall in simple armor, admitting quietly that he finds himself hoping for dragons."
+      ],
+      "paragraph_range": "p1-p20"
+    },
+    {
+      "asset_src": "images/ch10_hold_the_breach_c.jpg",
+      "title": "Holding the Shattered Eastern Wall (3/3)",
       "location": "Bellacourt · Eastern Breach",
       "characters": [
         "Alaric",
@@ -723,7 +830,25 @@
     },
     {
       "asset_src": "images/ch10_vaelor_returns.jpg",
-      "title": "Vaelor Leads the Dragon Relief Force",
+      "title": "Vaelor Leads the Dragon Relief Force (1/2)",
+      "location": "Skies Above Bellacourt · Eastern Plain",
+      "characters": [
+        "Vaelor",
+        "Percival",
+        "Mythral",
+        "Dragon Riders"
+      ],
+      "summary": "Just as a battering ram strikes the south gate, riderless sapphire Vaelor leads Percival and the dragons over the ridge.",
+      "beats": [
+        "On the fifth day, Lothar attacks both the eastern breach and the south gate at once with a covered ram.",
+        "A mighty roar shakes the city: riderless sapphire Vaelor soars over the hills ahead of Percival on green Mythral and the full Order.",
+        "The dragons swoop low, shattering the siege engines and driving the attackers back from the walls."
+      ],
+      "paragraph_range": "p21-p57"
+    },
+    {
+      "asset_src": "images/ch10_vaelor_returns_b.jpg",
+      "title": "Vaelor Leads the Dragon Relief Force (2/2)",
       "location": "Skies Above Bellacourt · Eastern Plain",
       "characters": [
         "Vaelor",
@@ -758,7 +883,24 @@
     },
     {
       "asset_src": "images/ch10_alaric_vaelor_reunion.jpg",
-      "title": "Alaric and Vaelor Reunited",
+      "title": "Alaric and Vaelor Reunited (1/2)",
+      "location": "Bellacourt · Courtyard",
+      "characters": [
+        "Alaric",
+        "Vaelor",
+        "Percival"
+      ],
+      "summary": "Vaelor lands in the courtyard for a joyful reunion before carrying Alaric back into the sky to seal the victory.",
+      "beats": [
+        "Vaelor lands in a swirl of dust and lowers his head gently to meet Alaric.",
+        "Alaric presses his forehead against Vaelor's warm sapphire scales, grateful to be whole again.",
+        "Percival reports that brave courier Martin reached Castle Tarn in three days; Alaric mounts Vaelor and sweeps low to block Lothar's retreat until the invaders withdraw by sunset."
+      ],
+      "paragraph_range": "p62-p67"
+    },
+    {
+      "asset_src": "images/ch10_alaric_vaelor_reunion_b.jpg",
+      "title": "Alaric and Vaelor Reunited (2/2)",
       "location": "Bellacourt · Courtyard",
       "characters": [
         "Alaric",

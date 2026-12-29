@@ -1,6 +1,6 @@
 {
   "schema": "interactive-library-release-log/v1",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-29",
   "policy": {
     "kdp_select_allowed_while_web_live": false,
     "live_publish_requires_owner_authorization": true,
@@ -147,7 +147,7 @@
           "status": "candidate",
           "current_version": "0.1.0-rc.1",
           "manifest_path": "publishing/candidates/land-of-chivalry/kindle-ebook/v0.1.0-rc.1/package-manifest.json",
-          "epub_sha256": "06c186fe604974e79804e2798c03723967c229916752e74be5fde72b6f6ffbcc",
+          "epub_sha256": "3ed00166aeb6152a936699b808c9dd6efc7c1e4dd431a9f41637dfc0cd52a0c4",
           "blockers": [
             "series_sequencing",
             "owner_ai_disclosure",
@@ -166,8 +166,8 @@
               "date": "2026-12-25",
               "note": "Initial #42 dry-run EPUB 3.0 package (no KDP upload, no pricing, no live publication).",
               "manifest_path": "publishing/candidates/land-of-chivalry/kindle-ebook/v0.1.0-rc.1/package-manifest.json",
-              "manifest_sha256": "989174eb5f8d62290647eb6fcee4751878b8af90d0dcd8daec2544b546e482e5",
-              "epub_sha256": "06c186fe604974e79804e2798c03723967c229916752e74be5fde72b6f6ffbcc",
+              "manifest_sha256": "ba93c177e28962befda6326a2deee23c6805a3c7caf7bb013a88b9787e92a95b",
+              "epub_sha256": "3ed00166aeb6152a936699b808c9dd6efc7c1e4dd431a9f41637dfc0cd52a0c4",
               "supersedes": null,
               "superseded_by": null
             }
