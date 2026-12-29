@@ -175,7 +175,21 @@
           "tower"
         ],
         "blurb": "The journey of young Magnus to learn all paths of magic and become the greatest wizard of all time. From the coastal Land of Water to the mysterious Mage Tower, Magnus must master the essence of the elements to face the threats of Elysia and beyond.",
-        "children_order": []
+        "children_order": [],
+        "mini_game": {
+          "id": "runecaster",
+          "title": "Runecaster",
+          "subtitle": "Tap-and-Drag Elemental Rune-Casting & Encounter Trials",
+          "entry": "game/index.html",
+          "badge": "Runecaster"
+        }
+      },
+      "mini_game": {
+        "id": "runecaster",
+        "title": "Runecaster",
+        "subtitle": "Tap-and-Drag Elemental Rune-Casting & Encounter Trials",
+        "entry": "game/index.html",
+        "badge": "Runecaster"
       }
     },
     {
