@@ -78,7 +78,7 @@ When launching a new series or tone (e.g., maritime/pirate swashbuckling, Nordic
 
 ---
 
-## 5. Storybook Studio 7-Role Team & Skills Map
+## 5. Storybook Studio 8-Role Team & Skills Map
 
 | Role | ID | Access | Skill (`SKILL.md`) | Responsibility |
 |---|---|---|---|---|
@@ -87,6 +87,7 @@ When launching a new series or tone (e.g., maritime/pirate swashbuckling, Nordic
 | **Reviewer** | `reviewer` | **Read-Only** | `.agents/skills/story-chapter-critique/SKILL.md`, `curator/SKILL.md` | Scores Outline, Breakdown, and Prose on the 6–7 dimension rubric (1–10), audits `knowledge/` continuity, and catches rushed pacing without editing files. |
 | **Illustrator** | `illustrator` | Read/Write (`books`) | `.agents/skills/fantasy-art-direction/SKILL.md` | Locks character/faction/world visuals, creates 2–3 cover candidates (`cover.jpg`), and renders cohesive painterly RPG scene plates (`images/*.jpg`). |
 | **Music & Games** | `music-games` | Read/Write (`books`) | `.agents/skills/ballad-music-combat/SKILL.md` | Outputs structured `Style:` + verbatim `poem.html` lyrics for Suno / Lyria (`song.mp3`) and optional `enemy_metadata.json` encounters. |
+| **Mini-Games & Extra Content** | `minigames-extra` | Read/Write (`books`, `scripts`) | `.agents/skills/minigames-extra-content/SKILL.md` | Designs and builds chapter-embedded tactile mini-games (drills, perimeter defense, extraction, puzzles) plus chapter-tied extra lore / interactive codex / dossiers; enforces Issue `#55` inline HTML artifact safety and `review_only` private-manuscript isolation. |
 | **Book Builder** | `builder` | Read/Write (`books`, `scripts`) | `.agents/skills/interactive-book-build/SKILL.md` | Runs `generate_books.py`, `scripts/generate_manifest.py`, and `scripts/validate_knowledge.py`; verifies mobile UX, assets, and Draft PR preview build; never edits `books/*/index.html`. |
 | **Publisher** | `publisher` | Read/Write (`publishing`, `docs/publishing`), Read (`books`, `knowledge`) | `.agents/skills/kdp-publishing-readiness/SKILL.md` | Audits books against official Amazon KDP guidance, builds reproducible dry-run packages via `scripts/kdp_publisher.py`, maps interactive-only features, and tracks independent edition revisions in `publishing/release-log.json` (never uploads or publishes live without explicit owner authorization). |
 
@@ -97,3 +98,19 @@ When launching a new series or tone (e.g., maritime/pirate swashbuckling, Nordic
 1. **`v1` Preview Build (`preview_first`):** `editor`, `writer`, `reviewer`, `illustrator`, `music-games`, and `builder` complete prose, internal read-only critique, illustrations (or styled `.wip-scene-card` placeholders for pre-art Level 3 previews), and `generate_books.py` compilation autonomously without intermediate blocking mockup gates, then push a non-`main` branch and open a **Draft PR** for live Netlify Deploy Preview inspection.
 2. **In-Context Reader Review (`reader_review.js`):** On Netlify deploy previews / `?review=1` / localhost (inert on production `main`), the reader leaves inline image, WIP scene, paragraph, poem, or cover notes (`lifeos-review-feedback/v1`) and submits them via clipboard JSON or PR comment sync into LifeOS.
 3. **`v2` Targeted Revision (`feedback_revision`):** When LifeOS launches a revision run against the preview branch, specialists edit or regenerate **only** the flagged `target_ref` assets/paragraphs (leaving untouched chapters and plates intact), re-run `generate_books.py`, and update the same Draft PR. Keep un-illustrated WIP manuscripts strictly on preview branches until ready to merge to `main`.
+
+---
+
+## 7. Per-Chapter Production Pipeline (`storybook-chapter-pipeline`)
+
+For chapter-by-chapter production (starting with *Armagedón* `#88`–`#108` and future Interactive Library books), every chapter ticket follows one unified, owner-reviewed 5-stage loop matching the LifeOS V2 `storybook-chapter-pipeline` workflow template. Copy [`docs/templates/chapter-ticket-checklist.md`](templates/chapter-ticket-checklist.md) into each chapter ticket.
+
+1. **Refine Chapter & Scenes (`🔒 Owner Gate`, `refine_chapter_scenes`, `editor`)** — Pull existing author notes, scenes, and canon; propose the chapter outline, scene/passage beats, illustration beats, and mini-game/extra-content concept with the owner beforehand.
+2. **Prose & Audio Draft (`prose_audio_draft`, `writer`)** — Write the chapter prose (and narration/audio draft where applicable) faithfully to the approved outline with canon and prose-rhythm checks.
+3. **Chapter Illustrations (`🔒 Owner Gate`, `chapter_illustrations_gate`, `illustrator`, `image_gen`)** — Generate and visually verify Nano Banana scene plates for that chapter under the quota-aware `image_gen` bucket (HTTP 429 deferral/resume safe).
+4. **Chapter Mini-Game & Extra Content (`🔒 Owner Gate`, `chapter_minigame_extra_gate`, `minigames-extra`)** — Build the chapter-embedded tactile mini-game (e.g., training drill, perimeter defense, extraction, puzzle) plus any extra lore or interactive codex content tied directly to that chapter's events.
+5. **QA & Assembly (`qa_assembly`, `builder` + `reviewer`)** — Run static checks plus Playwright desktop/mobile QA (`portrait` + `landscape`) and publish a single self-contained review artifact (`review_only` for private works).
+
+### Issue `#55` & Private-Manuscript Safety Contract
+- **Inline HTML Previews Only (Issue `#55`):** All interactive chapter previews, mini-games, codex drawers, and info panels MUST use inline/in-flow collapsible drawers or tab-switched panels with zero external network URLs. Never use `<dialog>.showModal()` or clipped fixed-position full-viewport overlays inside LifeOS Android WebView or desktop artifact iframes.
+- **Strict Private-Manuscript Isolation (`review_only`):** For unpublished or private works, keep all prose, private author notes, and draft images strictly inside local private staging and self-contained LifeOS review artifacts — never commit, push, or publish them to public GitHub issues, branches, PRs, or Netlify until explicit owner publication approval.
