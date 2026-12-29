@@ -6,15 +6,15 @@
 - **Independent Web Edition:** `web-1.0.0` (unchanged by KDP revisions)
 - **Lifecycle Status:** `candidate` (dry run only — NO KDP upload or live publication)
 - **Deterministic Build Timestamp:** `2026-12-25T00:00:00Z`
-- **EPUB SHA-256:** `06c186fe604974e79804e2798c03723967c229916752e74be5fde72b6f6ffbcc` (16367253 bytes)
-- **Verification:** `PASSED` (11 chapters, 49/49 alt-text images, ballad=yes, web-note=yes)
+- **EPUB SHA-256:** `3ed00166aeb6152a936699b808c9dd6efc7c1e4dd431a9f41637dfc0cd52a0c4` (19141857 bytes)
+- **Verification:** `PASSED` (11 chapters, 57/57 alt-text images, ballad=yes, web-note=yes)
 
 ## 1. Automated Package Verification
 - [x] Valid EPUB 3.0 structure (`mimetype` first/uncompressed, strict XML, complete manifest/spine)
-- [x] Interior illustration alt text (49/49)
+- [x] Interior illustration alt text (57/57)
 - [x] Zero `<script>`, `<audio>`, `<video>`, `<iframe>`, or `<canvas>` tags in EPUB XHTML
 - [x] Zero studio production note leaks (`target words`) in packaged XHTML
-- [ ] Cover meets ideal KDP portrait size (1600x2560 px) & includes title/author typography (current: `JPEG 1024x1536`)
+- [ ] Cover meets ideal KDP portrait size (1600x2560 px) & includes title/author typography (current: `JPEG 832x1248`)
 
 ## 2. Identified Blockers
 - [ ] **[owner] `series_sequencing`:** Book 5 of 'Valley of Dragons'; commercial KDP launch should release books in order starting with Book 1.
@@ -23,7 +23,7 @@
 - [ ] **[owner] `owner_previewer_signoff`:** Verify rendered package in Amazon Kindle Previewer / KDP Online Previewer before authorizing upload.
 
 ## 3. Warnings & Notes
-- **[illustrator] `cover_below_ideal`:** cover.jpg (1024x1536) is below ideal KDP portrait size (1600x2560 px).
+- **[illustrator] `cover_below_ideal`:** cover.jpg (832x1248) is below ideal KDP portrait size (1600x2560 px).
 - **[illustrator] `cover_typography_review`:** Web cover.jpg is textless art; add title/author typography (and series label if applicable) before live KDP upload.
 - **[publisher] `intro_production_note_stripped`:** Source Intro contains studio target-word/production note; KDP packager strips it automatically.
 

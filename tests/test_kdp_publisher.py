@@ -63,8 +63,8 @@ class KdpPublisherTests(unittest.TestCase):
         # VoD V passes technical checks, flags Intro target-word line + series order + owner gates
         loc = by_id["land-of-chivalry"]
         self.assertEqual(loc["readiness"], "dry_run_ready_owner_gates_pending")
-        self.assertEqual(loc["images"]["total_images"], 49)
-        self.assertEqual(loc["images"]["images_with_alt"], 49)
+        self.assertEqual(loc["images"]["total_images"], 57)
+        self.assertEqual(loc["images"]["images_with_alt"], 57)
         self.assertEqual(loc["series_order"], 5)
         self.assertIn("intro_production_note_stripped", {w["code"] for w in loc["warnings"]})
         self.assertIn("series_sequencing", {b["code"] for b in loc["blockers"]})
@@ -130,8 +130,8 @@ class KdpPublisherTests(unittest.TestCase):
             self.assertEqual(verify["chapter_pages"], 11)
             self.assertTrue(verify["has_ballad"])
             self.assertTrue(verify["has_web_edition_note"])
-            self.assertEqual(verify["interior_images"], 49)
-            self.assertEqual(verify["interior_images_with_alt"], 49)
+            self.assertEqual(verify["interior_images"], 57)
+            self.assertEqual(verify["interior_images_with_alt"], 57)
 
     def test_release_log_validation_and_verified_published_guard(self) -> None:
         self.assertEqual(validate_release_log(DEFAULT_RELEASE_LOG, repo_root=REPO_ROOT), [])

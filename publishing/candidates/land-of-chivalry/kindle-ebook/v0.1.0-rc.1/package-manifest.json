@@ -12,15 +12,15 @@
   "identifier": "urn:interactive-library:land-of-chivalry:kindle-ebook:v0.1.0-rc.1",
   "artifact_filename": "land-of-chivalry-kindle-ebook-v0.1.0-rc.1.epub",
   "artifact_path": "dist/kdp/land-of-chivalry/kindle-ebook/v0.1.0-rc.1/land-of-chivalry-kindle-ebook-v0.1.0-rc.1.epub",
-  "epub_sha256": "06c186fe604974e79804e2798c03723967c229916752e74be5fde72b6f6ffbcc",
-  "epub_bytes": 16367253,
+  "epub_sha256": "3ed00166aeb6152a936699b808c9dd6efc7c1e4dd431a9f41637dfc0cd52a0c4",
+  "epub_bytes": 19141857,
   "cover_filename": "cover.jpg",
   "cover": {
     "exists": true,
     "format": "JPEG",
-    "width": 1024,
-    "height": 1536,
-    "size_bytes": 428577,
+    "width": 832,
+    "height": 1248,
+    "size_bytes": 252493,
     "ext_mismatch": false
   },
   "word_count": 10726,
@@ -31,8 +31,8 @@
     "chapter_pages": 11,
     "has_ballad": true,
     "has_web_edition_note": true,
-    "interior_images": 49,
-    "interior_images_with_alt": 49
+    "interior_images": 57,
+    "interior_images_with_alt": 57
   },
   "blockers": [
     {
@@ -60,7 +60,7 @@
     {
       "code": "cover_below_ideal",
       "owner": "illustrator",
-      "message": "cover.jpg (1024x1536) is below ideal KDP portrait size (1600x2560 px)."
+      "message": "cover.jpg (832x1248) is below ideal KDP portrait size (1600x2560 px)."
     },
     {
       "code": "cover_typography_review",
