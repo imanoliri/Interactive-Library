@@ -1,0 +1,596 @@
+{
+    "schema": "interactive-library-story-beats/v1",
+    "book_slug": "Valley_of_Dragons/War_of_Crowns",
+    "title": "Valley of Dragons VI: War of Crowns",
+    "plates": [
+        {
+            "asset_src": "images/ch01_mill_road_peace.jpg",
+            "title": "Harvest Morning on the River",
+            "location": "Bretonnian River Manor \u00b7 Courtyard & Mill Road",
+            "characters": [
+                "Alaric",
+                "Vaelor",
+                "Caradoc",
+                "Bram",
+                "Colette"
+            ],
+            "summary": "Morning light finds the Order's Bretonnian river manor thriving in quiet harvest peace, with Caradoc tending repairs, Bram inspecting ironwork, and Colette testing a fresh cart wheel.",
+            "beats": [
+                "The manor looks lived-in and modest, echoing Book V's lesson that the people matter most.",
+                "Bram visits from Khazad-Throm with his northern Deep-Vein charts already delivered to General Bhor.",
+                "Young wheelwright apprentice Colette brings practical energy to the courtyard before trouble arrives down the mill road."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of a peaceful harvest morning at a modest Bretonnian fortified river manor with square watchtower, turning watermill wheel, Caradoc inspecting roof repairs, Colette testing a wooden cart wheel, Bram at the courtyard forge, and sapphire dragon Vaelor resting in the riverside meadow, no text.",
+            "paragraph_range": "p1-p5"
+        },
+        {
+            "asset_src": "images/ch01_bell_requisition.jpg",
+            "title": "The Wax Seal at the Gate",
+            "location": "Bretonnian River Manor \u00b7 Timber Gate",
+            "characters": [
+                "Alaric",
+                "Caradoc",
+                "Bram",
+                "Colette",
+                "Royal Levy Riders"
+            ],
+            "summary": "Armed levy riders arrive down the mill road under Regent-Chancellor Lord Vauclaire's wax seal, demanding winter grain, iron, young tenants, and the chapel bell for gun-casting.",
+            "beats": [
+                "The hooves arrive precisely where Book V ended, turning Alaric's peaceful vision into an urgent test.",
+                "Royal tax-riders cite the Book V charter's service clause to strip grain carts and the chapel bronze bell.",
+                "Alaric restrains hot tempers lawfully and reads every line of the unfamiliar regency seal."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration at the sunlit timber gate of a river manor courtyard where royal levy riders in slate-and-crimson surcoats present a wax-sealed parchment scroll to Alaric beside Caradoc, anxious village elders, grain carts, and a stone chapel bell-tower, no text.",
+            "paragraph_range": "p6-p13"
+        },
+        {
+            "asset_src": "images/ch01_ride_for_bellacourt.jpg",
+            "title": "South Along the Mill Road",
+            "location": "Bretonnian River Manor \u00b7 Southern Ridge Road",
+            "characters": [
+                "Alaric",
+                "Raymond",
+                "Bram",
+                "Vaelor",
+                "Caradoc",
+                "Colette"
+            ],
+            "summary": "Worried by King Charles's absence and the new regency's harsh levies, Alaric sets off toward Bellacourt with Raymond, Bram, and Vaelor while Caradoc guards the manor.",
+            "beats": [
+                "Raymond arrives with troubling confirmation that noble estates face similar heavy powder-taxes.",
+                "Caradoc remains as lawful warden of the manor and tenants, backed by Colette's quick messenger skills.",
+                "Alaric sets out determined to hear the truth from the king himself before complying with a senseless war."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of Alaric, Raymond on his bay charger, and Bram on his mountain pony riding south from the stone river manor toward distant white-spired Bellacourt while sapphire dragon Vaelor glides above gilded clouds and Caradoc and Colette wave farewell, no text.",
+            "paragraph_range": "p14-p20"
+        },
+        {
+            "asset_src": "images/ch02_ledgers_of_cote_de_lys.jpg",
+            "title": "The Ledgers of C\u00f4te de Lys",
+            "location": "Bellacourt \u00b7 Great Hall of C\u00f4te de Lys",
+            "characters": [
+                "Alaric",
+                "Raymond",
+                "Gaston"
+            ],
+            "summary": "Inside C\u00f4te de Lys, festive chivalry has been replaced by austere war-tax clerks tallying saltpeter quotas, while weary Envoy Gaston guards news of the frail king.",
+            "beats": [
+                "Bellacourt feels brisker, colder, and rigidly organized compared to Book V's tournament glory.",
+                "Clerks measure kingdom honor in saltpeter wagons, coin deficits, and copper quotas.",
+                "Gaston confirms King Charles III barely leaves his private rooms behind crimson velvet curtains."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration inside the vaulted gothic hall of C\u00f4te de Lys palace turned war bureaucracy, rows of parchment ledgers and saltpeter crates, weary envoy Gaston greeting Alaric and Raymond while gesturing toward heavy crimson velvet curtains shielding an inner sickroom, no text.",
+            "paragraph_range": "p1-p7"
+        },
+        {
+            "asset_src": "images/ch02_vauclaires_writ.jpg",
+            "title": "The Chancellor's Polite War",
+            "location": "C\u00f4te de Lys \u00b7 Upper Council Chamber",
+            "characters": [
+                "Alaric",
+                "Raymond",
+                "Bram",
+                "Lord Vauclaire"
+            ],
+            "summary": "Regent-Chancellor Lord Vauclaire defends absolute royal command as the only shield against civil war, demanding the Order's muster; Alaric signs only a conditional defense writ.",
+            "beats": [
+                "Lord Vauclaire shows genuine fear of civil chaos\u2014making him a complex, non-cartoon absolutist.",
+                "He demands unconditional muster under the Order's Bretonnian estate charter.",
+                "Alaric refuses offensive chevauch\u00e9e raids on the parchment itself, signing strictly to defend border civilians."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of composed silver-haired Lord Vauclaire in dark slate-and-crimson velvet court robes facing Alaric (quill over unsealed writ), Raymond, and observing dwarf Bram across a polished oak map table overlooking a fortified river city, no text.",
+            "paragraph_range": "p8-p16"
+        },
+        {
+            "asset_src": "images/ch02_anselms_sanctuary.jpg",
+            "title": "Words Beneath the Rose Window",
+            "location": "Bellacourt \u00b7 Nave of Notre-Dame du Lys",
+            "characters": [
+                "Alaric",
+                "Archbishop Anselm"
+            ],
+            "summary": "Inside Notre-Dame du Lys, Archbishop Anselm reminds Alaric why true authority is granted and entrusts him with a sealed Sanctuary Charter for neutral border towns.",
+            "beats": [
+                "Anselm echoes his exact Book V manor blessing inside the cathedral's quiet peace.",
+                "He warns that polite men doing \"necessary harm\" corrode a kingdom faster than open tyrants.",
+                "Alaric receives a church Sanctuary Charter capable of shielding neutral bridges and refugees."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration inside Notre-Dame du Lys cathedral where dignified elder prelate Archbishop Anselm in ivory-and-gold vestments hands a wax-sealed Sanctuary Charter to young knight Alaric beneath glowing rose-window sunlight, no text.",
+            "paragraph_range": "p17-p23"
+        },
+        {
+            "asset_src": "images/ch03_melted_bells.jpg",
+            "title": "The Silent Steeples",
+            "location": "Ironford \u00b7 Royal Gun-Foundry Interior",
+            "characters": [
+                "Alaric",
+                "Raymond",
+                "Bram",
+                "Master-Gunner Matthieu"
+            ],
+            "summary": "At the roaring Ironford foundry, bell-founder Master-Gunner Matthieu mourns rows of village church bells stacked waiting to be melted into siege bombards.",
+            "beats": [
+                "The sensory contrast of warm furnace amber, sulfur odor, and silent green bronze bells hits hard.",
+                "Master-Gunner Matthieu reveals he was pressed into service to cast cannons instead of parish chimes.",
+                "The chapter grounds Book VI's historical truth: war costs real civic heritage and human craft."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration inside the timber-and-stone royal gun-foundry at Ironford, green-patinated bronze church bells stacked beside clay casting molds, soot-smudged elder bell-founder Matthieu holding brass calipers gesturing sorrowfully while Alaric, Raymond, and Bram listen gravely, no text.",
+            "paragraph_range": "p1-p7"
+        },
+        {
+            "asset_src": "images/ch03_bram_inspects_iron.jpg",
+            "title": "Hoops, Staves, and Saltpeter",
+            "location": "Ironford \u00b7 Timber Skid Yard",
+            "characters": [
+                "Alaric",
+                "Raymond",
+                "Bram",
+                "Master-Gunner Matthieu"
+            ],
+            "summary": "Bram inspects a massive wrought-iron hoop-and-stave bombard alongside kegs of saltpeter, charcoal, and sulfur, warning that rushed welds risk bursting onto the gun-crew.",
+            "beats": [
+                "Bram identifies the authentic craft of stave-and-hoop wrought-iron bombards and black-powder recipe.",
+                "He contrasts honest quarry-blasting lore with reckless rushed wartime casting.",
+                "He quietly spots uneven weld seams that foreshadow the Pont-d'Or crisis in Chapter 7."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration in Ironford's glowing forge yard showing a massive wrought-iron hoop-and-stave siege bombard on heavy oak skids beside powder kegs and stone balls, dwarf Bram measuring an iron breech hoop carefully with brass calipers as Matthieu, Alaric, and Raymond watch intently, no text.",
+            "paragraph_range": "p8-p14"
+        },
+        {
+            "asset_src": "images/ch03_first_thunder.jpg",
+            "title": "Thunder Against the Stone Wall",
+            "location": "Ironford \u00b7 Outdoor Proving Ground",
+            "characters": [
+                "Alaric",
+                "Raymond",
+                "Bram",
+                "Master-Gunner Matthieu"
+            ],
+            "summary": "A roaring bombard test shot shatters a mock limestone curtain wall in billowing white smoke while hand-gonnes bark beside it, shaking Raymond's tourney assumptions forever.",
+            "beats": [
+                "The sensory shock of early black powder lands vividly\u2014flash, booming roar, sulfurous fog, cracked stone.",
+                "Forked-rest hand-gonnes introduce the infantry disruption bridging into Book VII flintlocks.",
+                "Raymond realizes chivalric tournament glory cannot pretend war remains unchanged."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration on Ironford's outdoor proving ground as a wrought-iron siege bombard fires across a muddy clearing in billowing bright white powder smoke cracking a mock stone curtain wall, recruits firing forked-rest hand-gonnes nearby, Raymond steadying a startled bay warhorse beside Alaric and Bram, no text.",
+            "paragraph_range": "p15-p21"
+        },
+        {
+            "asset_src": "images/ch04_stakes_and_mire.jpg",
+            "title": "Stakes in the River Mud",
+            "location": "Saint-V\u00e9ran \u00b7 Western Border Meadow",
+            "characters": [
+                "Alaric",
+                "Raymond",
+                "Royal Deputy",
+                "Valmar Archers"
+            ],
+            "summary": "Rain turns the border meadow at Saint-V\u00e9ran into churning mud where plumed Bretonnian knights bog down before Valmar yeoman longbowmen behind sharpened stakes and smoking hand-gonnes.",
+            "beats": [
+                "Authentic Hundred Years' War collision of mud, sharpened oak stakes, yeoman longbows, and sputtering hand-gonnes.",
+                "Heavy plate cavalry loses speed and dignity against disciplined common defenders.",
+                "Child-safe framing focuses on mud, splinters, smoke, banners, and exhausting endurance\u2014zero gore."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of the rain-soaked muddy battlefield of Saint-V\u00e9ran, Bretonnian knights in battered silver-and-blue plate struggling through churned mire against distant Rival Crown of Valmar yeoman longbowmen in forest-green and gold surcoats behind sharpened oak stakes and smoking hand-gonne squads, zero blood or gore, no text.",
+            "paragraph_range": "p1-p5"
+        },
+        {
+            "asset_src": "images/ch04_refusal_above_smoke.jpg",
+            "title": "The Order Alaric Refuses",
+            "location": "Saint-V\u00e9ran \u00b7 Eastern Knoll",
+            "characters": [
+                "Alaric",
+                "Vaelor",
+                "Royal Deputy"
+            ],
+            "summary": "As the cavalry stalls in mud and arrow rain, Lord Vauclaire's field deputy orders Vaelor to dive and scorch the Valmar archer ridge; Alaric refuses plainly before the line.",
+            "beats": [
+                "The moral hinge of Act II arrives in full view of both knights and conscripts.",
+                "Alaric recalls Vaelor is a free guardian ally\u2014not a royal torch for burning farm-born archers.",
+                "Vaelor stays disciplined and protective, honoring their shared moral oath."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration on a misty grassy knoll at Saint-V\u00e9ran where a stern royal deputy in slate-and-crimson points toward distant staked archers while Alaric stands calm and resolute lowering his sword in refusal and sapphire dragon Vaelor arches broad cobalt wings protectively over him through swirling smoke, no text.",
+            "paragraph_range": "p6-p12"
+        },
+        {
+            "asset_src": "images/ch04_rescue_in_the_rain.jpg",
+            "title": "Wings Through the White Fog",
+            "location": "Saint-V\u00e9ran \u00b7 Muddy Valley Center",
+            "characters": [
+                "Alaric",
+                "Vaelor",
+                "Raymond",
+                "Conscripts"
+            ],
+            "summary": "Under crossbow bolts and thick black-powder smoke, Vaelor uses powerful wing downdrafts to part suffocating fog while Alaric pulls Raymond and wounded conscripts from both sides free of the mire.",
+            "beats": [
+                "Vaelor stays tactically believable\u2014smoke blinds approaches, bolts whistle past, dragonfire stays unlit.",
+                "Dragon wings serve as mercy and shelter, clearing blinding sulfur fog and rescuing fallen men.",
+                "Both Bretonnian and Valmar soldiers stare upward in quiet astonishment at true chivalry."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration above the foggy muddy hollow of Saint-V\u00e9ran as sapphire dragon Vaelor beats wide cobalt wings sweeping thick white black-powder smoke aside while Alaric reaches down from the saddle to haul Raymond and mud-caked soldiers from both sides up toward firmer ground, zero blood or gore, no text.",
+            "paragraph_range": "p13-p17"
+        },
+        {
+            "asset_src": "images/ch05_border_mill_town.jpg",
+            "title": "The Mill Town Across the Stream",
+            "location": "Border Village of Verneuil \u00b7 Riverside Square",
+            "characters": [
+                "Alaric",
+                "Raymond",
+                "Royal Captain",
+                "Border Villagers"
+            ],
+            "summary": "Stalemated in the autumn mud, the Bretonnian column receives chevauch\u00e9e orders to strip winter flour stores and shatter watermills at a quiet border town speaking the same river tongue.",
+            "beats": [
+                "Dynastic war shifts from open battle to quiet economic cruelty\u2014starving ordinary folk to spite a rival crown.",
+                "Villagers speak the exact same dialect as Alaric's own river manor tenants.",
+                "Raymond directly mirrors the lesson learned beside Alaric in Book V Ch. 11."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration in a quiet timber-and-stone border mill town square under autumn gray sky, royal wagon escort facing worried villagers beside flour sacks and an old wooden watermill while Alaric and Raymond step resolutely between the soldiers and the town miller, no text.",
+            "paragraph_range": "p1-p5"
+        },
+        {
+            "asset_src": "images/ch05_colettes_dispatch.jpg",
+            "title": "Dust on the Towpath Pony",
+            "location": "Verneuil \u00b7 Mill Bridge Gate",
+            "characters": [
+                "Alaric",
+                "Raymond",
+                "Colette"
+            ],
+            "summary": "Breathless after riding hard along quiet towpaths, Colette arrives carrying Caradoc's urgent letter warning that Valmar raiders threaten the Order's own river manor.",
+            "beats": [
+                "Colette turns the war's mirror around\u2014both kingdoms are committing the same cruel raids against ordinary homes.",
+                "Her grit and practical knowledge of river lanes give ordinary youth a heroic active role.",
+                "Caradoc's warning makes the Book VI theme undeniable: neither crown holds clean hands."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration by a quiet arched brook bridge outside a thatched mill village at blue twilight, spirited young apprentice Colette in ochre wool apron sliding off a panting mud-flecked farm pony holding a wax-sealed letter toward Alaric and Raymond while villagers watch warmly, no text.",
+            "paragraph_range": "p6-p10"
+        },
+        {
+            "asset_src": "images/ch05_bread_before_banners.jpg",
+            "title": "Fair Coin and Open Carts",
+            "location": "Verneuil \u00b7 Courtyard & Road North",
+            "characters": [
+                "Alaric",
+                "Raymond",
+                "Colette",
+                "Royal Captain",
+                "Villagers"
+            ],
+            "summary": "Refusing to burn the town's livelihood, Alaric and Raymond buy the surplus grain fairly using Order silver and divert families and loaded carts safely toward the sanctuary manor road.",
+            "beats": [
+                "Practical mercy beats empty speeches: coin + logistics + Anselm's sanctuary road save everyone cleanly.",
+                "The royal captain reluctantly yields when Alaric satisfies his written supply quota peacefully.",
+                "Colette guides the villagers safely away from the approaching front lines toward Pont-d'Or's neutral crossing."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration in warm lantern dusk at Verneuil's stone mill square as Alaric pours honest silver coins from a leather purse into the town miller's cupped palm while Raymond helps villagers lift flour sacks cleanly onto covered sanctuary wagons watched by Colette beside a sturdy wooden waterwheel left intact and turning, no text.",
+            "paragraph_range": "p11-p16"
+        },
+        {
+            "asset_src": "images/ch06_silenced_matches.jpg",
+            "title": "The Downpour That Doused the Thunder",
+            "location": "Ruined Stone Bridge-Arch \u00b7 River Borderland",
+            "characters": [
+                "Alaric",
+                "Bram",
+                "Raymond",
+                "Border Patrols"
+            ],
+            "summary": "A relentless night downpour douses every glowing slow-match cord and turns dreaded hand-gonnes into wet clubs, driving opposing squads carrying wounded prisoners under one sheltering stone arch.",
+            "beats": [
+                "Authentic early-gunpowder weakness: heavy rain completely neutralizes slow-match cords and black powder.",
+                "Exhausted foot soldiers from both banks stop looking like rival banners and start looking like wet neighbors.",
+                "Lantern light creates rare quiet talking room between opposing lines."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration during a torrential autumn night rainstorm at a ruined stone river bridge-arch where weary Bretonnian and green-clad Valmar soldiers shelter dry beneath warm amber lantern light setting aside rain-soaked forked-rest hand-gonnes beside dry wooden roofs and Alaric keeping peaceful watch, zero blood or gore, no text.",
+            "paragraph_range": "p1-p5"
+        },
+        {
+            "asset_src": "images/ch06_captain_isobel.jpg",
+            "title": "Arithmetic Across the Lantern",
+            "location": "Ruined Stone Bridge-Arch \u00b7 Truce Hearth",
+            "characters": [
+                "Alaric",
+                "Raymond",
+                "Bram",
+                "Captain Isobel"
+            ],
+            "summary": "Under the flickering truce lantern, Alaric meets honorable Valmar officer Captain Isobel, discovering that her claimant crown is equally blind to ordinary border suffering.",
+            "beats": [
+                "Captain Isobel breaks any cartoon-villain clich\u00e9 immediately: honorable, weary, trapped by her own court.",
+                "Both knights trade honest confessions about dynastic pride ignoring borderland families.",
+                "Trust forms quietly through shared warmth rather than empty treaties."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration beneath a rain-curtained ruined stone bridge arch lit by warm amber firelight, honorable Valmar officer Captain Isobel (fluted steel half-plate over forest-green and gold quartered surcoat, dark hair tied back, dignified resolute expression) speaking quietly across a steaming tin cup with Alaric (worn silver-steel plate, crimson dragon badge) while Raymond and Bram listen thoughtfully, no text.",
+            "paragraph_range": "p6-p10"
+        },
+        {
+            "asset_src": "images/ch06_twin_hammers_road.jpg",
+            "title": "The Road to Pont-d'Or",
+            "location": "Ruined Stone Bridge-Arch \u00b7 Rain Clearing",
+            "characters": [
+                "Alaric",
+                "Raymond",
+                "Bram",
+                "Captain Isobel"
+            ],
+            "summary": "As rain eases toward thin mist, Isobel warns Alaric that Valmar's twin heavy siege bombards (\"The Twin Hammers\") are already hauling down the river road toward neutral Pont-d'Or.",
+            "beats": [
+                "The threat escalates sharply onto innocent ground: Pont-d'Or harbors refugees from both banks.",
+                "Neither crown dares retreat first lest rival courts whisper of weakness.",
+                "Isobel and Alaric agree to keep warning lines open across the river before dawn breaks."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration as night rain eases into misty silver moonlight under the ruined stone bridge arch, Captain Isobel unrolling a damp parchment river chart traced with brass lantern light beside Alaric, Raymond, and Bram pointing solemnly toward a stone arched bridge marked on the bend while distant faint torches wind through wet hills, no text.",
+            "paragraph_range": "p11-p16"
+        },
+        {
+            "asset_src": "images/ch07_pont_dor_ridge.jpg",
+            "title": "Two Ridges Above the Bridge",
+            "location": "Pont-d'Or \u00b7 Eastern Crest & River Valley",
+            "characters": [
+                "Alaric",
+                "Raymond",
+                "Bram",
+                "Refugees"
+            ],
+            "summary": "Both royal armies mass on opposing heights above Pont-d'Or's crowded arched stone bridge and refugee river barges, locked in pride where neither crown will pull back first.",
+            "beats": [
+                "High visual irony: both proud royal armies loom over innocent barges sheltering between them.",
+                "Ordinary town elders fly plain white truce cloth while cannons creep onto dirt earthworks.",
+                "The stakes shift from battle glory to pure civic rescue."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of a vast misty autumn valley where the crowded arched stone bridge town of Pont-d'Or and lantern-lit refugee river barges lie wedged directly between opposing hilltop camps\u2014slate-and-crimson banners on the right ridge, forest-green-and-gold banners on the left ridge\u2014with heavy silhouettes of siege bombards aimed across the quiet river, no text.",
+            "paragraph_range": "p1-p3"
+        },
+        {
+            "asset_src": "images/ch07_the_last_knights.jpg",
+            "title": "The Last Knights",
+            "location": "Pont-d'Or \u00b7 Bretonnian Ridge Line",
+            "characters": [
+                "Alaric",
+                "Raymond",
+                "Older Knightly Banner-Bearers"
+            ],
+            "summary": "Watching rows of plumed cavalry stand idle behind iron bombards and staked gunners, Alaric and Raymond confront what it means to be the last true knights inside an age of dynastic artillery.",
+            "beats": [
+                "Owner-mandated thematic centerpiece: the sunset of gilded feudal chivalry meeting black-powder bureaucracy.",
+                "Older banner-knights quietly share Raymond's unease at escorting siege artillery against innocent towns.",
+                "Alaric redefines knighthood cleanly: not ornate armor or royal lineage, but standing guard over the weak."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration along the windy autumn ridge of Pont-d'Or where Alaric (worn silver-steel plate, crimson dragon badge, dark cloak, deep-blue dragon-wing shield) and Raymond (blue-and-gold steel plate, white fleur-de-lis surcoat) stand resolutely beside weathered older knights gazing across silhouettes of iron bombards and staked hand-gonners toward opposing hilltop banners under dramatic parting clouds, no text.",
+            "paragraph_range": "p4-p8"
+        },
+        {
+            "asset_src": "images/ch07_flaw_in_the_breech.jpg",
+            "title": "The Crack Beneath the Lantern",
+            "location": "Pont-d'Or \u00b7 Bretonnian Bombard Trench",
+            "characters": [
+                "Alaric",
+                "Bram",
+                "Master-Gunner Matthieu",
+                "Lord Vauclaire"
+            ],
+            "summary": "Summoned by anxious Matthieu under lantern light, Bram confirms a fatal hairline crack in the giant royal bombard's breech; when Lord Vauclaire refuses a delay, Alaric chooses to warn the gun-crew quietly.",
+            "beats": [
+                "Bram's metallurgical insight from Chapter 3 pays off sharply with concrete physical danger.",
+                "Lord Vauclaire arrives on the ridge personally and rejects a 24-hour safety halt to protect royal prestige.",
+                "Alaric warns Matthieu secretly, choosing conscience and living crewmen over blind obedience."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration in a dramatic lantern-lit earthen bombard trench at dusk, soot-smudged Master-Gunner Matthieu holding a glowing brass lantern steady while dwarf Bram inspects a narrow dark hairline fissure along the giant iron bombard's breech hoop with calipers and Alaric watches gravely as silver-haired Lord Vauclaire turns coldly away beside royal guards, no text.",
+            "paragraph_range": "p9-p16"
+        },
+        {
+            "asset_src": "images/ch08_colettes_ford.jpg",
+            "title": "Muffled Wheels Below the Ridge",
+            "location": "Pont-d'Or \u00b7 Lower River Ford",
+            "characters": [
+                "Alaric",
+                "Colette",
+                "Town Elders",
+                "Refugees"
+            ],
+            "summary": "Rejecting bloody mutiny, Alaric sets a silent non-lethal rescue in motion as Colette leads elders and families with cloth-muffled carts across the shallow lower ford below bombard sightlines.",
+            "beats": [
+                "Clever civic cooperation replaces bloody rebellion.",
+                "Colette's wheelwright craft solves noise and terrain smoothly\u2014greased axles, wet wool around iron rims.",
+                "Refugees escape the direct bridge-arch drop zone hours before dawn fog clears."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration in cool blue starlit mist along a wide shallow cobblestone river ford below dark hilltop cliffs, spirited young apprentice Colette in ochre apron carefully guiding families and cloth-wrapped silent wooden hand-carts across calf-deep rippling water while Alaric watches protectively from a willow bank, no text.",
+            "paragraph_range": "p1-p4"
+        },
+        {
+            "asset_src": "images/ch08_sluice_gates_opened.jpg",
+            "title": "Opening the Mill Sluice",
+            "location": "Pont-d'Or \u00b7 Upstream Stone Mill Sluice",
+            "characters": [
+                "Bram",
+                "Raymond"
+            ],
+            "summary": "Upstream in the cool midnight shadow, Bram and Raymond pry open heavy timber mill sluice-gates, sending dark river water creeping silently into the low earthen bombard trench to soak reserve powder barrels.",
+            "beats": [
+                "Bram's dwarven engineering craft echoes Book III's tunnels and Book IV's boom-chain cunning.",
+                "Flooding the low trench neutralizes royal black powder completely without harming a single soldier.",
+                "Raymond crosses his final personal line from loyal court observer to active defender of conscience."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration in moody blue moonlight beside an old stone upstream mill dam and heavy iron-bound timber sluice-gates, dwarf engineer Bram straining with an oak lever bar beside nobleman knight Raymond pushing shoulder-to-shoulder as smooth dark river water rushes gently out along a low grassy drainage ditch curving toward distant foggy tent silhouettes, no text.",
+            "paragraph_range": "p5-p8"
+        },
+        {
+            "asset_src": "images/ch08_blue_lantern_signal.jpg",
+            "title": "The Blue Lantern in the Tower",
+            "location": "Pont-d'Or \u00b7 Stone Bell-Tower Belfry",
+            "characters": [
+                "Alaric",
+                "Vaelor",
+                "Captain Isobel (distant)"
+            ],
+            "summary": "Climbing Pont-d'Or's quiet stone bell-tower beside the remaining bronze chime, Alaric raises a hooded blue lantern across the mist\u2014answering Isobel's faint western spark so both sides hold clear of the civilian arch.",
+            "beats": [
+                "Emotional visual rhyme with Chapter 1\u20133: the town bell still hangs intact in Pont-d'Or's tower.",
+                "Alaric and Captain Isobel share quiet pre-dawn coordination across hostile lines.",
+                "Everything is set tightly for the unhurried two-phase climax of Chapter 9."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration from inside the arched stone belfry of Pont-d'Or's town bell-tower at pre-dawn blue hour, young knight Alaric (worn silver-steel plate, crimson dragon badge) holding up a softly glowing blue hooded glass lantern beside the curved silhouette of an intact bronze town bell, while beyond the misty river sapphire dragon Vaelor perches quietly on the outer stone gable and a tiny answering amber lantern flickers faintly on the distant pine ridge, no text.",
+            "paragraph_range": "p9-p13"
+        },
+        {
+            "asset_src": "images/ch09_fog_and_first_shot.jpg",
+            "title": "Phase 1 \u2014 Smoke Above the Barges",
+            "location": "Pont-d'Or \u00b7 River Arch & Foggy Basin",
+            "characters": [
+                "Alaric",
+                "Vaelor",
+                "Refugee Barges"
+            ],
+            "summary": "As dawn fog breaks, one dry Valmar siege bombard thunders across the mist cracking the outer gate arch; Vaelor banks boldly through billowing white smoke shielding crowded river barges from falling masonry.",
+            "beats": [
+                "Two-phase climax Phase 1 opens with authentic black-powder spectacle\u2014boom, white smoke, falling dust.",
+                "Because the main evacuation succeeded, only a few delayed barges remain\u2014and Vaelor protects them heroically.",
+                "Heroic non-lethal dragoncraft: wings deflect falling stone dust without turning a single soldier to ash."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration of misty golden dawn at Pont-d'Or as thick white black-powder smoke erupts from a distant hilltop Valmar bombard and a heavy stone ball cracks the outer gatehouse arch above the river, while majestic sapphire dragon Vaelor sweeps wide cobalt wings protectively over crowded wooden refugee barges below, deflecting tumbling limestone dust safely away, zero blood or gore, no text.",
+            "paragraph_range": "p1-p5"
+        },
+        {
+            "asset_src": "images/ch09_spiking_the_bombard.jpg",
+            "title": "Phase 1 \u2014 The Iron Wedge",
+            "location": "Pont-d'Or \u00b7 Flooded Bretonnian Bombard Trench",
+            "characters": [
+                "Bram",
+                "Master-Gunner Matthieu",
+                "Royal Officers",
+                "Young Gunners"
+            ],
+            "summary": "As the eastern trench floods quietly around soaked powder kegs, royal officers demand the cracked Ironford bombard fire anyway; Bram drives a forged iron wedge into its touchhole while Matthieu saves the young gunners.",
+            "beats": [
+                "Every clue from Chapters 3, 7, and 8 converges in one crisp tactile payoff.",
+                "Royal panic meets calm dwarven craft: one iron spike saves an entire young gun-crew from a bursting breech.",
+                "Zero bloodshed\u2014only honest engineering heroism inside muddy ankle-deep river water."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration in the ankle-deep flooded Bretonnian bombard trench amid swirling dawn fog, dwarf engineer Bram swinging his short steel war-hammer to drive a forged iron wedge firmly down into the touchhole of the giant cracked wrought-iron bombard while elder bell-founder Matthieu pulls three relieved teenage gunners safely behind heavy oak timber carts as startled royal officers shout beside soaked powder kegs, no text.",
+            "paragraph_range": "p6-p12"
+        },
+        {
+            "asset_src": "images/ch09_stand_on_the_bridge.jpg",
+            "title": "Phase 2 \u2014 The Banner on the Arch",
+            "location": "Pont-d'Or \u00b7 Center of the Stone Bridge",
+            "characters": [
+                "Alaric",
+                "Vaelor",
+                "Raymond",
+                "Captain Isobel",
+                "Town Elders"
+            ],
+            "summary": "With both batteries silenced, Alaric plants the Order's blue banner dead center on Pont-d'Or's bridge beside Raymond in Bretonnian steel, Captain Isobel in her Valmar cloak, and elders holding Anselm's Sanctuary Charter.",
+            "beats": [
+                "The emotional heart of *War of Crowns*: former battlefield foes united beside ordinary townsfolk on one open bridge.",
+                "Anselm's golden Sanctuary seal transforms from quiet paper into living civic shield.",
+                "Radiant breaking sunlight replaces dark powder fog."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration in radiant parting morning sunlight at the very center of Pont-d'Or's arched stone bridge, Alaric planting the Order's blue dragon-wing banner cleanly between tall Bretonnian knight Raymond (blue-and-gold plate, white fleur-de-lis surcoat) and honorable Valmar officer Captain Isobel (fluted half-plate, forest-green and gold surcoat), flanked by steady town elders holding Archbishop Anselm's wax-sealed Sanctuary Charter as sapphire dragon Vaelor perches majestically along the stone parapet, no text.",
+            "paragraph_range": "p13-p16"
+        },
+        {
+            "asset_src": "images/ch09_quenched_matches.jpg",
+            "title": "Phase 2 \u2014 Quenched Slow-Matches",
+            "location": "Pont-d'Or \u00b7 Bridge & Opposing Slopes",
+            "characters": [
+                "Alaric",
+                "Raymond",
+                "Isobel",
+                "Lord Vauclaire",
+                "Common Soldiers"
+            ],
+            "summary": "Looking down at ordinary families, millers, bell-founders, and weary knights standing shoulder-to-shoulder beneath the morning sun, pikemen and gunners of both crowns lower their arms and quench their slow-matches in the rain-pools.",
+            "beats": [
+                "Victory achieved purely through moral courage and visible solidarity\u2014zero slaughter, zero magic shortcut.",
+                "Lord Vauclaire sees clearly that absolutist coercion collapses when ordinary consciences stand together.",
+                "Quenching the slow-match becomes the unforgettable closing emblem of Book VI."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration from a sweeping wide elevated vantage overlooking Pont-d'Or's sunlit bridge as rows of weary Bretonnian and Valmar foot soldiers and gunners along both riverbanks lower their pikes and dip glowing slow-match cords safely into rain puddles while silent mounted noblemen watch from the misted ridge and peaceful blue sky widens above the dragon banner, no text.",
+            "paragraph_range": "p17-p21"
+        },
+        {
+            "asset_src": "images/ch10_sanctuary_charter.jpg",
+            "title": "The Bell Returns to the Steeple",
+            "location": "Pont-d'Or & Bretonnian River Manor \u00b7 Courtyard",
+            "characters": [
+                "Alaric",
+                "Archbishop Anselm",
+                "Caradoc",
+                "Raymond",
+                "Master-Gunner Matthieu",
+                "Colette",
+                "Bram"
+            ],
+            "summary": "Under the Truce of Pont-d'Or, Anselm and Caradoc witness the Free River Sanctuary Charter protecting border crossings and founding a local Tenant Council beside Caradoc at the Order's manor; Matthieu vows to cast bells again, never siege guns.",
+            "beats": [
+                "Tangible political and civic resolution: Truce of Pont-d'Or shields neutral bridges from future levies.",
+                "Alaric entrusts the Bretonnian river manor jointly to Caradoc, a local Tenant Council, and Anselm's seal.",
+                "Matthieu reclaims his honest craft, closing the Chapter 1\u20133 bell-foundry arc warmly."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration in bright golden autumn sunshine beside Pont-d'Or's stone bridge quay where Archbishop Anselm, Caradoc, Alaric, Raymond, Colette, and dwarf Bram watch smiling townsfolk gather around a wax-sealed parchment Sanctuary Charter resting atop an oak barrel while soot-clean bell-founder Matthieu warmly pats an intact bright bronze church bell resting on a wagon beside blooming autumn trees, no text.",
+            "paragraph_range": "p1-p5"
+        },
+        {
+            "asset_src": "images/ch10_bronze_ship_guns.jpg",
+            "title": "Shadows Beyond the Bay",
+            "location": "Pont-d'Or \u00b7 River Merchant Quay",
+            "characters": [
+                "Alaric",
+                "Raymond",
+                "Bram",
+                "River Envoy"
+            ],
+            "summary": "Even as inland bridges find peace, weary merchant envoys warn that debt-ridden royal courts are shifting away from clunky iron land bombards toward sleeker cast-bronze naval cannons and armed trade monopolies across the warm southern seas.",
+            "beats": [
+                "Historic bridge into Book VII (*The Free Coast*, #48): war debt spawns colonial trade monopolies.",
+                "Gunpowder evolves visibly from clunky hoop-and-stave iron land bombards to lighter cast-bronze naval cannons.",
+                "Shows why justice must keep crossing new frontiers even after one river town wins peace."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration at a sunlit river merchant quay where a weathered sea-envoy shows Alaric, Raymond, and Bram a folded southern sea-chart bearing brass compass dividers while workers unload banded copper-and-tin ingots and merchant barges slip past distant slate coastal clouds, no text.",
+            "paragraph_range": "p6-p11"
+        },
+        {
+            "asset_src": "images/ch10_vindskjold_at_the_estuary.jpg",
+            "title": "The Southern Tide Calls",
+            "location": "Bretonnian Estuary \u00b7 Tidal Harbor Jetty",
+            "characters": [
+                "Alaric",
+                "Vaelor",
+                "Bram",
+                "Sigurd"
+            ],
+            "summary": "Down where the wide river meets the open salt tide, Sigurd sails the oak drakkar *Vindskjold* into view carrying a crimson-sealed distress plea from the Free Coast\u2014launching Alaric, Vaelor, and Bram directly toward Book VII.",
+            "beats": [
+                "Seamless handoff into Book VII: *The Free Coast* (#48), honoring the locked 7-book arc.",
+                "Protected Book IV canon upheld: Astrid and all 3 Sea-Oath Relics remain safe in the northern fjordlands; only the Storm-Horn travels at Alaric's belt.",
+                "Ends on forward heroic hope\u2014clear wind, loyal friends, and an open bright sea horizon."
+            ],
+            "image_brief": "Painterly high-fantasy RPG oil illustration at a sunlit golden-turquoise river estuary meeting open sea where weathered northern shipwright Sigurd (russet wool tunic, oiled leather vest) brings the oak dragon-prowed drakkar Vindskjold with red-and-cream striped woollen square sail alongside a weathered timber jetty, Alaric standing resolutely with hand resting on a bronze Storm-Horn at his belt beside dwarf Bram and sapphire dragon Vaelor gliding wide over glistening cumulus clouds toward the southern horizon, no text.",
+            "paragraph_range": "p12-p17"
+        }
+    ]
+}

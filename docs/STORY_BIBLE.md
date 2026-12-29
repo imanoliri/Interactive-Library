@@ -20,11 +20,11 @@ Follow `knowledge/AGENTS.md` and `curator/SKILL.md` strictly when resolving univ
   1. `Attack_of_the_Dark_God` (*Valley of Dragons I: Attack of the Dark God*)
   2. `Winter_of_Wolves` (*Valley of Dragons II: Winter of Wolves*)
   3. `Clash_Under_the_Mountain` (*Valley of Dragons III: Clash Under the Mountain*)
-  4. `Sons_of_the_Fjord` (*Valley of Dragons IV: Sons of the Fjord* — Fjordlands; pending cover update: lonely longship navigating deep inside a towering fjord)
+  4. `Sons_of_the_Fjord` (*Valley of Dragons IV: Sons of the Fjord* — Fjordlands)
   5. `Land_of_Chivalry` (*Valley of Dragons V: Land of Chivalry*)
-- **Owner-locked 7-book arc (non-canonical planned installments):**
-  6. *Absolutist / Hundred Years' War Era & Early Gunpowder* (`#75`, working title TBD) — decay of good authority and early black powder bridging late-medieval knights to the age of sail.
-  7. *The Free Coast* (`#48`, shifted from Book VI) — Golden Age of Piracy & Gunpowder; launches out of *Land of Chivalry* with Bram joining the southern charter voyage and Astrid remaining north guarding the fjordland compacts.
+  6. `War_of_Crowns` (*Valley of Dragons VI: War of Crowns* — Absolutist / Hundred Years' War Era & Early Gunpowder; decay of good authority and early black powder bridging late-medieval knights to the age of sail)
+- **Owner-locked 7-book arc (non-canonical planned installment):**
+  7. *The Free Coast* (`#48`, shifted from Book VI) — Golden Age of Piracy & Gunpowder; launches out of *War of Crowns* as Sigurd brings *Vindskjold* to the Bretonnian estuary while Bram joins the southern voyage and Astrid remains north guarding the fjordland compacts.
 - **Core world & tone:** Humans, elves, dragons, and allied realms (including the dwarven Kingdom of Khazad-Throm) coexisting as free peoples; Dragon Rider Knights sworn to defend freedom, legitimate authority by consent, honor, tactical courage, and lasting diplomacy.
 - **Adding installments:** Append the new folder slug to `books/Valley_of_Dragons/meta.json` `children_order` *before* running `generate_books.py`; standalone tales belong directly under `books/<Book_Slug>/`.
 

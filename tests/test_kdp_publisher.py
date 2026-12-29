@@ -40,6 +40,7 @@ class KdpPublisherTests(unittest.TestCase):
                 "land-of-chivalry",
                 "settlers-of-planet-xxxxx",
                 "sons-of-the-fjord",
+                "war-of-crowns",
                 "dead-city",
             },
         )
@@ -89,6 +90,14 @@ class KdpPublisherTests(unittest.TestCase):
         self.assertEqual(sotf["series_order"], 4)
         self.assertEqual(sotf["images"]["total_images"], 36)
         self.assertEqual(sotf["images"]["images_with_alt"], 36)
+
+        # Valley of Dragons VI: War of Crowns passes technical KDP checks (10 chapters, 31 alt-tagged plates)
+        woc = by_id["war-of-crowns"]
+        self.assertEqual(woc["readiness"], "dry_run_ready_owner_gates_pending")
+        self.assertEqual(woc["chapters"], 10)
+        self.assertEqual(woc["series_order"], 6)
+        self.assertEqual(woc["images"]["total_images"], 31)
+        self.assertEqual(woc["images"]["images_with_alt"], 31)
 
         # Dead City passes all technical KDP checks (10 chapters, 20 alt-tagged plates)
         dc = by_id["dead-city"]
