@@ -4,6 +4,7 @@ import tempfile
 import unittest
 
 from scripts.build_minigame_artifact import build_standalone_artifact, validate_issue_55_safe
+from scripts.build_runecaster_artifact import build_runecaster_artifact, validate_runecaster_artifact
 from scripts.generate_manifest import build_tree
 from scripts.interactive_book_from_html import generate_interactive_book_from_html
 from scripts.mini_game_slot import resolve_book_mini_game
@@ -108,6 +109,49 @@ class BookMiniGameSlotTests(unittest.TestCase):
         artifact_html = build_standalone_artifact(game_dir)
         validate_issue_55_safe(artifact_html)
         self.assertIn("Settlers of Planet XXXXX: Colony Command", artifact_html)
+        self.assertNotIn("../index.html", artifact_html)
+
+    def test_paths_of_magic_runecaster_manifest_safety_and_artifact(self) -> None:
+        manifest = json.loads((REPO_ROOT / "books" / "manifest.json").read_text(encoding="utf-8"))
+        pom = next((c for c in manifest["children"] if c["name"] == "Paths_of_Magic"), None)
+        self.assertIsNotNone(pom)
+        self.assertEqual(pom["mini_game"]["entry"], "game/index.html")
+        self.assertEqual(pom["mini_game"]["id"], "runecaster")
+
+        book_html = (REPO_ROOT / "books" / "Paths_of_Magic" / "index.html").read_text(encoding="utf-8")
+        self.assertIn('data-has-mini-game="1"', book_html)
+        self.assertIn('id="playMiniGameBtn"', book_html)
+        self.assertIn('href="game/index.html"', book_html)
+        self.assertIn("companion-game-card", book_html)
+
+        game_dir = REPO_ROOT / "books" / "Paths_of_Magic" / "game"
+        import re
+
+        vh_re = re.compile(r"\d+(?:\.\d+)?(?:d|l|s)?vh\b", re.IGNORECASE)
+        round_rect_re = re.compile(r"\broundrect\s*\(", re.IGNORECASE)
+        for f in (
+            "index.html",
+            "styles.css",
+            "runes_data.js",
+            "recognizer.js",
+            "engine.js",
+            "sfx.js",
+            "pad.js",
+            "main.js",
+        ):
+            raw = (game_dir / f).read_text(encoding="utf-8")
+            text = raw.lower()
+            self.assertNotIn("<dialog", text, msg=f"{f} contains <dialog>")
+            self.assertNotIn("position: fixed", text, msg=f"{f} contains position: fixed")
+            self.assertNotIn("position:fixed", text, msg=f"{f} contains position:fixed")
+            self.assertIsNone(vh_re.search(raw), msg=f"{f} contains forbidden vh/dvh unit")
+            self.assertIsNone(round_rect_re.search(raw), msg=f"{f} contains forbidden roundRect() call")
+            self.assertNotIn("http://", text, msg=f"{f} contains http://")
+            self.assertNotIn("https://", text, msg=f"{f} contains https://")
+
+        artifact_html = build_runecaster_artifact(game_dir)
+        validate_runecaster_artifact(artifact_html)
+        self.assertIn("Runecaster", artifact_html)
         self.assertNotIn("../index.html", artifact_html)
 
 
