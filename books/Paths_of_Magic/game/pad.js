@@ -1,7 +1,9 @@
-// Canvas 2D rune-casting pad with on-rails guidance, glowing trails, and sparks.
-// WebView-safe: zero ctx.roundRect calls, guarded pointer capture, explicit dimensions.
+// Canvas 2D rune-casting altar pad with Nano Banana carved obsidian altar backdrop,
+// ambient elemental sanctuary motes, on-rails guidance, glowing trails, and shockwaves.
+// WebView-safe: no native rounded-rect canvas calls, guarded pointer capture, explicit dimensions.
 
 import { RUNE_BY_ID } from './runes_data.js';
+import { getRunecasterAsset } from './runecaster_assets.js';
 import {
   advanceRailTracker,
   createRailTracker,
@@ -31,17 +33,24 @@ export function renderMiniRune(canvas, runeId, locked = false) {
   const ctx = canvas.getContext('2d');
   if (!ctx) return;
 
-  const size = Number(canvas.getAttribute('width')) || 64;
+  const size = Number(canvas.getAttribute('width')) || 54;
   ctx.clearRect(0, 0, size, size);
 
   drawRoundRect(ctx, 1, 1, size - 2, size - 2, 10);
-  ctx.fillStyle = locked ? 'rgba(12, 18, 34, 0.7)' : 'rgba(13, 22, 44, 0.92)';
+  ctx.fillStyle = locked ? 'rgba(13, 17, 29, 0.85)' : 'rgba(14, 21, 38, 0.96)';
   ctx.fill();
-  ctx.strokeStyle = locked ? 'rgba(71, 85, 105, 0.45)' : 'rgba(148, 163, 184, 0.25)';
+  ctx.strokeStyle = locked ? 'rgba(100, 116, 139, 0.42)' : 'rgba(217, 177, 95, 0.52)';
+  ctx.lineWidth = 1.25;
+  ctx.stroke();
+
+  // Subtle carved ring
+  ctx.beginPath();
+  ctx.arc(size / 2, size / 2, size * 0.36, 0, Math.PI * 2);
+  ctx.strokeStyle = locked ? 'rgba(148, 163, 184, 0.12)' : 'rgba(217, 177, 95, 0.18)';
   ctx.lineWidth = 1;
   ctx.stroke();
 
-  const pad = size * 0.16;
+  const pad = size * 0.17;
   const span = size - pad * 2;
   const pts = rune.waypoints.map(([x, y]) => ({ x: pad + x * span, y: pad + y * span }));
   if (pts.length < 2) return;
@@ -54,7 +63,7 @@ export function renderMiniRune(canvas, runeId, locked = false) {
   for (let i = 1; i < pts.length; i += 1) {
     ctx.lineTo(pts[i].x, pts[i].y);
   }
-  ctx.strokeStyle = locked ? 'rgba(148, 163, 184, 0.22)' : rune.glow;
+  ctx.strokeStyle = locked ? 'rgba(148, 163, 184, 0.2)' : rune.glow;
   ctx.lineWidth = locked ? 3 : 6;
   ctx.stroke();
 
@@ -65,7 +74,7 @@ export function renderMiniRune(canvas, runeId, locked = false) {
   if (!locked) {
     ctx.beginPath();
     ctx.arc(pts[0].x, pts[0].y, 3.2, 0, Math.PI * 2);
-    ctx.fillStyle = '#ffffff';
+    ctx.fillStyle = '#fff8eb';
     ctx.fill();
   }
   ctx.restore();
@@ -82,14 +91,33 @@ export function createRunePad(canvas, callbacks = {}) {
   let pointerNorm = null;
   let trailGlowColor = '#7dd3fc';
   let trailCoreColor = '#f8fafc';
+  let auraColor = '#d9b15f';
   let sparks = [];
-  let pulse = null; // { color, progress, label }
-  let fadeStroke = null; // { pts, color, glow, alpha }
+  let ambientMotes = [];
+  let pulse = null;
+  let missFlash = 0;
+  let fadeStroke = null;
   let rafId = null;
   let lastFrameTs = 0;
   let cssW = 300;
   let cssH = 300;
   let geom = { ox: 0, oy: 0, span: 240 };
+
+  // Preload Nano Banana obsidian altar backdrop
+  let altarLoaded = false;
+  const altarImg = new Image();
+  altarImg.onload = () => { altarLoaded = true; };
+  altarImg.src = getRunecasterAsset('altar');
+
+  for (let i = 0; i < 18; i += 1) {
+    ambientMotes.push({
+      angle: (i / 18) * Math.PI * 2,
+      radiusFrac: 0.37 + (i % 3) * 0.045,
+      speed: (i % 2 === 0 ? 1 : -1) * (0.14 + (i % 4) * 0.04),
+      size: 1.4 + (i % 3) * 0.65,
+      phase: Math.random() * Math.PI * 2,
+    });
+  }
 
   function resize() {
     const rect = canvas.getBoundingClientRect();
@@ -101,6 +129,7 @@ export function createRunePad(canvas, callbacks = {}) {
       canvas.height = Math.round(cssH * dpr);
     }
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    // Exact geometry contract for recognizer & Playwright _drag_norm_path
     const minSide = Math.min(cssW, cssH);
     const pad = minSide * 0.11;
     const span = minSide - pad * 2;
@@ -136,20 +165,20 @@ export function createRunePad(canvas, callbacks = {}) {
   function emitSparks(px, py, color, count = 4) {
     for (let i = 0; i < count; i += 1) {
       const ang = Math.random() * Math.PI * 2;
-      const spd = 18 + Math.random() * 58;
+      const spd = 22 + Math.random() * 68;
       sparks.push({
         x: px,
         y: py,
         vx: Math.cos(ang) * spd,
         vy: Math.sin(ang) * spd,
-        life: 0.35 + Math.random() * 0.35,
-        maxLife: 0.7,
-        size: 1.8 + Math.random() * 2.6,
+        life: 0.35 + Math.random() * 0.38,
+        maxLife: 0.73,
+        size: 1.8 + Math.random() * 2.8,
         color,
       });
     }
-    if (sparks.length > 90) {
-      sparks = sparks.slice(sparks.length - 90);
+    if (sparks.length > 100) {
+      sparks = sparks.slice(sparks.length - 100);
     }
   }
 
@@ -165,51 +194,98 @@ export function createRunePad(canvas, callbacks = {}) {
       railTracker = createRailTracker(railRuneId);
       trailGlowColor = rune ? rune.glow : 'rgba(56, 189, 248, 0.55)';
       trailCoreColor = rune ? rune.color : '#38bdf8';
+      auraColor = rune ? rune.color : '#d9b15f';
     } else {
       railTracker = null;
-      trailGlowColor = 'rgba(125, 211, 252, 0.55)';
-      trailCoreColor = '#e0f2fe';
+      trailGlowColor = 'rgba(125, 211, 252, 0.6)';
+      trailCoreColor = '#f8fafc';
     }
+  }
+
+  function setAuraColor(color) {
+    if (color) auraColor = color;
   }
 
   function triggerPulse(color = '#34d399', label = '') {
     pulse = { color, progress: 0, label };
   }
 
+  function triggerMissFlash() {
+    missFlash = 1.0;
+  }
+
   function drawArcaneBackground(nowSec) {
     const cx = cssW / 2;
     const cy = cssH / 2;
-    const radius = Math.min(cssW, cssH) * 0.44;
+    const minSide = Math.min(cssW, cssH);
+    const radius = minSide * 0.44;
 
-    const grad = ctx.createRadialGradient(cx, cy, radius * 0.1, cx, cy, radius * 1.25);
-    grad.addColorStop(0, '#132140');
-    grad.addColorStop(0.65, '#0c152b');
-    grad.addColorStop(1, '#080e1d');
-    ctx.fillStyle = grad;
+    // Fallback obsidian gradient
+    const baseGrad = ctx.createRadialGradient(cx, cy, radius * 0.1, cx, cy, Math.max(cssW, cssH) * 0.78);
+    baseGrad.addColorStop(0, '#131b2f');
+    baseGrad.addColorStop(0.65, '#0b1122');
+    baseGrad.addColorStop(1, '#070b16');
+    ctx.fillStyle = baseGrad;
     ctx.fillRect(0, 0, cssW, cssH);
 
-    // Subtle concentric arcane circles
-    ctx.save();
-    ctx.strokeStyle = 'rgba(148, 163, 184, 0.12)';
-    ctx.lineWidth = 1;
-    ctx.beginPath();
-    ctx.arc(cx, cy, radius, 0, Math.PI * 2);
-    ctx.stroke();
+    // Draw Nano Banana illustrated obsidian altar backdrop (cover crop centered)
+    if (altarLoaded && altarImg.naturalWidth > 0) {
+      const side = Math.max(cssW, cssH);
+      const sx = (cssW - side) / 2;
+      const sy = (cssH - side) / 2;
+      ctx.save();
+      ctx.globalAlpha = 0.94;
+      ctx.drawImage(altarImg, sx, sy, side, side);
+      ctx.restore();
+    }
 
-    ctx.setLineDash([4, 8]);
-    ctx.strokeStyle = 'rgba(224, 159, 62, 0.14)';
+    // Soft central twilight vignette so glowing rune strokes read effortlessly
+    const vig = ctx.createRadialGradient(cx, cy, minSide * 0.08, cx, cy, minSide * 0.66);
+    vig.addColorStop(0, 'rgba(6, 10, 22, 0.44)');
+    vig.addColorStop(0.62, 'rgba(8, 12, 24, 0.24)');
+    vig.addColorStop(1, 'rgba(5, 8, 16, 0.56)');
+    ctx.fillStyle = vig;
+    ctx.fillRect(0, 0, cssW, cssH);
+
+    // Rotating subtle gilded sanctuary ring
+    ctx.save();
+    ctx.setLineDash([5, 10]);
+    ctx.strokeStyle = 'rgba(217, 177, 95, 0.28)';
+    ctx.lineWidth = 1.25;
     ctx.beginPath();
-    ctx.arc(cx, cy, radius * 0.72, nowSec * 0.08, nowSec * 0.08 + Math.PI * 2);
+    ctx.arc(cx, cy, radius * 0.78, nowSec * 0.07, nowSec * 0.07 + Math.PI * 2);
     ctx.stroke();
     ctx.setLineDash([]);
 
-    // Faint anchor grid dots
-    ctx.fillStyle = 'rgba(148, 163, 184, 0.14)';
+    // Orbiting elemental motes
+    for (const m of ambientMotes) {
+      const a = m.angle + nowSec * m.speed;
+      const mx = cx + Math.cos(a) * minSide * m.radiusFrac;
+      const my = cy + Math.sin(a) * minSide * m.radiusFrac;
+      const twinkle = 0.35 + 0.55 * Math.sin(nowSec * 2.5 + m.phase);
+      ctx.save();
+      ctx.globalAlpha = twinkle * 0.7;
+      ctx.fillStyle = auraColor;
+      ctx.beginPath();
+      ctx.arc(mx, my, m.size, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    }
+
+    // Subtle miss crimson flash border
+    if (missFlash > 0) {
+      ctx.strokeStyle = `rgba(251, 113, 133, ${missFlash * 0.85})`;
+      ctx.lineWidth = 10 * missFlash + 2;
+      ctx.strokeRect(2, 2, cssW - 4, cssH - 4);
+    }
+
+    // Faint anchor dots inside casting zone
+    ctx.fillStyle = 'rgba(246, 238, 220, 0.16)';
     for (let gx = 0; gx <= 4; gx += 1) {
       for (let gy = 0; gy <= 4; gy += 1) {
         const p = normToPx({ x: gx / 4, y: gy / 4 });
         ctx.beginPath();
-        ctx.arc(p.x, p.y, 1.5, 0, Math.PI * 2);
+        ctx.arc(p.x, p.y, 1.35, 0, Math.PI * 2);
         ctx.fill();
       }
     }
@@ -249,47 +325,42 @@ export function createRunePad(canvas, callbacks = {}) {
     ctx.lineCap = 'round';
     ctx.lineJoin = 'round';
 
-    // Outer rail corridor ribbon
     ctx.beginPath();
     samples.forEach((pt, idx) => {
       const p = normToPx(pt);
       if (idx === 0) ctx.moveTo(p.x, p.y);
       else ctx.lineTo(p.x, p.y);
     });
-    ctx.strokeStyle = 'rgba(255, 255, 255, 0.08)';
+    ctx.strokeStyle = 'rgba(255, 248, 235, 0.1)';
     ctx.lineWidth = 34;
     ctx.stroke();
 
-    ctx.strokeStyle = rune.glow.replace('0.55', '0.22');
+    ctx.strokeStyle = rune.glow.replace('0.55', '0.26');
     ctx.lineWidth = 22;
     ctx.stroke();
 
-    // Dashed centerline guide
     ctx.setLineDash([7, 8]);
     ctx.strokeStyle = rune.color;
-    ctx.lineWidth = 2.6;
+    ctx.lineWidth = 2.8;
     ctx.stroke();
     ctx.setLineDash([]);
 
-    // Directional chevrons
-    drawChevrons(samples, 'rgba(248, 250, 252, 0.72)');
+    drawChevrons(samples, 'rgba(255, 248, 235, 0.78)');
 
-    // Animated guide comet before or during start
     if (!railTracker.started || railTracker.offRail) {
       const t = (nowSec * 0.42) % 1;
       const cometIdx = Math.min(samples.length - 1, Math.floor(t * (samples.length - 1)));
       const cp = normToPx(samples[cometIdx]);
-      const cometGrad = ctx.createRadialGradient(cp.x, cp.y, 1, cp.x, cp.y, 16);
+      const cometGrad = ctx.createRadialGradient(cp.x, cp.y, 1, cp.x, cp.y, 17);
       cometGrad.addColorStop(0, '#ffffff');
       cometGrad.addColorStop(0.4, rune.color);
       cometGrad.addColorStop(1, 'rgba(0,0,0,0)');
       ctx.fillStyle = cometGrad;
       ctx.beginPath();
-      ctx.arc(cp.x, cp.y, 16, 0, Math.PI * 2);
+      ctx.arc(cp.x, cp.y, 17, 0, Math.PI * 2);
       ctx.fill();
     }
 
-    // Snapped progress trail
     if (railTracker.snappedPath.length >= 2) {
       ctx.beginPath();
       railTracker.snappedPath.forEach((pt, idx) => {
@@ -298,20 +369,19 @@ export function createRunePad(canvas, callbacks = {}) {
         else ctx.lineTo(p.x, p.y);
       });
       ctx.strokeStyle = rune.glow;
-      ctx.lineWidth = 14;
+      ctx.lineWidth = 15;
       ctx.stroke();
-      ctx.strokeStyle = '#ffffff';
-      ctx.lineWidth = 4.2;
+      ctx.strokeStyle = '#fffdf7';
+      ctx.lineWidth = 4.4;
       ctx.stroke();
     }
 
-    // If finger drifts off rail, draw gentle tether back to active checkpoint
     if (railTracker.started && railTracker.offRail && pointerNorm) {
       const targetCp = railTracker.checkpoints[railTracker.activeCheckpoint] || railTracker.checkpoints[0];
       const a = normToPx(pointerNorm);
       const b = normToPx(targetCp);
       ctx.setLineDash([4, 6]);
-      ctx.strokeStyle = 'rgba(251, 191, 36, 0.85)';
+      ctx.strokeStyle = 'rgba(251, 191, 36, 0.9)';
       ctx.lineWidth = 2.2;
       ctx.beginPath();
       ctx.moveTo(a.x, a.y);
@@ -320,7 +390,6 @@ export function createRunePad(canvas, callbacks = {}) {
       ctx.setLineDash([]);
     }
 
-    // Checkpoints
     const pulseWave = 0.5 + 0.5 * Math.sin(nowSec * 5.2);
     railTracker.checkpoints.forEach((cp, idx) => {
       const p = normToPx(cp);
@@ -330,14 +399,14 @@ export function createRunePad(canvas, callbacks = {}) {
       if (isActive) {
         ctx.beginPath();
         ctx.arc(p.x, p.y, 14 + pulseWave * 9, 0, Math.PI * 2);
-        ctx.strokeStyle = 'rgba(253, 224, 71, 0.85)';
+        ctx.strokeStyle = 'rgba(253, 224, 71, 0.9)';
         ctx.lineWidth = 2.5;
         ctx.stroke();
       }
 
       ctx.beginPath();
       ctx.arc(p.x, p.y, isLit ? 10 : isActive ? 11 : 8, 0, Math.PI * 2);
-      ctx.fillStyle = isLit ? '#34d399' : isActive ? rune.color : '#1e293b';
+      ctx.fillStyle = isLit ? '#34d399' : isActive ? rune.color : '#1b2439';
       ctx.fill();
       ctx.strokeStyle = isLit ? '#ecfdf5' : '#f8fafc';
       ctx.lineWidth = 2;
@@ -355,7 +424,7 @@ export function createRunePad(canvas, callbacks = {}) {
         const bx = p.x - bw / 2;
         const by = p.y - 32;
         drawRoundRect(ctx, bx, by, bw, bh, 9);
-        ctx.fillStyle = '#0f172a';
+        ctx.fillStyle = '#0f1629';
         ctx.fill();
         ctx.strokeStyle = '#fde047';
         ctx.lineWidth = 1.4;
@@ -385,7 +454,7 @@ export function createRunePad(canvas, callbacks = {}) {
       if (idx === 0) ctx.moveTo(p.x, p.y);
       else ctx.lineTo(p.x, p.y);
     });
-    ctx.strokeStyle = 'rgba(148, 163, 184, 0.28)';
+    ctx.strokeStyle = 'rgba(246, 238, 220, 0.34)';
     ctx.lineWidth = 5;
     ctx.stroke();
     ctx.setLineDash([]);
@@ -404,18 +473,25 @@ export function createRunePad(canvas, callbacks = {}) {
       ctx.lineTo(pts[i].x, pts[i].y);
     }
     ctx.strokeStyle = glowColor;
-    ctx.lineWidth = 15;
+    ctx.lineWidth = 16;
     ctx.stroke();
     ctx.strokeStyle = coreColor;
-    ctx.lineWidth = 4.6;
+    ctx.lineWidth = 4.8;
     ctx.stroke();
     ctx.restore();
   }
 
   function renderFrame(ts) {
+    if (canvas.closest('[hidden]')) {
+      rafId = window.requestAnimationFrame(renderFrame);
+      return;
+    }
+    resize();
     const nowSec = ts / 1000;
     const dt = lastFrameTs ? Math.min(0.05, (ts - lastFrameTs) / 1000) : 0.016;
     lastFrameTs = ts;
+
+    if (missFlash > 0) missFlash = Math.max(0, missFlash - dt * 2.8);
 
     drawArcaneBackground(nowSec);
     if (mode === 'on_rails') {
@@ -437,7 +513,6 @@ export function createRunePad(canvas, callbacks = {}) {
       drawStroke(rawStroke, trailGlowColor, trailCoreColor, 1);
     }
 
-    // Update & draw sparks
     const nextSparks = [];
     for (const s of sparks) {
       s.life -= dt;
@@ -458,21 +533,28 @@ export function createRunePad(canvas, callbacks = {}) {
     }
     sparks = nextSparks;
 
-    // Spell burst pulse
+    // Dual-ring arcane shockwave pulse
     if (pulse) {
-      pulse.progress += dt * 2.2;
+      pulse.progress += dt * 2.0;
       if (pulse.progress >= 1) {
         pulse = null;
       } else {
         const cx = cssW / 2;
         const cy = cssH / 2;
-        const rad = Math.min(cssW, cssH) * (0.15 + pulse.progress * 0.42);
+        const rad = Math.min(cssW, cssH) * (0.14 + pulse.progress * 0.44);
         ctx.save();
         ctx.globalAlpha = Math.max(0, 1 - pulse.progress);
         ctx.strokeStyle = pulse.color;
-        ctx.lineWidth = 6 * (1 - pulse.progress) + 1;
+        ctx.lineWidth = 6 * (1 - pulse.progress) + 1.5;
         ctx.beginPath();
         ctx.arc(cx, cy, rad, 0, Math.PI * 2);
+        ctx.stroke();
+
+        ctx.globalAlpha = Math.max(0, (1 - pulse.progress) * 0.6);
+        ctx.strokeStyle = '#fff8eb';
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.arc(cx, cy, rad * 0.72, 0, Math.PI * 2);
         ctx.stroke();
         ctx.restore();
       }
@@ -580,7 +662,6 @@ export function createRunePad(canvas, callbacks = {}) {
 
     if (mode === 'on_rails') {
       if (railTracker && !railTracker.completed) {
-        // Gentle reset of off-rail flag so user can tap START again or retry smoothly
         railTracker = createRailTracker(railRuneId);
         if (typeof callbacks.onRailReset === 'function') {
           callbacks.onRailReset(railTracker);
@@ -615,7 +696,9 @@ export function createRunePad(canvas, callbacks = {}) {
 
   return {
     setMode,
+    setAuraColor,
     triggerPulse,
+    triggerMissFlash,
     resize,
     getRailTracker() {
       return railTracker;

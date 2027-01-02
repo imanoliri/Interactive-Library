@@ -1,6 +1,8 @@
-// Main UI controller wiring Runecaster state machine, Canvas pad, SFX, and safe storage.
+// Main UI controller wiring Runecaster state machine, Nano Banana altar/medallions,
+// Canvas pad, SFX, and safe storage.
 
 import { ENCOUNTERS, RUNES, RUNE_BY_ID } from './runes_data.js';
+import { renderFoeMedallion, renderRuneMedallion, renderUiToken } from './runecaster_assets.js';
 import { recognizeStroke } from './recognizer.js';
 import {
   castRuneInEncounter,
@@ -24,6 +26,8 @@ import { createRunePad, renderMiniRune } from './pad.js';
 const el = {
   modeEncounterBtn: document.getElementById('modeEncounterBtn'),
   modePracticeBtn: document.getElementById('modePracticeBtn'),
+  tabIconEncounter: document.getElementById('tabIconEncounter'),
+  tabIconPractice: document.getElementById('tabIconPractice'),
   diffStandardBtn: document.getElementById('diffStandardBtn'),
   diffArchmageBtn: document.getElementById('diffArchmageBtn'),
   sfxToggleBtn: document.getElementById('sfxToggleBtn'),
@@ -33,6 +37,7 @@ const el = {
   peekToggleBtn: document.getElementById('peekToggleBtn'),
   peekPanel: document.getElementById('peekPanel'),
   canvas: document.getElementById('runePadCanvas'),
+  padCallout: document.getElementById('padCallout'),
   castFeedback: document.getElementById('castFeedback'),
   grimoireCount: document.getElementById('grimoireCount'),
   grimoireGrid: document.getElementById('grimoireGrid'),
@@ -60,6 +65,11 @@ let lastRailLitCount = 0;
 let lastRenderedPadKey = '';
 let timerHandle = null;
 let lastTickMs = Date.now();
+let calloutTimer = null;
+
+// Inject bespoke Nano Banana icons into static tabs
+if (el.tabIconEncounter) el.tabIconEncounter.innerHTML = renderUiToken('ui_trial_swords', 'xs', '');
+if (el.tabIconPractice) el.tabIconPractice.innerHTML = renderUiToken('grimoire', 'xs', '');
 
 function persist() {
   progress = saveProgress(storage, extractProgressSnapshot(state, sfx.isEnabled()));
@@ -73,6 +83,16 @@ function escapeHtml(str) {
     .replace(/"/g, '&quot;');
 }
 
+function showCallout(text, tone = 'ok') {
+  if (!el.padCallout) return;
+  if (calloutTimer !== null) window.clearTimeout(calloutTimer);
+  el.padCallout.textContent = text;
+  el.padCallout.className = `rc-pad-callout is-${tone}`;
+  calloutTimer = window.setTimeout(() => {
+    if (el.padCallout) el.padCallout.className = 'rc-pad-callout rc-hidden';
+  }, 1100);
+}
+
 function syncPadMode() {
   let padMode = 'free';
   let railRuneId = null;
@@ -81,11 +101,18 @@ function syncPadMode() {
   if (state.phaseStatus === 'on_rails' || state.phaseStatus === 'practice_rails') {
     padMode = 'on_rails';
     railRuneId = state.activeRailRuneId;
+    const r = RUNE_BY_ID[railRuneId];
+    if (r) pad.setAuraColor(r.color);
   } else if (state.phaseStatus === 'victory' || state.phaseStatus === 'defeat') {
     padMode = 'disabled';
+    pad.setAuraColor(state.phaseStatus === 'victory' ? '#fde047' : '#fb7185');
   } else if (state.phaseStatus === 'practice_free') {
     padMode = 'free';
     watermarkRuneId = state.practiceTargetRuneId || null;
+    const r = watermarkRuneId ? RUNE_BY_ID[watermarkRuneId] : null;
+    pad.setAuraColor(r ? r.color : '#d9b15f');
+  } else {
+    pad.setAuraColor('#d9b15f');
   }
 
   const key = `${padMode}:${railRuneId || ''}:${watermarkRuneId || ''}`;
@@ -94,6 +121,12 @@ function syncPadMode() {
     lastRailLitCount = 0;
     pad.setMode(padMode, { railRuneId, watermarkRuneId });
   }
+}
+
+function renderHearts(current, max) {
+  return Array.from({ length: max }, (_, idx) => (
+    renderUiToken('ui_ward_heart', 'heart', '', idx < current ? 'is-lit' : 'is-spent')
+  )).join('');
 }
 
 function renderStatusCard() {
@@ -114,14 +147,21 @@ function renderStatusCard() {
       : `New Rune Unlocked · ${rune.element}`;
 
     el.statusContent.innerHTML = `
-      <div class="rc-status-top">
-        <h2 class="rc-status-heading">✨ Learn ${escapeHtml(rune.name)} (${escapeHtml(rune.element)})</h2>
-        <span class="rc-pill accent">${escapeHtml(badgeText)}</span>
-      </div>
-      <p class="rc-status-cue">${escapeHtml(rune.lore)} <strong>Counters:</strong> ${escapeHtml(rune.counterLabel)}.</p>
-      <div class="rc-cp-strip">
-        <span class="rc-pill">Checkpoints ${lit.length} / ${totalCp}</span>
-        ${cpDots}
+      <div class="rc-stage-banner">
+        <div class="rc-portrait-crest" style="border-color:${escapeHtml(rune.color)};box-shadow:0 0 18px ${escapeHtml(rune.glow)}">
+          ${renderRuneMedallion(rune.id, 'lg', rune.name)}
+        </div>
+        <div class="rc-stage-info">
+          <div class="rc-status-top">
+            <h2 class="rc-status-heading">Learn ${escapeHtml(rune.name)} (${escapeHtml(rune.element)})</h2>
+            <span class="rc-pill accent">${escapeHtml(badgeText)}</span>
+          </div>
+          <p class="rc-status-cue">${escapeHtml(rune.lore)} <strong>Counters:</strong> ${escapeHtml(rune.counterLabel)}.</p>
+          <div class="rc-cp-strip">
+            <span class="rc-pill">Checkpoints ${lit.length} / ${totalCp}</span>
+            ${cpDots}
+          </div>
+        </div>
       </div>
     `;
     el.padModeLabel.textContent = `On-Rails: ${rune.name}`;
@@ -132,7 +172,6 @@ function renderStatusCard() {
   }
 
   if (state.phaseStatus === 'encounter' && enc && phase) {
-    const heartsStr = '♥'.repeat(state.hearts) + '♡'.repeat(Math.max(0, state.maxHearts - state.hearts));
     const phasePips = enc.phases.length > 1
       ? `<span class="rc-pill">Phase ${state.phaseIndex + 1} / ${enc.phases.length} · ${escapeHtml(phase.title)}</span>`
       : '';
@@ -140,32 +179,41 @@ function renderStatusCard() {
     const barClass = pct < 28 ? 'danger' : pct < 55 ? 'warn' : '';
 
     el.statusContent.innerHTML = `
-      <div class="rc-status-top">
-        <h2 class="rc-status-heading">${enc.isBoss ? '👑 ' : ''}${escapeHtml(enc.name)}</h2>
-        <div class="rc-hud-metrics">
-          ${enc.isBoss ? '<span class="rc-pill boss">Boss</span>' : ''}
-          <span class="rc-pill">Trial ${state.encounterIndex + 1} / ${ENCOUNTERS.length}</span>
-          <span class="rc-pill">${escapeHtml(enc.region)}</span>
-          <span class="rc-pill accent" id="hudAffinity">Weakness Clue: ${escapeHtml(phase.affinityLabel)}</span>
-          ${phasePips}
+      <div class="rc-stage-banner${enc.isBoss ? ' is-boss' : ''}">
+        <div class="rc-portrait-crest${enc.isBoss ? ' is-boss' : ''}">
+          ${renderFoeMedallion(enc.id, 'lg', enc.name)}
         </div>
-      </div>
-      <p class="rc-status-cue">${escapeHtml(phase.cue)}</p>
-      <div class="rc-hud-metrics">
-        <span class="rc-pill" id="hudHearts" aria-label="Hearts remaining">${heartsStr}</span>
-        <span class="rc-pill ok" id="hudScore">Score ${state.score}</span>
-        <span class="rc-pill" id="hudStreak">Streak ${state.streak}</span>
-        <span class="rc-pill" id="hudTimer">${state.phaseTimeRemaining.toFixed(1)}s</span>
-      </div>
-      <div class="rc-timer-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(pct)}">
-        <div id="threatBarFill" class="rc-timer-fill ${barClass}" style="width:${pct.toFixed(1)}%;"></div>
+        <div class="rc-stage-info">
+          <div class="rc-status-top">
+            <h2 class="rc-status-heading">${escapeHtml(enc.name)}</h2>
+            <div class="rc-hud-metrics">
+              ${enc.isBoss ? '<span class="rc-pill boss">Boss</span>' : ''}
+              <span class="rc-pill">Trial ${state.encounterIndex + 1} / ${ENCOUNTERS.length}</span>
+              <span class="rc-pill">${escapeHtml(enc.region)}</span>
+              <span class="rc-pill accent" id="hudAffinity">Weakness Clue: ${escapeHtml(phase.affinityLabel)}</span>
+              ${phasePips}
+            </div>
+          </div>
+          <p class="rc-status-cue">${escapeHtml(phase.cue)}</p>
+          <div class="rc-hud-metrics">
+            <span class="rc-pill rc-hearts-pill" id="hudHearts" aria-label="${state.hearts} of ${state.maxHearts} hearts remaining">${renderHearts(state.hearts, state.maxHearts)}</span>
+            <span class="rc-pill ok" id="hudScore">Score ${state.score}</span>
+            <span class="rc-pill" id="hudStreak">Streak ${state.streak}</span>
+            <span class="rc-pill" id="hudTimer">${state.phaseTimeRemaining.toFixed(1)}s</span>
+          </div>
+          <div class="rc-timer-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(pct)}">
+            <div id="threatBarFill" class="rc-timer-fill ${barClass}" style="width:${pct.toFixed(1)}%;"></div>
+          </div>
+        </div>
       </div>
     `;
     el.padModeLabel.textContent = 'Freehand Cast — Counter the Foe!';
     el.padModeLabel.className = 'rc-pill ok';
     el.peekToggleBtn.classList.remove('rc-hidden');
     el.peekToggleBtn.setAttribute('aria-expanded', state.peekOpen ? 'true' : 'false');
-    el.peekToggleBtn.textContent = state.peekOpen ? 'Hide Grimoire' : '👁 Grimoire Peek';
+    el.peekToggleBtn.innerHTML = state.peekOpen
+      ? `${renderUiToken('grimoire', 'xs', '')}<span>Hide Grimoire</span>`
+      : `${renderUiToken('grimoire', 'xs', '')}<span>Grimoire Peek</span>`;
     el.peekPanel.classList.toggle('rc-hidden', !state.peekOpen);
     renderPeekPanel();
     return;
@@ -178,14 +226,21 @@ function renderStatusCard() {
       : 'Grimoire & Free-Cast Practice';
     const cue = target
       ? `${target.hint} (Or draw any rune to test recognition.)`
-      : 'Draw any of the 7 runes freehand to test recognition, or tap "Trace" on any Grimoire card for on-rails guidance.';
+      : 'Draw any of the 7 runes freehand to test recognition, or tap "Trace on Rails" on any Grimoire card for guidance.';
 
     el.statusContent.innerHTML = `
-      <div class="rc-status-top">
-        <h2 class="rc-status-heading">📖 ${escapeHtml(heading)}</h2>
-        <span class="rc-pill ok">Practice Sandbox</span>
+      <div class="rc-stage-banner">
+        <div class="rc-portrait-crest">
+          ${target ? renderRuneMedallion(target.id, 'lg', target.name) : renderUiToken('grimoire', 'lg', 'Grimoire')}
+        </div>
+        <div class="rc-stage-info">
+          <div class="rc-status-top">
+            <h2 class="rc-status-heading">${escapeHtml(heading)}</h2>
+            <span class="rc-pill ok">Practice Sandbox</span>
+          </div>
+          <p class="rc-status-cue">${escapeHtml(cue)}</p>
+        </div>
       </div>
-      <p class="rc-status-cue">${escapeHtml(cue)}</p>
     `;
     el.padModeLabel.textContent = target ? `Guide Overlay: ${target.name}` : 'Free-Cast Pad';
     el.padModeLabel.className = 'rc-pill';
@@ -196,14 +251,21 @@ function renderStatusCard() {
 
   if (state.phaseStatus === 'victory') {
     el.statusContent.innerHTML = `
-      <div class="rc-status-top">
-        <h2 class="rc-status-heading">🏆 Master of the Mage Tower!</h2>
-        <span class="rc-pill ok">Rank ${escapeHtml(state.rank || 'A')} · Score ${state.score}</span>
-      </div>
-      <p class="rc-status-cue">You cleared all ${ENCOUNTERS.length} trials across Elysia and Azeroth! Best streak this run: ${state.bestRunStreak}.</p>
-      <div class="rc-end-actions">
-        <button id="playAgainBtn" class="rc-cta-btn" type="button">Play Gauntlet Again</button>
-        <button id="openPracticeEndBtn" class="rc-cta-btn alt" type="button">Open Grimoire &amp; Practice</button>
+      <div class="rc-stage-banner">
+        <div class="rc-portrait-crest is-victory">
+          ${renderUiToken('ui_trial_swords', 'lg', 'Victory')}
+        </div>
+        <div class="rc-stage-info">
+          <div class="rc-status-top">
+            <h2 class="rc-status-heading">Master of the Mage Tower!</h2>
+            <span class="rc-pill ok">Rank ${escapeHtml(state.rank || 'A')} · Score ${state.score}</span>
+          </div>
+          <p class="rc-status-cue">You cleared all ${ENCOUNTERS.length} trials across Elysia and Azeroth! Best streak this run: ${state.bestRunStreak}.</p>
+          <div class="rc-end-actions">
+            <button id="playAgainBtn" class="rc-cta-btn" type="button">Play Gauntlet Again</button>
+            <button id="openPracticeEndBtn" class="rc-cta-btn alt" type="button">Open Grimoire &amp; Practice</button>
+          </div>
+        </div>
       </div>
     `;
     document.getElementById('playAgainBtn')?.addEventListener('click', restartRun);
@@ -218,16 +280,22 @@ function renderStatusCard() {
     return;
   }
 
-  // defeat
   el.statusContent.innerHTML = `
-    <div class="rc-status-top">
-      <h2 class="rc-status-heading">💔 Ward Broken — Trial Ended</h2>
-      <span class="rc-pill boss">Reached Trial ${state.encounterIndex + 1} / ${ENCOUNTERS.length} · Score ${state.score}</span>
-    </div>
-    <p class="rc-status-cue">Your learned runes remain saved in the Grimoire. Try again or warm up in Practice Mode.</p>
-    <div class="rc-end-actions">
-      <button id="retryRunBtn" class="rc-cta-btn" type="button">Retry Gauntlet</button>
-      <button id="openPracticeDefeatBtn" class="rc-cta-btn alt" type="button">Review Grimoire</button>
+    <div class="rc-stage-banner is-boss">
+      <div class="rc-portrait-crest is-boss">
+        ${renderUiToken('ui_ward_heart', 'lg', 'Ward Broken', 'is-spent')}
+      </div>
+      <div class="rc-stage-info">
+        <div class="rc-status-top">
+          <h2 class="rc-status-heading">Ward Broken — Trial Ended</h2>
+          <span class="rc-pill boss">Reached Trial ${state.encounterIndex + 1} / ${ENCOUNTERS.length} · Score ${state.score}</span>
+        </div>
+        <p class="rc-status-cue">Your learned runes remain saved in the Grimoire. Try again or warm up in Practice Mode.</p>
+        <div class="rc-end-actions">
+          <button id="retryRunBtn" class="rc-cta-btn" type="button">Retry Gauntlet</button>
+          <button id="openPracticeDefeatBtn" class="rc-cta-btn alt" type="button">Review Grimoire</button>
+        </div>
+      </div>
     </div>
   `;
   document.getElementById('retryRunBtn')?.addEventListener('click', restartRun);
@@ -248,7 +316,10 @@ function renderPeekPanel() {
     const r = RUNE_BY_ID[id];
     return `
       <div class="rc-peek-item">
-        <canvas class="rc-peek-canvas" data-rune-id="${escapeHtml(id)}" width="54" height="54"></canvas>
+        <div class="rc-peek-pair">
+          ${renderRuneMedallion(id, 'xs', r.name)}
+          <canvas class="rc-peek-canvas" data-rune-id="${escapeHtml(id)}" width="48" height="48"></canvas>
+        </div>
         <strong>${escapeHtml(r.name)}</strong>
         <span>${escapeHtml(r.element)}</span>
       </div>
@@ -268,8 +339,11 @@ function renderGrimoire() {
     const isSelected = state.mode === 'practice' && state.practiceTargetRuneId === rune.id;
     const isLockedInEncounter = !isLearned && state.mode === 'encounter';
     return `
-      <div class="rc-rune-card ${isLearned ? 'learned' : ''} ${isSelected ? 'selected' : ''}">
-        <canvas class="rc-rune-canvas" data-rune-id="${escapeHtml(rune.id)}" data-locked="${isLockedInEncounter ? '1' : '0'}" width="54" height="54"></canvas>
+      <div class="rc-rune-card ${isLearned ? 'learned' : ''} ${isSelected ? 'selected' : ''}" style="${isLearned ? `--rune-accent:${escapeHtml(rune.color)}` : ''}">
+        <div class="rc-rune-visuals">
+          ${renderRuneMedallion(rune.id, 'sm', rune.name, isLockedInEncounter ? 'is-locked' : '')}
+          <canvas class="rc-rune-canvas" data-rune-id="${escapeHtml(rune.id)}" data-locked="${isLockedInEncounter ? '1' : '0'}" width="46" height="46"></canvas>
+        </div>
         <div class="rc-rune-meta">
           <div class="rc-rune-name">${escapeHtml(rune.name)} ${isLearned ? '✓' : ''}</div>
           <div class="rc-rune-sub">${escapeHtml(rune.element)} · vs ${escapeHtml(rune.counterLabel)}</div>
@@ -363,6 +437,7 @@ const pad = createRunePad(el.canvas, {
     if (sfx.isEnabled()) sfx.setEnabled(true);
   },
   onRailMissStart() {
+    pad.triggerMissFlash();
     state = {
       ...state,
       lastFeedback: { tone: 'warn', text: 'Tap inside the pulsing START orb first, then drag along the glowing rail.' },
@@ -396,6 +471,8 @@ const pad = createRunePad(el.canvas, {
   },
   onRailComplete(runeId) {
     sfx.playRuneLearned();
+    const rune = RUNE_BY_ID[runeId];
+    showCallout(`${rune ? rune.name : 'Rune'} Attuned!`, 'ok');
     state = completeOnRailsRune(state, runeId);
     persist();
     lastRenderedPadKey = '';
@@ -413,18 +490,23 @@ const pad = createRunePad(el.canvas, {
       if (result.outcome === 'victory') {
         sfx.playVictory();
         pad.triggerPulse('#fde047');
+        showCallout('Gauntlet Cleared!', 'gold');
         persist();
       } else if (
         result.outcome === 'hit_phase'
         || result.outcome === 'defeated_encounter'
         || result.outcome === 'defeated_encounter_unlock'
       ) {
+        const rune = RUNE_BY_ID[rec.runeId];
         sfx.playCastSuccess(rec.runeId);
-        pad.triggerPulse(RUNE_BY_ID[rec.runeId]?.color || '#34d399');
+        pad.triggerPulse(rune?.color || '#34d399');
+        showCallout(`${rune ? rune.name : 'Counter'} · ${Math.round(rec.score * 100)}%`, 'ok');
         persist();
       } else if (result.outcome === 'wrong') {
         sfx.playCastWrong();
         pad.triggerPulse('#fb7185');
+        pad.triggerMissFlash();
+        showCallout('Ward Struck!', 'err');
         persist();
       }
       lastRenderedPadKey = '';
@@ -436,6 +518,7 @@ const pad = createRunePad(el.canvas, {
       const rec = recognizeStroke(rawPoints, null);
       if (!rec.matched || !rec.runeId) {
         sfx.playCastWrong();
+        pad.triggerMissFlash();
         state = {
           ...state,
           lastFeedback: {
@@ -450,6 +533,7 @@ const pad = createRunePad(el.canvas, {
         const pct = Math.round(rec.score * 100);
         sfx.playCastSuccess(rec.runeId);
         pad.triggerPulse(rune.color);
+        showCallout(`${rune.name} · ${pct}%`, 'ok');
         const matchNote = state.practiceTargetRuneId && state.practiceTargetRuneId !== rec.runeId
           ? ` (Aiming for ${RUNE_BY_ID[state.practiceTargetRuneId].name}!)`
           : '';
@@ -466,7 +550,6 @@ const pad = createRunePad(el.canvas, {
   },
 });
 
-// Wire controls
 el.modeEncounterBtn.addEventListener('click', () => {
   state = switchMode(state, 'encounter');
   lastRenderedPadKey = '';
@@ -523,17 +606,20 @@ el.resetConfirmYes.addEventListener('click', () => {
   renderAll();
 });
 
-// Encounter timer loop
+// Encounter timer loop — pauses automatically when hidden inside a tabbed artifact
 lastTickMs = Date.now();
 timerHandle = window.setInterval(() => {
   const now = Date.now();
   const dt = Math.min(0.25, Math.max(0, (now - lastTickMs) / 1000));
   lastTickMs = now;
   if (state.phaseStatus !== 'encounter') return;
+  if (el.canvas && el.canvas.closest('[hidden]')) return;
 
   const res = tickEncounterTimer(state, dt);
   state = res.state;
   if (res.damaged) {
+    pad.triggerMissFlash();
+    showCallout('Ward Damaged!', 'err');
     if (state.phaseStatus === 'defeat') {
       sfx.playDefeat();
       persist();

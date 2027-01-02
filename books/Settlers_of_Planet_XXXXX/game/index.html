@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Settlers of Planet XXXXX: Colony Command</title>
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -20,6 +20,7 @@
         <span id="hudClock" class="cc-pill clock">T-18:00</span>
         <span id="hudCycle" class="cc-pill act">Cycle 1 / 12 · Act I</span>
         <span id="hudAp" class="cc-pill ap">AP 2 / 2</span>
+        <span id="hudApCells" class="cc-ap-cells" aria-hidden="true"></span>
         <div class="cc-controls-inline">
           <button id="diffStandardBtn" class="cc-mini-btn active" type="button">Standard</button>
           <button id="diffHardcoreBtn" class="cc-mini-btn" type="button">Hardcore</button>
@@ -32,27 +33,16 @@
     <section id="endBanner" class="cc-banner cc-hidden" aria-live="polite"></section>
     <section id="dilemmaBanner" class="cc-banner cc-hidden" aria-live="assertive"></section>
 
-    <div class="cc-grid">
-      <div class="cc-col">
-        <section class="cc-card">
-          <div class="cc-card-head">
-            <h2 class="cc-card-title">Five-X Basin Tactical View</h2>
-            <span id="relayStatusBadge" class="cc-pill">Earth Link: Offline</span>
-          </div>
-          <div id="colonyMapWrap" class="cc-map-wrap"></div>
-          <p class="cc-map-hint">Tap any surface sector node or use buttons/keys <strong>1–5</strong> to deploy crews.</p>
-        </section>
-
-        <section class="cc-card">
-          <div class="cc-card-head">
-            <h2 class="cc-card-title">Colony Telemetry &amp; Incoming Threat</h2>
-          </div>
-          <div id="gaugesWrap" class="cc-gauges"></div>
-          <div id="materialsWrap" class="cc-materials"></div>
-          <div id="threatBox" class="cc-threat-box"></div>
-        </section>
+    <section class="cc-card cc-map-card">
+      <div class="cc-card-head">
+        <h2 class="cc-card-title">Five-X Basin War-Table</h2>
+        <span id="relayStatusBadge" class="cc-pill">Earth Link: Offline</span>
       </div>
+      <div id="colonyMapWrap" class="cc-map-wrap"></div>
+      <p class="cc-map-hint">Tap any illustrated sector medallion or press keys <strong>1–5</strong> to deploy crews.</p>
+    </section>
 
+    <div class="cc-grid">
       <div class="cc-col">
         <section class="cc-card">
           <div class="cc-card-head">
@@ -61,11 +51,11 @@
           </div>
           <div id="sectorActions" class="cc-actions"></div>
           <div class="cc-turn-bar">
-            <button id="redlineBtn" class="cc-cta-btn cc-cta-redline" type="button">⚡ 132% Overdrive (O)</button>
+            <button id="redlineBtn" class="cc-cta-btn cc-cta-redline" type="button">132% Overdrive (O)</button>
             <button id="endCycleBtn" class="cc-cta-btn cc-cta-end" type="button">End Cycle ▸ (Enter)</button>
           </div>
           <div id="railLanceWrap" class="cc-turn-bar cc-hidden">
-            <button id="fireLanceBtn" class="cc-cta-btn cc-cta-lance" type="button">🎯 FIRE 38° TECTONIC RAIL-LANCE (F)</button>
+            <button id="fireLanceBtn" class="cc-cta-btn cc-cta-lance" type="button">FIRE 38° TECTONIC RAIL-LANCE (F)</button>
           </div>
         </section>
 
@@ -77,37 +67,45 @@
           <div id="techList" class="cc-tech-list"></div>
         </section>
       </div>
-    </div>
 
-    <div class="cc-grid">
-      <section class="cc-card">
-        <div class="cc-card-head">
-          <h2 class="cc-card-title">Mission Log</h2>
-        </div>
-        <ul id="missionLog" class="cc-log"></ul>
-      </section>
-
-      <section class="cc-card">
-        <div class="cc-card-head">
-          <h2 class="cc-card-title">Career Best (Saved Offline)</h2>
-        </div>
-        <div id="statsRow" class="cc-stats-row"></div>
-        <details class="cc-codex" style="margin-top:10px;">
-          <summary>Field Manual &amp; Canon Briefing</summary>
-          <div class="cc-codex-body">
-            <div><strong>How to Win:</strong> Unlock <em>Cold-Plasma Sintering Forge</em> + <em>Mantle Resonator Collar</em> to build the <em>38° Tectonic Rail-Lance</em>, then fire it at 25+ Power (<strong>F</strong>) to sever Korr's Harvester siphon. Or launch the <em>Phased-Array Swarm-Relay</em> and survive through Cycle 12 until Envoy-Prime Sora Chen halts Directive #40-R.</div>
-            <ul>
-              <li><strong>0.47 Hz Lattice:</strong> The Mantle Resonator beneath Five-X bends gravity under shear.</li>
-              <li><strong>27% Rule:</strong> Sintered diamondoid jackets stay strictly under the 30% crystal brittle limit.</li>
-              <li><strong>40m Light Lag:</strong> Launching the 30-drone swarm (6 decoys, 24 uplinks) takes 1 full cycle to reach Earth High Relay.</li>
-              <li><strong>Shortcuts:</strong> <code>1–5</code> Sectors · <code>O</code> 132% Overdrive · <code>Q/W/E/R/T</code> Techs · <code>F</code> Fire Lance · <code>Enter/Space</code> End Cycle · <code>N</code> Restart.</li>
-            </ul>
+      <div class="cc-col">
+        <section class="cc-card">
+          <div class="cc-card-head">
+            <h2 class="cc-card-title">Colony Telemetry &amp; Incoming Threat</h2>
           </div>
-        </details>
-      </section>
-    </div>
-  </main>
+          <div id="gaugesWrap" class="cc-gauges"></div>
+          <div id="materialsWrap" class="cc-materials"></div>
+          <div id="threatBox" class="cc-threat-box"></div>
+        </section>
 
+        <section class="cc-card">
+          <div class="cc-card-head">
+            <h2 class="cc-card-title">Mission Log</h2>
+          </div>
+          <ul id="missionLog" class="cc-log"></ul>
+        </section>
+      </div>
+    </div>
+
+    <section class="cc-card">
+      <div class="cc-card-head">
+        <h2 class="cc-card-title">Career Best (Saved Offline)</h2>
+      </div>
+      <div id="statsRow" class="cc-stats-row"></div>
+      <details class="cc-codex" style="margin-top:10px;">
+        <summary>Field Manual &amp; Canon Briefing</summary>
+        <div class="cc-codex-body">
+          <div><strong>How to Win:</strong> Unlock <em>Cold-Plasma Sintering Forge</em> + <em>Mantle Resonator Collar</em> to build the <em>38° Tectonic Rail-Lance</em>, then fire it at 25+ Power (<strong>F</strong>) to sever Korr’s Harvester siphon. Or launch the <em>Phased-Array Swarm-Relay</em> and survive through Cycle 12 until Envoy-Prime Sora Chen halts Directive #40-R.</div>
+          <ul>
+            <li><strong>0.47 Hz Lattice:</strong> The Mantle Resonator beneath Five-X bends gravity under the colony ridge.</li>
+            <li><strong>27% Crystal Rule:</strong> Cold-Plasma sintering stabilizes basalt at 27% crystal ratio (strictly below 30% brittle limit).</li>
+            <li><strong>132% Overdrive:</strong> Emergency surge gains +36 Power for -7 Dome Integrity (2-cycle cooldown).</li>
+            <li><strong>Controls:</strong> <code>1–5</code> Sectors · <code>Q/W/E/R/T</code> Techs · <code>O</code> Overdrive · <code>F</code> Rail-Lance · <code>Enter</code> End Cycle.</li>
+          </ul>
+        </div>
+      </details>
+    </section>
+  </main>
   <script type="module" src="main.js"></script>
 </body>
 </html>
