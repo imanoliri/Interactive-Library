@@ -5,6 +5,49 @@
   "children": [
     {
       "type": "dir",
+      "name": "Ragnar_the_Viking",
+      "path": "Ragnar_the_Viking",
+      "cover": "cover.jpg",
+      "children": [
+        {
+          "type": "book",
+          "name": "The_Uncut_Arm_Ring",
+          "path": "Ragnar_the_Viking/The_Uncut_Arm_Ring",
+          "cover": "cover.jpg",
+          "meta": {
+            "title": "Ragnar the Viking I: The Uncut Arm-Ring",
+            "author": "Imanol Irizar",
+            "tags": [
+              "viking",
+              "norse",
+              "adventure",
+              "coming-of-age",
+              "seamanship",
+              "mythology",
+              "minigame"
+            ],
+            "blurb": "Sixteen-winter-old Ragnar faces Skaldvik fjord's three spring trials of honest boat craft, storm seamanship, and steady judgment before defending the herring fleet across Whaleback Sandbar.",
+            "children_order": [],
+            "mini_game": {
+              "id": "skaldvik-war-table",
+              "title": "Skaldvik War-Table & Myth Codex",
+              "subtitle": "Viking Fjord Voyage, Whaleback Reef Defense & Book I Myth Cards",
+              "entry": "game/index.html",
+              "badge": "War-Table & Myth Cards"
+            }
+          },
+          "mini_game": {
+            "id": "skaldvik-war-table",
+            "title": "Skaldvik War-Table & Myth Codex",
+            "subtitle": "Viking Fjord Voyage, Whaleback Reef Defense & Book I Myth Cards",
+            "entry": "game/index.html",
+            "badge": "War-Table & Myth Cards"
+          }
+        }
+      ]
+    },
+    {
+      "type": "dir",
       "name": "Valley_of_Dragons",
       "path": "Valley_of_Dragons",
       "cover": "cover.jpg",

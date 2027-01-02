@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Skaldvik War-Table &amp; Myth Codex — Ragnar the Viking I</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div>
+        <a class="back-link" href="../index.html">← Back to The Uncut Arm-Ring</a>
+        <h1>Skaldvik War-Table &amp; Myth Codex</h1>
+        <p class="subtitle">Ragnar the Viking I: The Uncut Arm-Ring · Interactive Fjord Voyage, Defense Trial &amp; Myth Cards</p>
+      </div>
+      <nav class="tab-bar" aria-label="Companion sections">
+        <button type="button" class="tab-btn is-active" data-tab="wartable">War-Table Minigame</button>
+        <button type="button" class="tab-btn" data-tab="codex">Myth Cards &amp; Choices</button>
+      </nav>
+    </header>
+
+    <section id="tab-wartable" class="tab-pane is-active" aria-label="Skaldvik Fjord War-Table Minigame">
+      <div class="wt-wrap">
+        <div class="wt-head">
+          <div>
+            <h2 class="wt-title" id="wtTitle">II. Whaleback Reef Defense</h2>
+            <p class="wt-sub" id="wtSubtitle">Protect the herring fleet and force Black Crow to retreat across Whaleback Sandbar.</p>
+          </div>
+          <button type="button" class="btn-secondary" id="wtResetBtn">Reset Trial</button>
+        </div>
+
+        <div class="wt-scenarios" role="tablist" aria-label="War-Table scenarios">
+          <button type="button" class="wt-scen-btn" data-wt-scen="crossing">I. Skerry Crossing</button>
+          <button type="button" class="wt-scen-btn is-active" data-wt-scen="reef_defense">II. Whaleback Defense</button>
+          <button type="button" class="wt-scen-btn" data-wt-scen="arm_ring_trial">III. Arm-Ring Trial</button>
+        </div>
+
+        <div class="wt-hud">
+          <span class="wt-pill" id="wtTurnPill">Turn 0 / 6</span>
+          <span class="wt-pill ok" id="wtHullPill">Hull 100%</span>
+          <span class="wt-pill ok" id="wtCrewPill">Crew 100%</span>
+          <span class="wt-pill ok" id="wtFleetPill">Fleet 100%</span>
+          <span class="wt-pill warn" id="wtTidePill">Tide 75%</span>
+          <span class="wt-pill" id="wtBeaconPill">Beacon Cold</span>
+        </div>
+
+        <div class="wt-stage" id="wtStage">
+          <img class="wt-bg" src="wartable_fjord_board.jpg" alt="Skaldvik Fjord illustrated war-table chart" />
+          <canvas class="wt-canvas" id="wtCanvas" width="960" height="540"></canvas>
+          <div class="wt-nodes" id="wtNodes"></div>
+          <img class="wt-token-pin" id="wtPlayerPin" src="tokens/tok_knarr.webp" alt="Skaldvik ship medallion" />
+          <img class="wt-token-pin is-raider" id="wtRaiderPin" src="tokens/tok_raider.webp" alt="Black Crow raider medallion" />
+        </div>
+
+        <div class="wt-controls" aria-label="Command medallions">
+          <button type="button" class="wt-action-card" data-wt-action="row_steer">
+            <img class="wt-tok-sm" src="tokens/tok_faering.webp" alt="Row and steer medallion" />
+            <span class="wt-act-text"><strong>Row &amp; Steer</strong><small>Move along fjord lanes</small></span>
+          </button>
+          <button type="button" class="wt-action-card" data-wt-action="sound_beacon">
+            <img class="wt-tok-sm" src="tokens/tok_beacon.webp" alt="Watch-Crag beacon medallion" />
+            <span class="wt-act-text"><strong>Light Beacon</strong><small>Alert fleet &amp; cut surprise</small></span>
+          </button>
+          <button type="button" class="wt-action-card" data-wt-action="brace_shields">
+            <img class="wt-tok-sm" src="tokens/tok_shield.webp" alt="Brace shields medallion" />
+            <span class="wt-act-text"><strong>Brace Shields</strong><small>Lock rims (+Hull / anti-grapple)</small></span>
+          </button>
+          <button type="button" class="wt-action-card" data-wt-action="read_ebb">
+            <img class="wt-tok-sm" src="tokens/tok_storm.webp" alt="Read ebb-tide medallion" />
+            <span class="wt-act-text"><strong>Read Ebb-Tide</strong><small>Drop tide &amp; clear fog</small></span>
+          </button>
+          <button type="button" class="wt-action-card" data-wt-action="sandbar_lure">
+            <img class="wt-tok-sm" src="tokens/tok_knarr.webp" alt="Lure or cut hemp medallion" />
+            <span class="wt-act-text"><strong>Lure / Cut Hemp</strong><small>Ground raider or free ropes</small></span>
+          </button>
+        </div>
+
+        <div class="wt-outcome" id="wtOutcome" hidden></div>
+        <div class="wt-log" id="wtLog" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="tab-codex" class="tab-pane" aria-label="Myth Cards and Reader Choices">
+      <div class="section-block">
+        <h2 class="sec-heading">Book I Myth Cards (6 Inline Collapsible Drawers)</h2>
+        <p class="sec-lead">Default collapsed, one tap to open and one tap or Escape to close. Each card separates a short explanation for young readers from a 4-layer grown-up source note.</p>
+        <div id="mythCardsMount" class="myth-list"></div>
+      </div>
+
+      <div class="section-block">
+        <h2 class="sec-heading">Interactive Reader Choices (3 Story Branches)</h2>
+        <p class="sec-lead">Test Ragnar's three Book I trade-offs. Selections persist locally inside your browser.</p>
+        <div id="choicesMount" class="choices-list"></div>
+      </div>
+
+      <div class="section-block">
+        <h2 class="sec-heading">Sons of the Fjords Cross-Reference &amp; Quarantine</h2>
+        <div class="filter-row" aria-label="Cross-reference filters">
+          <button type="button" class="mode-pill is-active" data-xref-filter="all">All (15)</button>
+          <button type="button" class="mode-pill" data-xref-filter="active">Book I Active</button>
+          <button type="button" class="mode-pill" data-xref-filter="held">Held (Books II–V)</button>
+          <button type="button" class="mode-pill" data-xref-filter="quarantine">Brainstorm-Only</button>
+          <button type="button" class="mode-pill" data-xref-filter="aom">AoM Secondary</button>
+        </div>
+        <div class="table-wrap">
+          <table class="xref">
+            <thead>
+              <tr><th>Item &amp; Source</th><th>Status</th><th>Book / Scene</th><th>Story Role &amp; Note</th></tr>
+            </thead>
+            <tbody id="xrefBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="wartable_engine.js"></script>
+  <script src="codex_data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

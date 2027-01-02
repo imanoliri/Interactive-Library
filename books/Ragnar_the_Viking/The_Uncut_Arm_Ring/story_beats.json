@@ -1,0 +1,236 @@
+{
+    "schema": "interactive-library-story-beats/v1",
+    "book_slug": "Ragnar_the_Viking/The_Uncut_Arm_Ring",
+    "title": "Ragnar the Viking I: The Uncut Arm-Ring",
+    "plates": [
+        {
+            "asset_src": "images/ch01_spring_thaw_in_skaldvik.jpg",
+            "title": "The Uncut Arm-Ring",
+            "location": "Skaldvik Boatyard & Slipway; Skaldvik Timber Shed & Village Stores; Skaldvik Thing-Stone Clearing",
+            "characters": [
+                "Ragnar",
+                "Torstein",
+                "Sigurd",
+                "Law-Speaker Orm",
+                "Ulf",
+                "Sigrid",
+                "Halvar",
+                "Aslaug"
+            ],
+            "summary": "As ice breaks along Skaldvik fjord, sixteen-winter-old Ragnar inspects frost-cracked hull planks beside his shipwright uncle Torstein, establishing a calm rhythm of honest craft before adventure begins. Ragnar helps Torstein and his stern veteran father Sigurd tally Skaldvik's lean winter leftovers: seasoned timber, salted fish casks, and two penned sheep \u2014 turning supply stewardship into lived family duty.",
+            "beats": [
+                "Crack of retreating bay ice opens Skaldvik harbor for the spring herring season.",
+                "Ragnar spots a hair-thin split in a seasoned pine strake before Torstein points it out.",
+                "Torstein reminds Ragnar that quiet eyes on land keep oarsmen dry at sea.",
+                "Late winter leaves the village tight on dry hull wood and salted provisions.",
+                "[SotF ref: soldiers.js / town.js starting Wood (5), Food (30), Sheep (2), Gold (15) stewardship \u2014 expressed as real tally sticks, never stat bars.]",
+                "Sigurd quietly tests Ragnar's memory of every cask and warns that waste costs neighbors dearly."
+            ],
+            "image_brief": "Wide daylight painterly Nordic storybook RPG illustration of Skaldvik fjord boatyard at spring thaw: young apprentice Ragnar kneels beside silver-bearded shipwright Torstein inspecting overlapping tarred pine hull planks on trestles by the wet stone slipway, drifting bay ice, warm hearth light from the shed, and mossy Thing standing stones on the cliff ridge above. Child-safe heroic adventure framing, zero text.",
+            "paragraph_range": "p1-p31"
+        },
+        {
+            "asset_src": "images/ch02_iron_and_pine.jpg",
+            "title": "Iron and Pine",
+            "location": "Torstein's Boatyard Shed; Boatyard Store & Sheep Pen; Boatyard Hearth & Bending Trough",
+            "characters": [
+                "Ragnar",
+                "Torstein",
+                "Ulf",
+                "Aslaug",
+                "Toke",
+                "Sigurd",
+                "Law-Speaker Orm"
+            ],
+            "summary": "The first trial begins: build a watertight sea-chest and repair a split ash oar by hand. Torstein explains overlapping clinker planking while Ulf grabs the cleanest timber first. Halfway through sealing the chest, Ragnar discovers winter drained the clean pine-pitch cask low. To waterproof every dovetail honestly, he faces a real village-supply trade-off: trade precious family wool/sheep tallow for fresh pitch, or re-melt brittle scrap tar.",
+            "beats": [
+                "[Chapter-Title Payoff \u2014 Part 1] First trial opens: watertight sea-chest + repaired split ash oar.",
+                "[Myth Card 1st: \u2726 Clinker Craft: Faering & Knarr (faering_knarr)] Torstein reminds boys why flexing clinker strakes outlive stiff glued boxes.",
+                "Ulf claims the flashiest straight-grained plank early while Ragnar inspects knot-tight heartwood.",
+                "Lean winter leaves the communal pine-pitch cask nearly scraped dry.",
+                "[SotF ref: town.js Sheep & Wood scarcity trade-off \u2014 real material shortage forces a moral and practical choice.]",
+                "[Reader Choice #1 \u2014 Craft & Scarce Resource Choice] Branch A: Trade family spare wool/sheep tallow honestly for clean pitch (extra scarf-joint trick learned; thinner rations later). Branch B: Re-melt salvaged scrap-shed tar (sheep saved; brittle seam cracks in Ch 4, requiring double oakum wool and Toke's steady help)."
+            ],
+            "image_brief": "Warm firelit painterly Nordic storybook RPG illustration inside Torstein's timber boatyard workshop: Ragnar and Torstein hammer tiny iron clench-rivets into a scarf-jointed ash oar beside a steaming bending trough, curled wood shavings, pine-pitch cauldron, and notched oak tally sticks. Child-safe heroic adventure framing, zero text.",
+            "paragraph_range": "p1-p30"
+        },
+        {
+            "asset_src": "images/ch03_the_skerry_crossing.jpg",
+            "title": "The Skerry Crossing",
+            "location": "Skaldvik Jetty & Inner Fjord; Outer Headland Shoals; Open Sound \u00b7 Approaching Black Gull Island",
+            "characters": [
+                "Ragnar",
+                "Ulf",
+                "Toke",
+                "Sigrid",
+                "Aslaug"
+            ],
+            "summary": "Five youths pack dried herring, barley bread, and wool cloaks into the 6-oared training faering and push off toward distant Black Gull Island under Sigrid's watchful harbor eye. Clearing the last green headland, Aslaug hails from a rocky perch warning that plunging gannets and darkened kelp lines signal a fast spring squall; Ragnar favors reefing sail early.",
+            "beats": [
+                "[Chapter-Title Payoff \u2014 Part 1] Launch of the Skerry Crossing in the light 6-oared training faering.",
+                "[SotF ref: soldiers.js sea Food ration pack \u2014 dried herring & flatbread bundled cleanly in oiled linen.]",
+                "[Myth Card link-back: \u21a9 Clinker Craft (faering_knarr)] Toke feels the flexible pine hull answer every paired stroke.",
+                "Aslaug calls down a clear weather warning: incoming gull-flocks and flat gray sky mean gusty crosswind.",
+                "Ragnar urges reefing the wool square-sail down to rowing trim before clearing the headland shelter.",
+                "Ulf scoffs at rowing past the rival skiff visible half a league ahead."
+            ],
+            "image_brief": "Sweeping coastal painterly Nordic storybook RPG illustration of the sleek six-oared pine faering slicing through whitecap swells toward misty Black Gull Island: Ragnar steady at the steering oar, Ulf in a crimson tunic hauling the taut wool square-sail sheet, Toke braced at the bow beside oiled-linen ration packs, and white gannets banking inland beneath brewing squall clouds. Zero text.",
+            "paragraph_range": "p1-p24"
+        },
+        {
+            "asset_src": "images/ch04_cold_water_steady_hands.jpg",
+            "title": "Cold Water, Steady Hands",
+            "location": "Black Gull Island \u00b7 Sheltered Cove; Black Gull Island \u00b7 Boulder Ring & Crooked Cairn; Gravel Beach \u00b7 Overturned Faering Hull",
+            "characters": [
+                "Ragnar",
+                "Ulf",
+                "Toke",
+                "Torstein",
+                "Halvar",
+                "Wolf of the Outer Skerry"
+            ],
+            "summary": "Exhausted boys drag the half-swamped faering above cold tide-foam while safety-watch elders Torstein and Halvar observe silently from the boulder ring \u2014 stepping in only if lives are threatened. Rain hisses into pine embers beside an ancient crooked burial cairn; Torstein lowers his voice to tell Toke and the boys why sailors respect old mounds \u2014 planting Book I's quiet draugr rumor.",
+            "beats": [
+                "Crew hauls the faering safe above the high-tide kelp line with one cracked strake weeping seawater.",
+                "Torstein and Halvar are ashore as safety-watch supervisors \u2014 letting the youths earn their own judgment.",
+                "Ragnar checks everyone's shivering hands and sets wet kindling beside the rock windbreak.",
+                "An ancient weathered stone cairn rises quietly above the windbreak behind the camp.",
+                "[SotF ref: combat.js / biomes.js Draugr Warrior \u2014 rumor only in Book I; active undead waits for Book III.]",
+                "[Myth Card 1st: \u2726 Draugr (draugr)] Torstein warns that wise sailors never pry at old turf or boast around burial stones. Zero ghost appears."
+            ],
+            "image_brief": "Atmospheric dusk painterly Nordic storybook RPG illustration on Black Gull Island's sheltered gravel cove: Ragnar caulking the overturned faering's split strake with wool oakum while Toke holds a horn-lantern and Ulf steadies a clamp; ancient mossy stone burial cairn on the ridge, lean gray coastal wolf watching calmly from outer wet rocks, and a single distant silver-amber fork of lightning over dark reefs. Child-safe, zero text.",
+            "paragraph_range": "p1-p29"
+        },
+        {
+            "asset_src": "images/ch05_fog_on_the_sound.jpg",
+            "title": "Fog on the Sound",
+            "location": "Black Gull Island \u00b7 Dawn Launch; Sunken Teeth Channel \u00b7 Fog-Bound Sound; Mid-Sound Fog",
+            "characters": [
+                "Ragnar",
+                "Ulf",
+                "Toke",
+                "Torstein",
+                "Halvar",
+                "Sigurd",
+                "Law-Speaker Orm"
+            ],
+            "summary": "Thick white sea-fog swallows every cliff landmark at dawn. With the yardarm broken, Ragnar sets a measured six-oar stroke and launches into silent gray water ahead of the safety skiff. Leaning low over the gunwale, Ragnar reads faint cliff-rebound ripples, drifting kelp ribbons, and distant tern cries to thread the faering safely past the submerged rocks of Sunken Teeth.",
+            "beats": [
+                "Morning fog blinds sightlines from bow to cliff \u2014 no shortcuts under sail are possible.",
+                "Ragnar orders quiet voices and crisp oar cadence so every boy hears the water.",
+                "Choice #2 payoff: rested warmth (Branch A) or earlier slack-tide timing (Branch B) shapes the first pull.",
+                "[Chapter-Title Payoff] Navigation in blind fog through craft, sensory patience, and listening.",
+                "Cross-ripples betray hidden boulders before hull wood ever scrapes.",
+                "Ragnar calls 'starboard easy' by sound alone, slipping past the jagged shoal cleanly."
+            ],
+            "image_brief": "Serene luminous misty painterly Nordic storybook RPG illustration inside pearl-white fjord sea-fog: the mastless six-oared faering glides silently past kelp-draped Sunken Teeth rocks while Ragnar reads rebounding cross-ripples from the steering oar, Ulf holds a wooden bailer scoop ready, and Toke keeps his oar silent and level. Zero text.",
+            "paragraph_range": "p1-p22"
+        },
+        {
+            "asset_src": "images/ch06_smoke_on_the_headland.jpg",
+            "title": "Smoke on the Headland",
+            "location": "Skaldvik Bay & Whaleback Reef; Watch-Crag Beacon Tower; Whaleback Reef Outer Cut",
+            "characters": [
+                "Ragnar",
+                "Sigrid",
+                "Torstein",
+                "Aslaug",
+                "Grimnir Split-Shield",
+                "Halvar",
+                "Ulf",
+                "Law-Speaker Orm"
+            ],
+            "summary": "Bright spring calm fills Whaleback Bay as Skaldvik's small unarmed herring boats haul shining silver nets \u2014 with most veteran village warriors miles inland felling timber and patrolling the high ridge. High on Watch-Crag, Aslaug spots dark sails edging around the outer skerries; she stacks green pine boughs onto the signal hearth for thick smoke and sounds three sharp blasts on the bronze watch-horn.",
+            "beats": [
+                "Village livelihood depends on the short spring herring run behind Whaleback Reef.",
+                "Most experienced fighters are away inland \u2014 leaving the bay defended mostly by elders and youths.",
+                "Peaceful labor sets sharp contrast before the beacon sounds.",
+                "[Chapter-Title Payoff] Signal smoke curls over the headland as three warning horn-blasts echo off the cliffs.",
+                "Aslaug's sharp seabird-tracking eyes catch low hulls before anyone in the harbor notices.",
+                "Sigrid snaps orders across the pier immediately as Ragnar runs toward the slipway."
+            ],
+            "image_brief": "Dramatic sunlit painterly Nordic storybook RPG illustration from Watch-Crag headland: keen-eyed bowyer Aslaug piles green pine boughs onto a stone beacon fire sending thick smoke skyward and lifts a curved bronze watch-horn while small unarmed herring skiffs scatter inside the bay and three dark charcoal-sailed outlaw galleys round Whaleback Reef. Zero text.",
+            "paragraph_range": "p1-p13"
+        },
+        {
+            "asset_src": "images/ch07_out_into_the_teeth.jpg",
+            "title": "Out into the Teeth",
+            "location": "Skaldvik Boatyard & Slipway; Deck of the Knarr \u00b7 Inner Harbor; Fog Bank \u00b7 Inside Whaleback Reef",
+            "characters": [
+                "Ragnar",
+                "Torstein",
+                "Sigrid",
+                "Halvar",
+                "Aslaug",
+                "Ulf",
+                "Toke",
+                "Grimnir Split-Shield"
+            ],
+            "summary": "The skeleton crew strains together to roll the beamy oak merchant knarr down greased pine rollers into the rising chop, stowing linden shields, wooden boat-hooks, and spare repair planks. As oars bite harbor chop, watch-captain Sigrid snaps youths into tight overlapping shield spacing and boat-hook drill \u2014 quietly reminding fiery Halvar that keeping boys alive beats leaping solo.",
+            "beats": [
+                "[SotF ref: town.js Wood hull-repair risk \u2014 spare oak strakes and wedges loaded deliberately aboard.]",
+                "[Myth Card link-back: \u21a9 Clinker Craft (faering_knarr)] Wide sturdy knarr beam trades speed for stability against three agile galleys.",
+                "Every neighbor takes a station \u2014 no passenger aboard.",
+                "Sigrid teaches overlapping shield rims: lock your shoulder to the neighbor beside you, never chase alone.",
+                "Halvar curbs his grinning impulse to board first and accepts the anchor-waist post.",
+                "Ulf takes his place cleanly without bragging once."
+            ],
+            "image_brief": "Thrilling sunlit-and-misty painterly Nordic storybook RPG illustration across foaming Whaleback Reef: Skaldvik's shield-lined broad oak knarr skims cleanly over emerald shoal water right beside the golden-tan tidal sandbar shingle, Torstein sounding depths at the bow and Aslaug lowering her ash bow, while Grimnir's dark outlaw galley surges blindly behind them. Zero text.",
+            "paragraph_range": "p1-p21"
+        },
+        {
+            "asset_src": "images/ch08_the_sandbar_stand.jpg",
+            "title": "The Sandbar Stand",
+            "location": "Whaleback Tidal Sandbar; Knarr Foredeck \u00b7 Sandbar Channel; Knarr Midships Gunwale",
+            "characters": [
+                "Grimnir Split-Shield",
+                "Ragnar",
+                "Torstein",
+                "Ulf",
+                "Sigrid",
+                "Toke",
+                "Halvar",
+                "Aslaug",
+                "Sigurd"
+            ],
+            "summary": "With a shuddering oak groan, Black Crow grounds fast on the falling-tide shingle; her two sister galleys sheer sharply off to stay afloat, leaving Grimnir tilted and blocked by the broad knarr. Outlaws hurl iron grapples and crowd the narrow bowsprit; Sigrid locks overlapping linden shields with Ragnar and Torstein, turning back pushes cleanly with disciplined brace-work and blunt boat-hooks.",
+            "beats": [
+                "Ebb tide turns Grimnir's speed against him as Black Crow's keel wedges deep in shingle.",
+                "Rival captains in the trailing two galleys abandon their leader rather than share the shoal.",
+                "Ragnar swings the knarr smoothly to lock the only deep escape channel.",
+                "[Chapter-Title Payoff \u2014 Part 1] Steady shield-wall teamwork holds the tilted bowsprit.",
+                "Overlapping rims absorb heavy shoves cleanly \u2014 child-safe tactical pushing and boat-hooks, zero gore.",
+                "Sigrid keeps Toke protected inside the inner step as he passes spare shields forward."
+            ],
+            "image_brief": "Dynamic heroic child-safe twilight painterly Nordic storybook RPG illustration at the Whaleback sandbar stand: Grimnir's dark galley grounded tilted on wet shingle while Sigrid locks her painted round shield at the knarr bow wall, Halvar tips a wooden boarding plank into surf, Ulf cuts two taut hemp grapple ropes under Ragnar's raised shield, and freed Skaldvik horn-boats arrive through golden mist. Zero blood or gore, zero text.",
+            "paragraph_range": "p1-p23"
+        },
+        {
+            "asset_src": "images/ch09_seat_at_the_oar.jpg",
+            "title": "Seat at the Oar",
+            "location": "Skaldvik Harbor & Slipway; Skaldvik Thing-Stone Clearing \u00b7 Dusk; Skaldvik Thing-Stone Clearing",
+            "characters": [
+                "Ragnar",
+                "Torstein",
+                "Aslaug",
+                "Toke",
+                "Law-Speaker Orm",
+                "Sigurd",
+                "Sigrid",
+                "Halvar",
+                "Ulf"
+            ],
+            "summary": "Warm sunrise spills over safe piers as herring catches are salted into casks, Torstein tallies oak planks needed for the knarr's reef scrapes (reflecting Choice #3), and Ragnar checks Toke's grazed palms. Beneath glowing pine torches and dark slate cliffs, Law-Speaker Orm convenes the village Thing once more to witness the rescue, praise steady discipline, and credit Ulf's cut grapple lines openly.",
+            "beats": [
+                "Safe harvest restores village larders after the tense raid.",
+                "Choice #3 hull payoff: sandbar lure (Branch A) leaves light keel scuffs; direct reef screen (Branch B) calls for extra oak strakes from the yard.",
+                "Aslaug grins that herring taste better when nobody steals them.",
+                "[Myth Card link-back: \u21a9 The Thing (thing)] The circle that opened Ragnar's trials now witnesses the village judgment.",
+                "Sigrid reports Halvar's restraint and Ulf's quick axe work honestly.",
+                "Old grudges dissolve beneath shared torches."
+            ],
+            "image_brief": "Heartwarming torchlit twilight painterly Nordic storybook RPG illustration inside Skaldvik's mossy standing-stone Thing circle: father Sigurd clasps the plain uncut bronze arm-ring onto Ragnar's forearm beside a freshly carved wave-knot ash honor-oar, surrounded warmly by Torstein, Sigrid, Halvar, Aslaug, and Ulf above a lantern-lit fjord under early stars. Zero text.",
+            "paragraph_range": "p1-p23"
+        }
+    ]
+}

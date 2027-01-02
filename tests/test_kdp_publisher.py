@@ -42,6 +42,7 @@ class KdpPublisherTests(unittest.TestCase):
                 "sons-of-the-fjord",
                 "war-of-crowns",
                 "dead-city",
+                "the-uncut-arm-ring",
             },
         )
 
