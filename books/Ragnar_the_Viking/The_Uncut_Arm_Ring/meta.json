@@ -1,0 +1,21 @@
+{
+  "title": "Ragnar the Viking I: The Uncut Arm-Ring",
+  "author": "Imanol Irizar",
+  "tags": [
+    "viking",
+    "norse",
+    "adventure",
+    "coming-of-age",
+    "seamanship",
+    "mythology",
+    "minigame"
+  ],
+  "blurb": "Sixteen-winter-old Ragnar faces Skaldvik fjord's three spring trials of honest boat craft, storm seamanship, and steady judgment before defending the herring fleet across Whaleback Sandbar.",
+  "mini_game": {
+    "id": "skaldvik-war-table",
+    "title": "Skaldvik War-Table & Myth Codex",
+    "subtitle": "Viking Fjord Voyage, Whaleback Reef Defense & Book I Myth Cards",
+    "entry": "game/index.html",
+    "badge": "War-Table & Myth Cards"
+  }
+}
