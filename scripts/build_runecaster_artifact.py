@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Bundle The Paths of Magic: Runecaster into a single standalone, offline,
-Issue-#55-safe & WebView-safe interactive HTML artifact for LifeOS chat preview.
+Issue-#55-safe & WebView-safe interactive HTML artifact with inlined Nano Banana
+altar & medallion data URIs.
 
 Rules enforced before writing output:
   - ZERO <dialog> elements
@@ -14,6 +15,8 @@ Rules enforced before writing output:
 from __future__ import annotations
 
 import argparse
+import base64
+import json
 import re
 from pathlib import Path
 
@@ -39,11 +42,34 @@ _STYLESHEET_RE = re.compile(
 _VH_UNIT_RE = re.compile(r"\d+(?:\.\d+)?(?:d|l|s)?vh\b", re.IGNORECASE)
 _ROUND_RECT_RE = re.compile(r"\broundrect\s*\(", re.IGNORECASE)
 
+ASSET_KEYS = (
+    "rune_water",
+    "rune_fire",
+    "rune_trees",
+    "rune_earth",
+    "rune_wind",
+    "rune_lightning",
+    "rune_sun",
+    "grimoire",
+    "foe_fire_elemental",
+    "foe_walking_tree",
+    "foe_earth_golem",
+    "foe_magnetic_golem",
+    "foe_lava_golem",
+    "foe_wind_fury",
+    "foe_swordfish",
+    "foe_fire_avatar",
+    "foe_lich_king",
+    "foe_enderdragon",
+    "ui_ward_heart",
+    "ui_trial_swords",
+)
+
 DECISION_CSS = """
 /* In-flow Owner Playtest Decision Card (Issue-#55-safe) */
 .rc-decision-card {
-  background: linear-gradient(135deg, #101933, #172342);
-  border: 1px solid #355084;
+  background: linear-gradient(135deg, #131b31, #1b2644);
+  border: 1px solid rgba(217, 177, 95, 0.48);
   border-radius: 14px;
   padding: 14px;
   margin-top: 2px;
@@ -51,21 +77,21 @@ DECISION_CSS = """
 .rc-decision-card h2 {
   margin: 0 0 4px;
   font-size: 0.96rem;
-  color: #fff8eb;
+  color: #fff6e3;
 }
 .rc-decision-card p {
   margin: 0 0 8px;
   font-size: 0.8rem;
-  color: #b7c9ee;
+  color: #b7c3db;
 }
 .rc-note-box {
   width: 100%;
   min-height: 56px;
   padding: 8px 10px;
   border-radius: 9px;
-  border: 1px solid #334a78;
-  background: #0b1224;
-  color: #e6eefc;
+  border: 1px solid #384a75;
+  background: #0b1121;
+  color: #f3ede0;
   font-family: inherit;
   font-size: 0.82rem;
   resize: vertical;
@@ -85,9 +111,9 @@ DECISION_CSS = """
   min-height: 60px;
   padding: 10px 12px;
   border-radius: 10px;
-  border: 1px solid #334a78;
-  background: #13203d;
-  color: #e6eefc;
+  border: 1px solid #384a75;
+  background: #141e39;
+  color: #f3ede0;
   text-align: left;
   cursor: pointer;
   display: flex;
@@ -95,12 +121,12 @@ DECISION_CSS = """
   gap: 3px;
 }
 .rc-dec-btn.primary {
-  border-color: #38bdf8;
-  background: linear-gradient(135deg, #0c4a6e, #0284c7);
-  color: #f0f9ff;
+  border-color: #d9b15f;
+  background: linear-gradient(135deg, #273c73, #174c78);
+  color: #fff6e3;
 }
 .rc-dec-btn:hover {
-  border-color: #7dd3fc;
+  border-color: #d9b15f;
 }
 .rc-dec-btn strong {
   font-size: 0.84rem;
@@ -120,23 +146,23 @@ DECISION_CSS = """
 
 DECISION_HTML = """
     <section class="rc-decision-card" aria-label="Owner playtest decision">
-      <h2>Owner Playtest Feedback — Runecaster (#78)</h2>
-      <p>Trace Tide Wave and Flame Spire on rails above, then clear a few Encounter Mode trials (or test the Grimoire &amp; Practice tab). Share feedback below anytime.</p>
-      <textarea id="ownerNote" class="rc-note-box" placeholder="Optional note: stroke feel, recognition leniency, timer pacing, or Norse rune ideas..."></textarea>
+      <h2>Owner Playtest Feedback — Runecaster (#78 / #113)</h2>
+      <p>Trace Tide Wave and Flame Spire on the illustrated altar above, then clear a few Encounter Mode trials (or explore the Elemental Grimoire). Share feedback below anytime.</p>
+      <textarea id="ownerNote" class="rc-note-box" placeholder="Optional note: altar contrast, medallion polish, gesture feel, or Norse rune ideas..."></textarea>
       <div class="rc-dec-grid">
         <button type="button" class="rc-dec-btn primary"
           data-lifeos-decision="approve_runecaster"
           data-lifeos-label="Approve Runecaster for The Paths of Magic (Recommended)"
           data-lifeos-note="">
           <strong>Approve Runecaster</strong>
-          <span>Keep Runecaster attached to The Paths of Magic as shipped on main.</span>
+          <span>Keep Runecaster attached to The Paths of Magic and clear it to ship.</span>
         </button>
         <button type="button" class="rc-dec-btn"
           data-lifeos-decision="request_runecaster_tweaks"
           data-lifeos-label="Request Gameplay / Gesture Tweaks"
           data-lifeos-note="">
           <strong>Request Gesture Tweaks</strong>
-          <span>Tune recognition leniency, on-rails visuals, timer pacing, or audio per your note.</span>
+          <span>Tune recognition leniency, altar visuals, timer pacing, or audio per your note.</span>
         </button>
         <button type="button" class="rc-dec-btn"
           data-lifeos-decision="expand_runecaster_to_norse_books"
@@ -192,15 +218,31 @@ def _strip_es_module_syntax(source: str) -> str:
     return cleaned.strip()
 
 
+def _data_uri(path: Path, mime: str) -> str:
+    encoded = base64.b64encode(path.read_bytes()).decode("ascii")
+    return f"data:{mime};base64,{encoded}"
+
+
+def load_runecaster_assets_map(game_dir: Path = DEFAULT_GAME_DIR) -> dict[str, str]:
+    assets: dict[str, str] = {
+        "altar": _data_uri(game_dir / "runecaster_altar.jpg", "image/jpeg"),
+    }
+    tokens_dir = game_dir / "tokens"
+    for key in ASSET_KEYS:
+        assets[key] = _data_uri(tokens_dir / f"{key}.webp", "image/webp")
+    return assets
+
+
 def validate_runecaster_artifact(html: str) -> None:
-    lower = html.lower()
+    scrubbed = re.sub(r"data:image/[a-zA-Z0-9.+-]+;base64,[A-Za-z0-9+/=]+", "", html)
+    lower = scrubbed.lower()
     if "<dialog" in lower:
         raise ValueError("Artifact contains forbidden <dialog> element (Issue #55).")
     if "position:fixed" in lower or "position: fixed" in lower:
         raise ValueError("Artifact contains forbidden position:fixed styling (Issue #55).")
-    if _VH_UNIT_RE.search(html):
+    if _VH_UNIT_RE.search(scrubbed):
         raise ValueError("Artifact contains forbidden vh/dvh unit (WebView iframe safety).")
-    if _ROUND_RECT_RE.search(html):
+    if _ROUND_RECT_RE.search(scrubbed):
         raise ValueError("Artifact contains forbidden roundRect() call (WebView safety).")
     if "http://" in lower or "https://" in lower:
         raise ValueError("Artifact contains external http(s) URL reference.")
@@ -216,16 +258,26 @@ def validate_runecaster_artifact(html: str) -> None:
 def build_runecaster_artifact(game_dir: Path = DEFAULT_GAME_DIR) -> str:
     index_html = (game_dir / "index.html").read_text(encoding="utf-8")
     css = (game_dir / "styles.css").read_text(encoding="utf-8")
+    assets = load_runecaster_assets_map(game_dir)
+    assets_js = f"window.__RC_ASSETS__ = {json.dumps(assets)};\n"
     js_parts = [
         _strip_es_module_syntax((game_dir / name).read_text(encoding="utf-8"))
-        for name in ("runes_data.js", "recognizer.js", "engine.js", "sfx.js", "pad.js", "main.js")
+        for name in (
+            "runes_data.js",
+            "runecaster_assets.js",
+            "recognizer.js",
+            "engine.js",
+            "sfx.js",
+            "pad.js",
+            "main.js",
+        )
     ]
-    bundled_js = "(function () {\n'use strict';\n\n" + "\n\n".join(js_parts) + "\n})();\n" + DECISION_JS
+    bundled_js = assets_js + "(function () {\n'use strict';\n\n" + "\n\n".join(js_parts) + "\n})();\n" + DECISION_JS
     bundled_js = bundled_js.replace("</script", "<\\/script")
 
     out = _STYLESHEET_RE.sub(lambda _: f"<style>\n{css}\n{DECISION_CSS}\n</style>", index_html)
     out = _BACK_LINK_RE.sub(
-        '<span class="rc-preview-pill">Companion Preview · The Paths of Magic (#78)</span>',
+        '<span class="rc-preview-pill">Illustrated Altar · Runecaster (#113)</span>',
         out,
     )
     if "</main>" not in out:

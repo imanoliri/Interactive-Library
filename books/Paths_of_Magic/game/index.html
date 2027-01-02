@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Runecaster — The Paths of Magic</title>
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -12,14 +12,14 @@
       <div class="rc-topbar-row">
         <div class="rc-brand">
           <h1 class="rc-title">Runecaster · The Paths of Magic</h1>
-          <span class="rc-subtitle">Tap-and-drag elemental rune-casting · On-rails learning &amp; 10-trial encounter gauntlet</span>
+          <span class="rc-subtitle">Illustrated obsidian rune altar · On-rails attunement &amp; 10-trial encounter gauntlet</span>
         </div>
         <a id="backToBookLink" class="rc-back-link" href="../index.html">← Back to Book</a>
       </div>
       <div class="rc-toolbar">
         <div class="rc-mode-group" role="tablist" aria-label="Game mode">
-          <button id="modeEncounterBtn" class="rc-tab-btn active" type="button" role="tab" aria-selected="true">⚔ Encounter Mode</button>
-          <button id="modePracticeBtn" class="rc-tab-btn" type="button" role="tab" aria-selected="false">📖 Grimoire &amp; Practice</button>
+          <button id="modeEncounterBtn" class="rc-tab-btn active" type="button" role="tab" aria-selected="true"><span id="tabIconEncounter"></span>Encounter Mode</button>
+          <button id="modePracticeBtn" class="rc-tab-btn" type="button" role="tab" aria-selected="false"><span id="tabIconPractice"></span>Grimoire &amp; Practice</button>
         </div>
         <div class="rc-controls-inline">
           <button id="diffStandardBtn" class="rc-mini-btn active" type="button">Apprentice</button>
@@ -38,10 +38,11 @@
       <section class="rc-card rc-pad-card">
         <div class="rc-pad-head">
           <span id="padModeLabel" class="rc-pill accent">On-Rails Attunement</span>
-          <button id="peekToggleBtn" class="rc-mini-btn rc-hidden" type="button" aria-expanded="false">👁 Grimoire Peek</button>
+          <button id="peekToggleBtn" class="rc-mini-btn rc-hidden" type="button" aria-expanded="false">Grimoire Peek</button>
         </div>
         <div class="rc-pad-wrap">
           <canvas id="runePadCanvas" aria-label="Rune-casting touch pad"></canvas>
+          <div id="padCallout" class="rc-pad-callout rc-hidden" aria-hidden="true"></div>
         </div>
         <div id="castFeedback" class="rc-feedback info" role="status" aria-live="polite"></div>
         <div id="peekPanel" class="rc-peek-panel rc-hidden" aria-label="Learned runes quick reference"></div>
@@ -62,20 +63,19 @@
             <button id="resetProgressBtn" class="rc-mini-btn rc-danger-btn" type="button">Reset Save</button>
           </div>
           <div id="resetConfirmBar" class="rc-confirm-bar rc-hidden">
-            <span>Clear all learned runes and high scores?</span>
-            <button id="resetConfirmYes" class="rc-mini-btn rc-danger-btn" type="button">Yes, Reset</button>
+            <span>Clear saved runes &amp; high scores?</span>
+            <button id="resetConfirmYes" class="rc-mini-btn rc-danger-btn" type="button">Confirm Reset</button>
             <button id="resetConfirmNo" class="rc-mini-btn" type="button">Cancel</button>
           </div>
           <div id="statsRow" class="rc-stats-row"></div>
           <div class="rc-log-wrap">
-            <div class="rc-log-title">Casting Chronicle</div>
+            <div class="rc-log-title">Recent Cast Log</div>
             <ul id="castLog" class="rc-log"></ul>
           </div>
         </section>
       </div>
     </div>
   </main>
-
   <script type="module" src="main.js"></script>
 </body>
 </html>
